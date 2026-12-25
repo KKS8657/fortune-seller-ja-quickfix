@@ -17,11 +17,11 @@
 ## 2. パッチ方式と安全設計
 - 本作（`bUseIoStore=True` の Shipping ビルド）では、追加の `_P.pak`（`Content/Paks/` 直下および `~mods/`）がゲームに無視されたため、**元の `pakchunk0-Windows.pak` 内の無圧縮2エントリをサイズ固定でインプレース差し替え＋53バイト `FPakEntry` ヘッダの SHA-1 を更新する方式**を採用しています。
 - **制約**: 差し替える `ja/Game.locres` のサイズは **元のスロットサイズ（検証済みビルドでは `80,613 bytes`）以下** である必要があります（小さい分は末尾を `0x00` でパディング）。現在のビルド済み `Game.locres` は `80,587 bytes`（残り余裕 **26 bytes**）です。
-- **インストーラーの安全機構（`apply_mod.ps1` / `restore_original.ps1`）**:
+- **インストーラーの安全機構（`apply_mod.ps1` / `restore_original.ps1`、Windows PowerShell 5.1 / C# 5 完全互換）**:
   1. **動的オフセット検出**: 固定オフセットに依存せず、`.pak` 全体から無圧縮 `FPakEntry`＋SHA-1一致＋ファイル固有特徴（`LOCRES_MAGIC`・日本語マーカー・TTFメトリクス）で対象を一意特定。
-  2. **互換性ゲート**: 検出した元 `ja/Game.locres` のバージョン（`v3`）とエントリ数（`817`）を検証し、将来のアップデートでキーが増減していた場合は未翻訳欠落を防ぐため安全停止。
-  3. **巻き戻し・誤上書き防止**: `backup/manifest.json` に適用先パスごとの `original_sha256` / `patched_sha256` / ハッシュ別バックアップファイル名を記録。ファイル名も `pakchunk0-Windows.pak` に厳格制限。
-  4. **アトミック書き込み**: 一時ファイルへ書き出し→SHA-256検証→`File.Replace` による置換→置換後検証の順で実施し、成功後にのみ `manifest.json` を更新。
+  2. **全件互換性ゲート**: 検出した元 `ja/Game.locres` と配布側 `Game.locres` の全817件について `(namespace, key, source_hash)` を照合。ゲーム更新で原文やキーが1件でも変更されていた場合は差分を報告して安全停止。
+  3. **巻き戻し・誤上書き防止＆異常終了復旧**: `backup/manifest.json` に適用先ごとの `original_sha256` / `patched_sha256` / ハッシュ別バックアップ名に加え、置換直前に `status: "pending"` を記録。置換完了後に `status: "applied"` へ遷移し、異常終了後も実ファイルハッシュから状態を自動判定・安全復旧。ファイル名も `pakchunk0-Windows.pak` に厳格制限。
+  4. **アトミック書き込み**: 一時ファイルへ書き出し→SHA-256検証→`File.Replace` による置換→置換後検証。開発者用の重複パッチャーは廃止し、`apply_mod.ps1 -PakPath <path> -NonInteractive` に一本化。
 
 ---
 

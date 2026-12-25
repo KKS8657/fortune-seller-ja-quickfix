@@ -13,18 +13,27 @@
    - ツールチップ説明文や吹き出しテキストに対し、単語の途中で不自然に改行されないよう文節境界＋バランス改行を適用。
 
 ## 対応環境・検証状況
+- **動作環境**: Windows 標準の Windows PowerShell 5.1 および PowerShell 7+（追加ソフト不要）
 - **実機検証済み**: Epic Games Store 版（Windows / `ja/Game.locres` v3・817エントリ）
-- **Steam 版・他ビルド**: 固定オフセットに依存しない動的検出と `ja/Game.locres` 互換性チェック（バージョン・エントリ数一致検証）を実装していますが、Steam 版での実機起動は未検証です。仕様不一致を検知した場合はファイルを変更せず安全に停止します。
+- **Steam 版・他ビルド**: 固定オフセットに依存しない動的検出と、元 `ja/Game.locres` 全817件の `(namespace, key, source_hash)` 完全照合を実装しています（Steam 版での実機起動は未検証ですが、原文変更やキー増減を検知した場合はファイルを変更せず安全に停止します）。
 
 ## 適用方法（Windows / 追加ソフト不要）
 1. [Releases](../../releases) から最新の `日本語修正MOD.zip` をダウンロードし、任意のフォルダに展開します。
 2. ゲームが起動している場合は終了します。
 3. **`apply_mod.bat`** をダブルクリックして実行します。
    - Epic / Steam の一般的なインストール先や近隣フォルダから `pakchunk0-Windows.pak` を自動検出します（見つからない場合はゲームフォルダのパスを入力してください）。
-   - 初回適用時に元の `pakchunk0-Windows.pak` が `backup/` フォルダへハッシュ付きで自動バックアップされ、`backup/manifest.json` に適用先との対応関係が記録されます。
-   - 書き込みは一時ファイル経由＋SHA-256検証後の置換で行うため、途中失敗によるファイル破損を防ぎます。
+   - 初回適用時に元の `pakchunk0-Windows.pak` が `backup/` フォルダへハッシュ付きで自動バックアップされ、`backup/manifest.json` に適用先との対応関係と処理状態（`pending` → `applied`）が記録されます。
+   - 書き込みは一時ファイル経由＋SHA-256検証後の置換で行うため、途中失敗によるファイル破損を防ぎ、万一の中断後も次回実行時に自動復旧します。
    - ゲームアップデート後に再適用しても、旧バージョンのバックアップへ誤って巻き戻すことはありません。
 4. 完了メッセージが出たらゲームを起動してください（ゲーム内言語が日本語になっていれば反映されます）。
+
+### フォントサイズのカスタマイズ（任意）
+PowerShell から `-FontUpem` を指定すると文字サイズを変更して再適用できます（デフォルト `1460`）：
+```powershell
+powershell -ExecutionPolicy Bypass -File .\apply_mod.ps1 -FontUpem 1300  # 大きめ (約76.9%)
+powershell -ExecutionPolicy Bypass -File .\apply_mod.ps1 -FontUpem 1460  # 標準 (約68.5%)
+powershell -ExecutionPolicy Bypass -File .\apply_mod.ps1 -FontUpem 1540  # 小さめ (約64.9%)
+```
 
 ## 元に戻す方法（アンインストール）
 - **`restore_original.bat`** をダブルクリックして実行すると、`backup/manifest.json` の記録と SHA-256 を検証した上で安全に元の `pakchunk0-Windows.pak` を復元します。

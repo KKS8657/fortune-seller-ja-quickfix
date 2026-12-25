@@ -1,4 +1,4 @@
-name: Validate Translations & Package
+name: Validate Translations & Windows Installer
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     branches: [ main ]
 
 jobs:
-  validate:
+  validate-translations:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -18,13 +18,31 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate translation parity, tags, placeholders, and locres byte budget
-        run: python scripts/validate_translations.py
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Verify full BudouX & locres rebuild matches committed artifacts
+        run: |
+          python scripts/apply_budoux.py
+          python scripts/build_outputs.py
+          python scripts/validate_translations.py
+          git diff --exit-code
 
       - name: Check for accidental local absolute paths or machine-specific strings
         run: |
-          if grep -rnE '([A-Za-z]:\\Users\\|[A-Za-z]:\\CodexCLI|FortuneSellerfOtKg)' scripts/ apply_mod.ps1 restore_original.ps1 README.md HANDOFF_FOR_LLM.md; then
+          if grep -rnE '([A-Za-z]:\\Users\\|[A-Za-z]:\\CodexCLI|FortuneSellerfOtKg)' scripts/ tests/ apply_mod.ps1 restore_original.ps1 README.md HANDOFF_FOR_LLM.md; then
             echo "ERROR: Local machine-specific path or identifier detected!"
             exit 1
           fi
           echo "No local machine-specific paths detected."
+
+  test-windows-powershell-5-1:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run installer E2E test suite on Windows PowerShell 5.1
+        shell: powershell
+        run: |
+          powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\test_installer.ps1

@@ -1,36 +1,45 @@
-﻿$ErrorActionPreference = "Stop"
+﻿param(
+    [string]$PakPath = "",
+    [int]$FontUpem = 1460,
+    [switch]$NonInteractive
+)
 
-$ModVersion = "1.1.0"
+$ErrorActionPreference = "Stop"
+
+$ModVersion = "1.2.0"
 $ModDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $PayloadLoc = Join-Path $ModDir "mod_payload\FortuneSeller\Content\Localization\Game\ja\Game.locres"
 $BackupDir = Join-Path $ModDir "backup"
 $ManifestPath = Join-Path $BackupDir "manifest.json"
 
-$TargetFontUpem = 1460  # 1000 -> 1460 (~68.5% scale)
-$ExpectedLocresVersion = 3
-$ExpectedLocresEntries = 817
+if ($FontUpem -lt 1000 -or $FontUpem -gt 2200) {
+    Write-Host "[ERROR] FontUpem は 1000〜2200 の範囲で指定してください (指定値: $FontUpem)。" -ForegroundColor Red
+    exit 1
+}
 
 Write-Host "==============================================" -ForegroundColor Cyan
 Write-Host "  Fortune Seller 日本語修正MOD 適用ツール v$ModVersion" -ForegroundColor Cyan
 Write-Host "==============================================" -ForegroundColor Cyan
 Write-Host ""
 
-# Check if game is running
-if (Get-Process -Name "FortuneSeller*" -ErrorAction SilentlyContinue) {
-    Write-Host "[ERROR] Fortune Seller が起動中です。ゲームを終了してから再実行してください。" -ForegroundColor Red
-    exit 1
+# Check if game is running (skip when running isolated test pak outside game dir)
+if (-not $NonInteractive) {
+    if (Get-Process -Name "FortuneSeller*" -ErrorAction SilentlyContinue) {
+        Write-Host "[ERROR] Fortune Seller が起動中です。ゲームを終了してから再実行してください。" -ForegroundColor Red
+        exit 1
+    }
 }
 
-if (-not (Test-Path $PayloadLoc)) {
+if (-not (Test-Path $PayloadLoc -PathType Leaf)) {
     Write-Host "[ERROR] mod_payload 内の Game.locres が見つかりません。" -ForegroundColor Red
     exit 1
 }
 
 function Load-Manifest {
-    if (-not (Test-Path $ManifestPath)) { return @{} }
+    if (-not (Test-Path $ManifestPath -PathType Leaf)) { return @{} }
     try {
         $raw = Get-Content -Path $ManifestPath -Raw -Encoding UTF8
-        if (-not $raw.Trim()) { return @{} }
+        if (-not $raw -or -not $raw.Trim()) { return @{} }
         $obj = $raw | ConvertFrom-Json
         $ht = @{}
         foreach ($prop in $obj.PSObject.Properties) {
@@ -47,9 +56,12 @@ function Save-Manifest([hashtable]$manifest) {
     New-Item -ItemType Directory -Force -Path $BackupDir | Out-Null
     $tmp = "$ManifestPath.tmp"
     $json = $manifest | ConvertTo-Json -Depth 6
-    [System.IO.File]::WriteAllText($tmp, $json, [System.Text.UTF8Encoding]::new($false))
-    if (Test-Path $ManifestPath) {
-        [System.IO.File]::Replace($tmp, $ManifestPath, $null)
+    $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+    [System.IO.File]::WriteAllText($tmp, $json, $utf8NoBom)
+    if (Test-Path $ManifestPath -PathType Leaf) {
+        $bak = "$ManifestPath.old"
+        [System.IO.File]::Replace($tmp, $ManifestPath, $bak)
+        if (Test-Path $bak -PathType Leaf) { Remove-Item -Force -ErrorAction SilentlyContinue $bak }
     } else {
         Move-Item -Path $tmp -Destination $ManifestPath -Force
     }
@@ -64,20 +76,21 @@ function Get-BytesSha256([byte[]]$bytes) {
     try {
         $h = $sha.ComputeHash($bytes)
         return ([System.BitConverter]::ToString($h) -replace "-", "").ToLowerInvariant()
-    } finally { $sha.Dispose() }
+    } finally {
+        $sha.Dispose()
+    }
 }
 
 function Find-GamePak([hashtable]$manifest) {
     $candidates = @()
     foreach ($k in $manifest.Keys) {
-        if ($k -and (Test-Path $k)) { $candidates += $k }
+        if ($k -and (Test-Path $k -PathType Leaf)) { $candidates += $k }
     }
     $parent1 = Split-Path -Parent $ModDir
     $parent2 = if ($parent1) { Split-Path -Parent $parent1 } else { $null }
     foreach ($root in @($ModDir, $parent1, $parent2)) {
         if (-not $root) { continue }
         $candidates += (Join-Path $root "FortuneSeller\Content\Paks\pakchunk0-Windows.pak")
-        # Also detect Epic Games install subfolders (e.g. FortuneSeller*)
         Get-ChildItem -Path $root -Directory -Filter "FortuneSeller*" -ErrorAction SilentlyContinue | ForEach-Object {
             $candidates += (Join-Path $_.FullName "FortuneSeller\Content\Paks\pakchunk0-Windows.pak")
         }
@@ -95,19 +108,32 @@ function Find-GamePak([hashtable]$manifest) {
 }
 
 $manifest = Load-Manifest
-$GamePak = Find-GamePak $manifest
+$GamePak = $null
 
-if (-not $GamePak) {
-    Write-Host "pakchunk0-Windows.pak が自動検出できませんでした。" -ForegroundColor Yellow
-    $inputPath = Read-Host "ゲームフォルダ または pakchunk0-Windows.pak のフルパスを入力してください"
-    $inputPath = $inputPath.Trim('"').Trim()
-    if (Test-Path $inputPath -PathType Container) {
-        $try1 = Join-Path $inputPath "FortuneSeller\Content\Paks\pakchunk0-Windows.pak"
-        $try2 = Join-Path $inputPath "Content\Paks\pakchunk0-Windows.pak"
-        if (Test-Path $try1) { $GamePak = (Resolve-Path $try1).Path }
-        elseif (Test-Path $try2) { $GamePak = (Resolve-Path $try2).Path }
-    } elseif (Test-Path $inputPath -PathType Leaf) {
-        $GamePak = (Resolve-Path $inputPath).Path
+if ($PakPath) {
+    $p = $PakPath.Trim('"').Trim()
+    if (Test-Path $p -PathType Container) {
+        $try1 = Join-Path $p "FortuneSeller\Content\Paks\pakchunk0-Windows.pak"
+        $try2 = Join-Path $p "Content\Paks\pakchunk0-Windows.pak"
+        if (Test-Path $try1 -PathType Leaf) { $GamePak = (Resolve-Path $try1).Path }
+        elseif (Test-Path $try2 -PathType Leaf) { $GamePak = (Resolve-Path $try2).Path }
+    } elseif (Test-Path $p -PathType Leaf) {
+        $GamePak = (Resolve-Path $p).Path
+    }
+} else {
+    $GamePak = Find-GamePak $manifest
+    if (-not $GamePak -and -not $NonInteractive) {
+        Write-Host "pakchunk0-Windows.pak が自動検出できませんでした。" -ForegroundColor Yellow
+        $inputPath = Read-Host "ゲームフォルダ または pakchunk0-Windows.pak のフルパスを入力してください"
+        $inputPath = $inputPath.Trim('"').Trim()
+        if (Test-Path $inputPath -PathType Container) {
+            $try1 = Join-Path $inputPath "FortuneSeller\Content\Paks\pakchunk0-Windows.pak"
+            $try2 = Join-Path $inputPath "Content\Paks\pakchunk0-Windows.pak"
+            if (Test-Path $try1 -PathType Leaf) { $GamePak = (Resolve-Path $try1).Path }
+            elseif (Test-Path $try2 -PathType Leaf) { $GamePak = (Resolve-Path $try2).Path }
+        } elseif (Test-Path $inputPath -PathType Leaf) {
+            $GamePak = (Resolve-Path $inputPath).Path
+        }
     }
 }
 
@@ -116,7 +142,6 @@ if (-not $GamePak -or -not (Test-Path $GamePak -PathType Leaf)) {
     exit 1
 }
 
-# Strict target filename validation to prevent accidental overwrite of unrelated files
 if ([System.IO.Path]::GetFileName($GamePak) -ine "pakchunk0-Windows.pak") {
     Write-Host "[ERROR] 対象ファイル名が pakchunk0-Windows.pak ではありません: $GamePak" -ForegroundColor Red
     exit 1
@@ -126,7 +151,7 @@ $GamePak = (Resolve-Path $GamePak).Path
 $targetKey = $GamePak.ToLowerInvariant()
 Write-Host "対象ファイル: $GamePak" -ForegroundColor Green
 
-# Fast C# helper for dynamic pak entry discovery, locres header check, and TrueType scaling
+# C# 5 compatible helper (works on both Windows PowerShell 5.1 and PowerShell 7+)
 $csCode = @"
 using System;
 using System.Collections.Generic;
@@ -142,7 +167,18 @@ public class PakEntryLoc
     public uint LocresEntries;
 }
 
-public static class PakPatchHelper
+public class LocresCompatResult
+{
+    public bool Compatible;
+    public int GameCount;
+    public int ModCount;
+    public int MissingInGame;
+    public int ExtraInGame;
+    public int HashMismatches;
+    public string Summary;
+}
+
+public static class PakPatchHelperV12
 {
     private static readonly byte[] LOCRES_MAGIC = new byte[] {
         0x0E, 0x14, 0x74, 0x75, 0x67, 0x4A, 0x03, 0xFC,
@@ -155,16 +191,37 @@ public static class PakPatchHelper
         0xbf, 0xf0, 0xd2, 0x7f, 0x07, 0x6a, 0x8b, 0x8e, 0xfe, 0x76
     };
 
-    private static ushort ReadBE16(byte[] b, int o) => (ushort)((b[o] << 8) | b[o + 1]);
-    private static uint ReadBE32(byte[] b, int o) => ((uint)b[o] << 24) | ((uint)b[o + 1] << 16) | ((uint)b[o + 2] << 8) | b[o + 3];
-    private static void WriteBE16(byte[] b, int o, ushort v) { b[o] = (byte)(v >> 8); b[o + 1] = (byte)(v & 0xFF); }
-    private static void WriteBE32(byte[] b, int o, uint v) { b[o] = (byte)(v >> 24); b[o + 1] = (byte)((v >> 16) & 0xFF); b[o + 2] = (byte)((v >> 8) & 0xFF); b[o + 3] = (byte)(v & 0xFF); }
+    private static ushort ReadBE16(byte[] b, int o)
+    {
+        return (ushort)((b[o] << 8) | b[o + 1]);
+    }
+
+    private static uint ReadBE32(byte[] b, int o)
+    {
+        return ((uint)b[o] << 24) | ((uint)b[o + 1] << 16) | ((uint)b[o + 2] << 8) | b[o + 3];
+    }
+
+    private static void WriteBE16(byte[] b, int o, ushort v)
+    {
+        b[o] = (byte)(v >> 8);
+        b[o + 1] = (byte)(v & 0xFF);
+    }
+
+    private static void WriteBE32(byte[] b, int o, uint v)
+    {
+        b[o] = (byte)(v >> 24);
+        b[o + 1] = (byte)((v >> 16) & 0xFF);
+        b[o + 2] = (byte)((v >> 8) & 0xFF);
+        b[o + 3] = (byte)(v & 0xFF);
+    }
 
     private static bool MatchBytes(byte[] buf, int off, byte[] pat)
     {
         if (off < 0 || off + pat.Length > buf.Length) return false;
         for (int i = 0; i < pat.Length; i++)
+        {
             if (buf[off + i] != pat[i]) return false;
+        }
         return true;
     }
 
@@ -181,9 +238,133 @@ public static class PakPatchHelper
 
     private static string ToHex(byte[] b)
     {
-        var sb = new StringBuilder(b.Length * 2);
-        foreach (byte x in b) sb.Append(x.ToString("x2"));
+        StringBuilder sb = new StringBuilder(b.Length * 2);
+        for (int i = 0; i < b.Length; i++)
+        {
+            sb.Append(b[i].ToString("x2"));
+        }
         return sb.ToString();
+    }
+
+    private static string ReadFString(byte[] data, ref int offset)
+    {
+        int length = BitConverter.ToInt32(data, offset);
+        offset += 4;
+        if (length == 0) return "";
+        if (length > 0)
+        {
+            int strLen = length;
+            if (strLen > 0 && data[offset + strLen - 1] == 0) strLen--;
+            string s = Encoding.UTF8.GetString(data, offset, strLen);
+            offset += length;
+            return s;
+        }
+        else
+        {
+            int charCount = -length;
+            int byteLen = charCount * 2;
+            int strByteLen = byteLen;
+            if (strByteLen >= 2 && data[offset + strByteLen - 2] == 0 && data[offset + strByteLen - 1] == 0)
+            {
+                strByteLen -= 2;
+            }
+            string s = Encoding.Unicode.GetString(data, offset, strByteLen);
+            offset += byteLen;
+            return s;
+        }
+    }
+
+    public static Dictionary<string, uint> ParseLocresSourceHashes(byte[] data, int baseOffset, int size, out byte version)
+    {
+        if (size < 29 || !MatchBytes(data, baseOffset, LOCRES_MAGIC))
+        {
+            throw new Exception("Invalid .locres magic header.");
+        }
+        int off = baseOffset + 16;
+        version = data[off];
+        off += 1;
+        if (version < 2)
+        {
+            throw new Exception("Unsupported .locres version: " + version);
+        }
+        off += 8; // skip strArrayOffset
+        uint entriesCount = BitConverter.ToUInt32(data, off);
+        off += 4;
+        uint nsCount = BitConverter.ToUInt32(data, off);
+        off += 4;
+
+        Dictionary<string, uint> map = new Dictionary<string, uint>((int)entriesCount);
+        for (uint ni = 0; ni < nsCount; ni++)
+        {
+            off += 4; // ns_hash
+            string nsName = ReadFString(data, ref off);
+            uint keyCount = BitConverter.ToUInt32(data, off);
+            off += 4;
+            for (uint ki = 0; ki < keyCount; ki++)
+            {
+                off += 4; // key_hash
+                string keyName = ReadFString(data, ref off);
+                uint sourceHash = BitConverter.ToUInt32(data, off);
+                off += 4;
+                off += 4; // str_idx
+                map[nsName + "\0" + keyName] = sourceHash;
+            }
+        }
+        return map;
+    }
+
+    public static LocresCompatResult CheckLocresCompatibility(byte[] pak, int gameOff, int gameSize, byte[] modLocres)
+    {
+        byte gameVer;
+        byte modVer;
+        Dictionary<string, uint> gameMap = ParseLocresSourceHashes(pak, gameOff, gameSize, out gameVer);
+        Dictionary<string, uint> modMap = ParseLocresSourceHashes(modLocres, 0, modLocres.Length, out modVer);
+
+        LocresCompatResult res = new LocresCompatResult();
+        res.GameCount = gameMap.Count;
+        res.ModCount = modMap.Count;
+
+        if (gameVer != modVer)
+        {
+            res.Compatible = false;
+            res.Summary = "locres version mismatch: game=" + gameVer + ", mod=" + modVer;
+            return res;
+        }
+
+        List<string> samples = new List<string>();
+        foreach (KeyValuePair<string, uint> kv in modMap)
+        {
+            uint gHash;
+            if (!gameMap.TryGetValue(kv.Key, out gHash))
+            {
+                res.MissingInGame++;
+                if (samples.Count < 5) samples.Add("missing:" + kv.Key.Replace("\0", "."));
+            }
+            else if (gHash != kv.Value)
+            {
+                res.HashMismatches++;
+                if (samples.Count < 5) samples.Add("changed:" + kv.Key.Replace("\0", "."));
+            }
+        }
+        foreach (KeyValuePair<string, uint> kv in gameMap)
+        {
+            if (!modMap.ContainsKey(kv.Key))
+            {
+                res.ExtraInGame++;
+                if (samples.Count < 5) samples.Add("added:" + kv.Key.Replace("\0", "."));
+            }
+        }
+
+        res.Compatible = (res.MissingInGame == 0 && res.ExtraInGame == 0 && res.HashMismatches == 0);
+        if (res.Compatible)
+        {
+            res.Summary = "All " + res.GameCount + " entries matched (namespace, key, source_hash).";
+        }
+        else
+        {
+            res.Summary = "added=" + res.ExtraInGame + ", missing=" + res.MissingInGame + ", source_hash_changed=" + res.HashMismatches + " (" + string.Join(", ", samples.ToArray()) + ")";
+        }
+        return res;
     }
 
     public static PakEntryLoc VerifyUncompressedEntry(byte[] pak, int dataOffset, int minSize, int maxSize)
@@ -198,18 +379,23 @@ public static class PakPatchHelper
         if (sz < (ulong)minSize || sz > (ulong)maxSize) return null;
         if ((ulong)dataOffset + sz > (ulong)pak.Length) return null;
 
-        using (var sha1 = SHA1.Create())
+        using (SHA1 sha1 = SHA1.Create())
         {
             byte[] actual = sha1.ComputeHash(pak, dataOffset, (int)sz);
             for (int i = 0; i < 20; i++)
+            {
                 if (actual[i] != pak[hdr + 28 + i]) return null;
-            return new PakEntryLoc { Offset = dataOffset, Size = (int)sz, Sha1Hex = ToHex(actual) };
+            }
+            PakEntryLoc loc = new PakEntryLoc();
+            loc.Offset = dataOffset;
+            loc.Size = (int)sz;
+            loc.Sha1Hex = ToHex(actual);
+            return loc;
         }
     }
 
     private static void ReadLocresHeader(byte[] pak, PakEntryLoc e)
     {
-        // Header: 16B magic + 1B version + 8B strArrayOffset + 4B entriesCount (v2+)
         e.LocresVersion = pak[e.Offset + 16];
         if (e.LocresVersion >= 2)
         {
@@ -221,7 +407,7 @@ public static class PakPatchHelper
     {
         if (hintOffset >= 53 && MatchBytes(pak, hintOffset, LOCRES_MAGIC))
         {
-            var e = VerifyUncompressedEntry(pak, hintOffset, 10000, 500000);
+            PakEntryLoc e = VerifyUncompressedEntry(pak, hintOffset, 1000, 500000);
             if (e != null && ContainsBytes(pak, e.Offset, e.Size, JA_MARKER_1) && ContainsBytes(pak, e.Offset, e.Size, JA_MARKER_2))
             {
                 ReadLocresHeader(pak, e);
@@ -229,14 +415,14 @@ public static class PakPatchHelper
             }
         }
 
-        var matches = new List<PakEntryLoc>();
+        List<PakEntryLoc> matches = new List<PakEntryLoc>();
         byte first = LOCRES_MAGIC[0];
         int limit = pak.Length - LOCRES_MAGIC.Length;
         for (int i = 53; i <= limit; i++)
         {
             if (pak[i] == first && MatchBytes(pak, i, LOCRES_MAGIC))
             {
-                var e = VerifyUncompressedEntry(pak, i, 10000, 500000);
+                PakEntryLoc e = VerifyUncompressedEntry(pak, i, 1000, 500000);
                 if (e != null && ContainsBytes(pak, e.Offset, e.Size, JA_MARKER_1) && ContainsBytes(pak, e.Offset, e.Size, JA_MARKER_2))
                 {
                     ReadLocresHeader(pak, e);
@@ -252,12 +438,14 @@ public static class PakPatchHelper
     {
         if (hintOffset >= 53)
         {
-            var e = VerifyUncompressedEntry(pak, hintOffset, 4000000, 12000000);
+            PakEntryLoc e = VerifyUncompressedEntry(pak, hintOffset, 256, 12000000);
             if (e != null && MatchBytes(pak, hintOffset - 53 + 28, ORIG_FONT_SHA1))
+            {
                 return e;
+            }
         }
 
-        var shaMatches = new List<PakEntryLoc>();
+        List<PakEntryLoc> shaMatches = new List<PakEntryLoc>();
         byte first = ORIG_FONT_SHA1[0];
         int limit = pak.Length - 25;
         for (int i = 28; i <= limit; i++)
@@ -265,22 +453,22 @@ public static class PakPatchHelper
             if (pak[i] == first && MatchBytes(pak, i, ORIG_FONT_SHA1))
             {
                 int dataOff = i - 28 + 53;
-                var e = VerifyUncompressedEntry(pak, dataOff, 4000000, 12000000);
+                PakEntryLoc e = VerifyUncompressedEntry(pak, dataOff, 256, 12000000);
                 if (e != null) shaMatches.Add(e);
             }
         }
         if (shaMatches.Count == 1) return shaMatches[0];
 
-        var ttfMatches = new List<PakEntryLoc>();
+        List<PakEntryLoc> ttfMatches = new List<PakEntryLoc>();
         int ttfLimit = pak.Length - 16;
         for (int i = 53; i <= ttfLimit; i++)
         {
             if (pak[i + 4] == 0x00 && pak[i + 5] == 0x01 && pak[i + 6] == 0x00 && pak[i + 7] == 0x00)
             {
                 int ttfLen = BitConverter.ToInt32(pak, i);
-                if (ttfLen >= 5000000 && ttfLen <= 9500000)
+                if (ttfLen >= 128 && ttfLen <= 9500000)
                 {
-                    var e = VerifyUncompressedEntry(pak, i, ttfLen + 8, ttfLen + 8);
+                    PakEntryLoc e = VerifyUncompressedEntry(pak, i, ttfLen + 8, ttfLen + 8);
                     if (e != null && IsJapaneseFontMetrics(pak, i + 4))
                     {
                         ttfMatches.Add(e);
@@ -295,7 +483,7 @@ public static class PakPatchHelper
     private static bool IsJapaneseFontMetrics(byte[] pak, int ttfStart)
     {
         ushort numTables = ReadBE16(pak, ttfStart + 4);
-        if (numTables < 5 || numTables > 64) return false;
+        if (numTables < 2 || numTables > 64) return false;
         for (int i = 0; i < numTables; i++)
         {
             int entryOff = ttfStart + 12 + i * 16;
@@ -370,14 +558,16 @@ public static class PakPatchHelper
         if (CalcChecksum(pakBytes, ttfStart, ttfLen) != 0xB1B0AFBAu)
             throw new Exception("Font checksum verification failed.");
 
-        using (var sha1 = SHA1.Create())
+        using (SHA1 sha1 = SHA1.Create())
         {
             return sha1.ComputeHash(pakBytes, fontOffset, fontLength);
         }
     }
 }
 "@
-Add-Type -TypeDefinition $csCode -Language CSharp
+if (-not ("PakPatchHelperV12" -as [type])) {
+    Add-Type -TypeDefinition $csCode -Language CSharp
+}
 
 function Get-Sha1Bytes([byte[]]$bytes) {
     $sha1 = [System.Security.Cryptography.SHA1]::Create()
@@ -389,10 +579,9 @@ function Bytes-ToHex([byte[]]$bytes) {
     return ([System.BitConverter]::ToString($bytes) -replace "-", "").ToLowerInvariant()
 }
 
-# --- P0 Safe Backup & Version/Target State Check ---
+# --- Safe Backup, Pending Recovery & Version State Check ---
 Write-Host "現在の pakchunk0-Windows.pak の整合性を確認中..."
 $currentSha256 = Get-FileSha256 $GamePak
-$currentSize = (Get-Item $GamePak).Length
 $existingRec = if ($manifest.ContainsKey($targetKey)) { $manifest[$targetKey] } else { $null }
 
 $sourcePakPath = $null
@@ -401,24 +590,24 @@ $backupFileName = $null
 
 if ($existingRec) {
     $recBackupPath = Join-Path $BackupDir $existingRec.backup_file
+    if ($existingRec.status -eq "pending") {
+        Write-Host "[INFO] 前回の適用が途中で中断された記録 (pending) を検出しました。実ファイルのハッシュから状態を判定します..." -ForegroundColor Yellow
+    }
+
     if ($currentSha256 -eq $existingRec.original_sha256) {
         Write-Host "状態: 未適用の元ファイルと一致しました。" -ForegroundColor Gray
         $sourcePakPath = $GamePak
         $origSha256 = $currentSha256
         $backupFileName = $existingRec.backup_file
-        if (-not (Test-Path $recBackupPath) -or (Get-FileSha256 $recBackupPath) -ne $origSha256) {
-            New-Item -ItemType Directory -Force -Path $BackupDir | Out-Null
-            Copy-Item -Path $GamePak -Destination $recBackupPath -Force
-        }
     } elseif ($currentSha256 -eq $existingRec.patched_sha256) {
-        Write-Host "状態: 本MOD適用済みファイルと一致しました。対応バックアップから再適用します。" -ForegroundColor Gray
-        if (-not (Test-Path $recBackupPath)) {
+        Write-Host "状態: 本MOD適用済みファイルと一致しました。対応バックアップの整合性を検証して再適用します。" -ForegroundColor Gray
+        if (-not (Test-Path $recBackupPath -PathType Leaf)) {
             Write-Host "[ERROR] 対応するバックアップファイル ($recBackupPath) が見つかりません。安全のため処理を中止します。" -ForegroundColor Red
             exit 1
         }
         $bakSha = Get-FileSha256 $recBackupPath
         if ($bakSha -ne $existingRec.original_sha256) {
-            Write-Host "[ERROR] バックアップファイルのハッシュが破損または不一致です。安全のため処理を中止します。" -ForegroundColor Red
+            Write-Host "[ERROR] バックアップファイルの SHA-256 が一致しません (破損の可能性)。安全のため処理を中止します。" -ForegroundColor Red
             exit 1
         }
         $sourcePakPath = $recBackupPath
@@ -443,31 +632,38 @@ Write-Host "データを読み込み中..."
 [byte[]]$pakBytes = [System.IO.File]::ReadAllBytes($sourcePakPath)
 [byte[]]$newLocRaw = [System.IO.File]::ReadAllBytes($PayloadLoc)
 
-Write-Host "pakchunk0-Windows.pak 内の対象エントリを検出・互換性検証中..."
-$locEntry = [PakPatchHelper]::FindJapaneseLocres($pakBytes, 126959669)
+Write-Host "pakchunk0-Windows.pak 内の対象エントリを検出・全件互換性検証中..."
+$locEntry = [PakPatchHelperV12]::FindJapaneseLocres($pakBytes, 126959669)
 Write-Host "  [検出] ja/Game.locres @ $($locEntry.Offset) (size=$($locEntry.Size), ver=$($locEntry.LocresVersion), entries=$($locEntry.LocresEntries))" -ForegroundColor Gray
 
-# P1 Compatibility gate: verify locres version and entry count to prevent losing new strings on future game updates
-if ($locEntry.LocresVersion -ne $ExpectedLocresVersion -or $locEntry.LocresEntries -ne $ExpectedLocresEntries) {
-    Write-Host "[ERROR] ゲーム側の ja/Game.locres の仕様が本MODの想定と異なります。" -ForegroundColor Red
-    Write-Host "  想定: version=$ExpectedLocresVersion, entries=$ExpectedLocresEntries" -ForegroundColor Yellow
-    Write-Host "  検出: version=$($locEntry.LocresVersion), entries=$($locEntry.LocresEntries)" -ForegroundColor Yellow
-    Write-Host "  ゲームのアップデートにより翻訳項目が増減した可能性があるため、安全のため適用を中止しました。" -ForegroundColor Yellow
+# Strict full-entry compatibility gate: verify every (namespace, key, source_hash)
+$compat = [PakPatchHelperV12]::CheckLocresCompatibility($pakBytes, $locEntry.Offset, $locEntry.Size, $newLocRaw)
+if (-not $compat.Compatible) {
+    Write-Host "[ERROR] ゲーム側とMOD側の ja/Game.locres の翻訳キーまたは原文ハッシュが一致しません。" -ForegroundColor Red
+    Write-Host "  詳細: $($compat.Summary)" -ForegroundColor Yellow
+    Write-Host "  ゲームのアップデートにより原文や翻訳項目が変更された可能性があるため、安全のため適用を中止しました。" -ForegroundColor Yellow
     exit 1
 }
+Write-Host "  [互換性OK] $($compat.Summary)" -ForegroundColor Green
 
 if ($newLocRaw.Length -gt $locEntry.Size) {
     Write-Host "[ERROR] 新 Game.locres のサイズ ($($newLocRaw.Length)) が元のスロット上限 ($($locEntry.Size)) を超えています。" -ForegroundColor Red
     exit 1
 }
 
-$fontEntry = [PakPatchHelper]::FindJapaneseUFont($pakBytes, 104071221)
+$fontEntry = [PakPatchHelperV12]::FindJapaneseUFont($pakBytes, 104071221)
 Write-Host "  [検出] FF_GeneralJapanese.ufont @ $($fontEntry.Offset) (size=$($fontEntry.Size), orig_sha1=$($fontEntry.Sha1Hex))" -ForegroundColor Gray
 
-# Save backup safely before any modification
+# Save or verify backup before any modification
 New-Item -ItemType Directory -Force -Path $BackupDir | Out-Null
 $backupPath = Join-Path $BackupDir $backupFileName
-if (-not (Test-Path $backupPath)) {
+if (Test-Path $backupPath -PathType Leaf) {
+    $existingBakSha = Get-FileSha256 $backupPath
+    if ($existingBakSha -ne $origSha256) {
+        Write-Host "[ERROR] 既存のバックアップファイル ($backupPath) の SHA-256 が一致しません。破損しているため処理を中止します。" -ForegroundColor Red
+        exit 1
+    }
+} else {
     Write-Host "元の pakchunk0-Windows.pak をバックアップ中: $backupFileName"
     $bakTmp = "$backupPath.tmp"
     Copy-Item -Path $sourcePakPath -Destination $bakTmp -Force
@@ -488,41 +684,50 @@ $newLocSha = Get-Sha1Bytes $newLocPadded
 Write-Host "  [OK] ja/Game.locres を差し替えました (new_sha1: $(Bytes-ToHex $newLocSha))" -ForegroundColor Green
 
 # 2. Scale FF_GeneralJapanese.ufont in-place
-$newFontSha = [PakPatchHelper]::ScaleUFontInPlace($pakBytes, $fontEntry.Offset, $fontEntry.Size, [uint16]$TargetFontUpem)
+$newFontSha = [PakPatchHelperV12]::ScaleUFontInPlace($pakBytes, $fontEntry.Offset, $fontEntry.Size, [uint16]$FontUpem)
 [System.Array]::Copy($newFontSha, 0, $pakBytes, ($fontEntry.Offset - 53) + 28, 20)
-Write-Host "  [OK] FF_GeneralJapanese.ufont をスケーリングしました (unitsPerEm=$TargetFontUpem, new_sha1: $(Bytes-ToHex $newFontSha))" -ForegroundColor Green
+Write-Host "  [OK] FF_GeneralJapanese.ufont をスケーリングしました (unitsPerEm=$FontUpem, new_sha1: $(Bytes-ToHex $newFontSha))" -ForegroundColor Green
 
-# --- P1 Atomic write via temporary file + SHA-256 verification ---
+# --- Crash-safe journaled atomic replacement ---
 $expectedPatchedSha256 = Get-BytesSha256 $pakBytes
-$tempPak = "$GamePak.ja_mod.tmp"
-Write-Host "一時ファイルへ書き出し＆検証中..."
-try {
-    [System.IO.File]::WriteAllBytes($tempPak, $pakBytes)
-    $writtenSha = Get-FileSha256 $tempPak
-    if ($writtenSha -ne $expectedPatchedSha256) {
-        throw "一時ファイルの SHA-256 検証に失敗しました。"
-    }
-    [System.IO.File]::Replace($tempPak, $GamePak, $null)
-    $finalSha = Get-FileSha256 $GamePak
-    if ($finalSha -ne $expectedPatchedSha256) {
-        throw "置換後の SHA-256 検証に失敗しました。"
-    }
-} catch {
-    if (Test-Path $tempPak) { Remove-Item -Force -ErrorAction SilentlyContinue $tempPak }
-    Write-Host "[ERROR] パッチファイルの書き込みに失敗しました: $_" -ForegroundColor Red
-    exit 1
-}
 
-# Update manifest only after atomic replacement succeeds
+# Step A: Record pending state BEFORE replacing the game pak
 $manifest[$targetKey] = [ordered]@{
+    status          = "pending"
     target_path     = $GamePak
     original_sha256 = $origSha256
     patched_sha256  = $expectedPatchedSha256
     original_size   = $pakBytes.Length
     backup_file     = $backupFileName
+    font_upem       = $FontUpem
     mod_version     = $ModVersion
     updated_at      = (Get-Date).ToString("o")
 }
+Save-Manifest $manifest
+
+# Step B: Write to temp file, verify, and atomically replace
+$tempPak = "$GamePak.ja_mod.tmp"
+Write-Host "一時ファイルへ書き出し＆検証中..."
+try {
+    [System.IO.File]::WriteAllBytes($tempPak, $pakBytes)
+    if ((Get-FileSha256 $tempPak) -ne $expectedPatchedSha256) {
+        throw "一時ファイルの SHA-256 検証に失敗しました。"
+    }
+    $replaceBak = "$GamePak.ja_mod.old"
+    [System.IO.File]::Replace($tempPak, $GamePak, $replaceBak)
+    if (Test-Path $replaceBak -PathType Leaf) { Remove-Item -Force -ErrorAction SilentlyContinue $replaceBak }
+    if ((Get-FileSha256 $GamePak) -ne $expectedPatchedSha256) {
+        throw "置換後の SHA-256 検証に失敗しました。"
+    }
+} catch {
+    if (Test-Path $tempPak -PathType Leaf) { Remove-Item -Force -ErrorAction SilentlyContinue $tempPak }
+    Write-Host "[ERROR] パッチファイルの書き込みに失敗しました: $_" -ForegroundColor Red
+    exit 1
+}
+
+# Step C: Mark manifest as applied
+$manifest[$targetKey].status = "applied"
+$manifest[$targetKey].updated_at = (Get-Date).ToString("o")
 Save-Manifest $manifest
 
 Write-Host ""
