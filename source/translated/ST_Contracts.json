@@ -1,0 +1,157 @@
+[
+  {
+    "namespace": "ST_Contracts",
+    "key": "PrideDescription",
+    "ja_new": "タロットスロットを<Amount>1</>つ追加する。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "CharityDescription",
+    "ja_new": "客を<Amount>1</>人追加する。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "SlothDescription",
+    "ja_new": "ショップの無料リロールを<Amount>1</>回、補充を<Amount>1</>回追加する。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "LustDescription",
+    "ja_new": "プラス補正を<Amount>1</>つ追加する。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "WrathDescription",
+    "ja_new": "ランダムなアイテムに<Amount>2</>スタック追加する。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "GluttonyPaymentDescription",
+    "ja_new": "ストック内のランダムなアイテム<Amount>1</>つに<Junk>偽造</>を付与する。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "CharityName",
+    "ja_new": "慈愛"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "HopeDescription",
+    "ja_new": "負債を<Percent>15%</>減少させる。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "EnvyName",
+    "ja_new": "嫉妬"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "FaithName",
+    "ja_new": "信仰"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "GreedDescription",
+    "ja_new": "毎日<Money>1</><img id=\"Money\" height=\"50\" width=\"desired\"/>を得る。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "GluttonyName",
+    "ja_new": "暴食"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "GreedName",
+    "ja_new": "強欲"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "HopeName",
+    "ja_new": "希望"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "HopePaymentDescription",
+    "ja_new": "ショップの価格が<Money>1</><img id=\"Money\" height=\"50\" width=\"desired\"/>上昇する。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "SlothPaymentDescription",
+    "ja_new": "すべての小アルカナのランクが<Amount>1</>下がる。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "LustName",
+    "ja_new": "色欲"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "LustPaymentDescription",
+    "ja_new": "マイナス補正を永久に<Amount>1</>つ追加する。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "CharityPaymentDescription",
+    "ja_new": "負債が永久に<Multiplier>1.5倍</>になる。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "PridePaymentDescription",
+    "ja_new": "客を永久に<Amount>1</>人取り除く。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "PaymentDescriptionTemplate",
+    "ja_new": "代償：\n{PaymentDescription}"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "PrideName",
+    "ja_new": "傲慢"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "FaithPaymentDescription",
+    "ja_new": "タロットスロットを<Amount>1</>つ取り除き、必要に応じてランダムなタロットカードを破壊する。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "WrathPaymentDescription",
+    "ja_new": "ランダムな契約を<Amount>1</>つ取り除く。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "GreedPaymentDescription",
+    "ja_new": "所持している<img id=\"Money\" height=\"50\" width=\"desired\"/>をすべて失う。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "GluttonyDescription",
+    "ja_new": "販売時、空きスロットを<Amount>1</>つ取り除く。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "FaithDescription",
+    "ja_new": "ランダムなタロットカード<Amount>1</>枚を再発動する。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "EnvyPaymentDescription",
+    "ja_new": "ランダムなタロットカード<Amount>1</>枚を逆位置にする。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "SlothName",
+    "ja_new": "怠惰"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "EnvyDescription",
+    "ja_new": "ランダムな契約を<Amount>1</>つアップグレードする。"
+  },
+  {
+    "namespace": "ST_Contracts",
+    "key": "WrathName",
+    "ja_new": "憤怒"
+  }
+]

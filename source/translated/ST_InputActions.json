@@ -1,0 +1,72 @@
+[
+  {
+    "namespace": "ST_InputActions",
+    "key": "ApplySpellAction",
+    "ja_new": "スペルを使用"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "BuyAction",
+    "ja_new": "購入"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "ClaimAction",
+    "ja_new": "受け取る"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "DeselectCard",
+    "ja_new": "選択解除"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "HoldToTriggerAction",
+    "ja_new": "長押しで{Action}"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "LessInfoAction",
+    "ja_new": "詳細を閉じる"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "AdditionalInfoAction",
+    "ja_new": "詳細を見る"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "MoveCard",
+    "ja_new": "移動"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "PickupItemAction",
+    "ja_new": "掴む"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "PlaceItemAction",
+    "ja_new": "置く"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "RotateItemAction",
+    "ja_new": "回転"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "SelectCard",
+    "ja_new": "選択"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "SignAction",
+    "ja_new": "署名"
+  },
+  {
+    "namespace": "ST_InputActions",
+    "key": "UseAction",
+    "ja_new": "使用"
+  }
+]

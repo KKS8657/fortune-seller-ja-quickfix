@@ -1,0 +1,47 @@
+[
+  {
+    "namespace": "ST_Buyables",
+    "key": "FreeLable",
+    "ja_new": "<Money>無料！</>"
+  },
+  {
+    "namespace": "ST_Buyables",
+    "key": "AdditionalTarotCardName",
+    "ja_new": "隠しカード"
+  },
+  {
+    "namespace": "ST_Buyables",
+    "key": "SpellboxDescription",
+    "ja_new": "スペルカードを\n<Amount>{CardAmount}</>枚選べる。"
+  },
+  {
+    "namespace": "ST_Buyables",
+    "key": "TarotboxDescription",
+    "ja_new": "タロットカードを\n<Amount>{CardAmount}</>枚選べる。"
+  },
+  {
+    "namespace": "ST_Buyables",
+    "key": "AdditionalTarotCardDescription",
+    "ja_new": "カードをもう\n1枚公開する。"
+  },
+  {
+    "namespace": "ST_Buyables",
+    "key": "SaleLable",
+    "ja_new": "セール！"
+  },
+  {
+    "namespace": "ST_Buyables",
+    "key": "SmallSpellboxName",
+    "ja_new": "スペルボックス"
+  },
+  {
+    "namespace": "ST_Buyables",
+    "key": "SmallTarotboxName",
+    "ja_new": "タロットボックス"
+  },
+  {
+    "namespace": "ST_Buyables",
+    "key": "UpgradeLable",
+    "ja_new": "アップグレード！"
+  }
+]

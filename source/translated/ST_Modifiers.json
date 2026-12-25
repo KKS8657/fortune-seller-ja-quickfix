@@ -1,0 +1,17 @@
+[
+  {
+    "namespace": "ST_Modifiers",
+    "key": "MultiplierModifierDescription",
+    "ja_new": "上に置かれたアイテムの価値を<Multiplier>{MultiplierAmount}x</>にする。"
+  },
+  {
+    "namespace": "ST_Modifiers",
+    "key": "NegativeMultiplierModifierName",
+    "ja_new": "マイナス補正"
+  },
+  {
+    "namespace": "ST_Modifiers",
+    "key": "PositiveMultiplierModifierName",
+    "ja_new": "プラス補正"
+  }
+]

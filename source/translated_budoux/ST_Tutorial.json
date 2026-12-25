@@ -1,0 +1,252 @@
+[
+  {
+    "namespace": "ST_Tutorial",
+    "key": "GreetingDialogue1",
+    "ja_new": "おお、新入りのレジ係か！\n 待ちかねていたぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "WeekDialogue3",
+    "ja_new": "そして週の終わりには、実に\n愉快なムーンイベントが\n待っているぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "InventoryDialogue3",
+    "ja_new": "では、そのアイテムを客の\nインベントリに置いてみろ……"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "SpellDialogue5",
+    "ja_new": "それから、アイテムを選ぶのだ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "InventoryDialogue5",
+    "ja_new": "気が済んだら、このボタンで\n取引を成立させるのだ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "EffectDialogue3",
+    "ja_new": "これらのスロットに置かれた\nアイテムは、覆ったスロットの\n数に応じて強化されるぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "ReverseDialogue1",
+    "ja_new": "最後の贈り物として、リバースの\nスペルカードを授けよう。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "WeekDialogue2",
+    "ja_new": "見ての通り、ノルマは日ごとに\n増えていく。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "QueueDialogue",
+    "ja_new": "だが案ずるな。金を払ってくれる\n客はまだ残っているぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "ContractDialogue3",
+    "ja_new": "契約は永続的なパッシブ効果を\nもたらすが、タダというわけには\nいかん……"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "BuyingDialogue1",
+    "ja_new": "毎朝、稼いだ<img id=\"Money\" height=\"50\" width=\"desired\"/>を使うことが\nできるぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "TutorialEndDialogue2",
+    "ja_new": "さあ、行って大金を稼いでこい！"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "InventoryDialogue1",
+    "ja_new": "店のインベントリからアイテムを\n1つ掴んでみろ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "SpellDialogue1",
+    "ja_new": "もう1枚、タダでカードを\nくれてやろう。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "RestockDialogue1",
+    "ja_new": "インベントリのアイテムが\n気に入らなければ、補充するが\nいい。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "QuotaDialogue2",
+    "ja_new": "私の要求に応えられなければ、\nお前を処分するほかないな。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "SupplyDialogue1",
+    "ja_new": "ストックにどんなアイテムが\n入っているか確認したければ、\n情報ボタンを押せばいい。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "InventoryDialogue6",
+    "ja_new": "空のボックスを売りたいときは、\nそのボタンを長押しするのだ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "MinorArcanaDialogue1",
+    "ja_new": "スコアが足りないと感じたら、\n小アルカナのランクを\n上げてみるがいい。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "FillBonusDialogue2",
+    "ja_new": "すべて埋め尽くせば、ボーナスが\n手に入るぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "AddiotionalInfoDialogue1",
+    "ja_new": "何の効果か忘れたときは、\nカーソルを合わせて{InfoKey}を\n長押しすれば確認できる。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "AdditionalInfoDialogue1Mobile",
+    "ja_new": "何の効果か忘れたときは、対象を\n選んだ状態で「詳細情報」\nボタンを押せば確認できる。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "ContractDialogue1",
+    "ja_new": "だが<img id=\"Money\" height=\"50\" width=\"desired\"/>を使いたくないなら、\n別の取引を結ぶ手もあるぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "SellingAdviceDialogue3",
+    "ja_new": "客の要望に耳を傾けるのを\n忘れるなよ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "TutorialEndDialogue3",
+    "ja_new": "くれぐれも、支払いは\n忘れるなよ……"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "SellingAdviceDialogue5",
+    "ja_new": "これを肝に銘じておけば……2、\n3週間は持つかもしれんな。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "WeekDialogueEnd",
+    "ja_new": "先へ進もう。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "TarotDialogueEnd",
+    "ja_new": "次へ行くぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "EffectDialogue2",
+    "ja_new": "光っているスロットに\n気づいたか。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "QuotaDialogue1",
+    "ja_new": "おや、ノルマには\n届かなかったようだな……"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "EffectDialogue1",
+    "ja_new": "<Charged>チャージ</>状態のアイテムを客の\nインベントリに置いてみろ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "SpellDialogue6",
+    "ja_new": "スペルカードの中にはアイテムを\n破壊できるものもある。不要な\nガラクタを処分するのに\nうってつけだな。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "SpellDialogue2",
+    "ja_new": "スペルカードは、お前の\n周囲の世界を書き換える力を\n持っている。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "GiveTarotCardDialogue1",
+    "ja_new": "このタロットカードを受け取れ。\n客からさらなる……利益を\n搾り取るのに役立つだろう。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "TarotDialogue1",
+    "ja_new": "タロットカードは販売時に左端の\nカードから順に様々な効果を\n発動するぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "TarotDialogue2",
+    "ja_new": "「節制」は経過した日数に応じて\n充填ボーナスを増やすのだ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "TutorialEndDialogue1",
+    "ja_new": "知っておくべきことはこれで\n以上だ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "FillBonusDialogue1",
+    "ja_new": "充填ボーナスのカウンターは、\n客のインベントリがどれだけ\n埋まっているかに応じて\n上昇する。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "MinorArcanaDialogue2",
+    "ja_new": "特定のタイプのアイテムを売る\nことで、魔力が高まっていくぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "ContractDialogue4",
+    "ja_new": "代償は様々だ。よく考えて\n選ぶがいい。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "GreetingDialogue2",
+    "ja_new": "さっそく何か買いたがっている\n客が待っているぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "SellingAdviceDialogue4",
+    "ja_new": "これらのスロット補正は\nアイテムの価値を変える。\nただし、タイプが一致した場合に\n限るがな。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "WeekDialogue1",
+    "ja_new": "お前がどこまで進んだかが一目で\nわかる、気の利いた表だ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "MoneyBreakdownDialogue1",
+    "ja_new": "店の売上のうち、お前に\nくれてやる取り分だ。もっと\n働けば、分け前も増や\nしてやろう。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "SpellDialogue3",
+    "ja_new": "これはアイテムに<Charged>チャージ</>効果を\n与えるカードだ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "SpellDialogue4",
+    "ja_new": "このスペルカードを使うには、\nまずカードを選ぶのだ……"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "ReverseDialogue2",
+    "ja_new": "タロットカードに使えば、その\n力を変えることができるぞ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "InventoryDialogue2Mobile",
+    "ja_new": "ボタンを使って、掴んだ\nアイテムを回転させろ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "InventoryDialogue2",
+    "ja_new": "{RotateImage}を使って、掴んだ\nアイテムを回転させろ。"
+  },
+  {
+    "namespace": "ST_Tutorial",
+    "key": "RestockDialogue2",
+    "ja_new": "持てるスロット数には\n限りがある。インベントリの\nスロット数が少ないほど、\n補充できる量も減るぞ。"
+  }
+]

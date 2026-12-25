@@ -1,0 +1,122 @@
+[
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeAquariusName",
+    "ja_new": "水瓶座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeAriesName",
+    "ja_new": "牡羊座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeCancerName",
+    "ja_new": "蟹座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeCapricornName",
+    "ja_new": "山羊座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeAriesLockedDescription",
+    "ja_new": "看板商品以外の\nアイテムをすべて\n破壊する。"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeGeminiName",
+    "ja_new": "双子座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradePiscesLockedDescription",
+    "ja_new": "1つのアイテムで\n<Amount>5</>を超える\nスタックを持つ。"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeSagitariusLockedDescription",
+    "ja_new": "同時に<Amount>6</>枚を超える\nタロットカードを\n所持する。"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeLeoName",
+    "ja_new": "獅子座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeLibraName",
+    "ja_new": "天秤座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradePiscesName",
+    "ja_new": "魚座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeVirgoLockedDescription",
+    "ja_new": "第<Amount>8</>週に到達する。"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeAquariusLockedDescription",
+    "ja_new": "インベントリを<Amount>500</>\n回補充する。"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeGeminiLockedDescription",
+    "ja_new": "タロットカードを\n<Amount>50</>枚逆位置にする。"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeSagittariusName",
+    "ja_new": "射手座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeScorpioName",
+    "ja_new": "蠍座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "SelectTradeButton",
+    "ja_new": "トレードを選択"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeScorpioLockedDescription",
+    "ja_new": "<Eldritch>異常</>アイテムだけで\nボックスを埋めて\n売却する。"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeTaurusName",
+    "ja_new": "牡牛座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeCapricornLockedDescription",
+    "ja_new": "<Amount>1</>個のアイテムで\n<Amount>4</>個以上の\nスロット補正を\n発動する。"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeVirgoName",
+    "ja_new": "乙女座"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeLeoLockedDescription",
+    "ja_new": "<Amount>2</>回連続で\n勝利する。"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeTaurusLockedDescription",
+    "ja_new": "「ギャンブラーの\n誤謬」で<Amount>4</>回連続で\n<img id=\"Money\" height=\"50\" width=\"desired\"/>を勝ち取る。"
+  },
+  {
+    "namespace": "ST_Trades",
+    "key": "TradeCancerLockedDescription",
+    "ja_new": "<Junk>ジャンク</>\nアイテムのみを\n売却してランに\n勝利する。"
+  }
+]

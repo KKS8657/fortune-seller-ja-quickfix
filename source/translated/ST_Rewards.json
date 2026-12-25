@@ -1,0 +1,92 @@
+[
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomCoatingRewardDescription",
+    "ja_new": "ランダムなタロットカード<Amount>1</>枚に{TarotCoating}を付与する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainAnomalousRewardDescription",
+    "ja_new": "ストックにランダムな<Eldritch>異常</>アイテムを<Amount>1</>個追加する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomEffectRewardDescription",
+    "ja_new": "効果を持たないランダムなアイテム<Amount>3</>個に{ItemEffect}を付与する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomCoatingRewardTitle",
+    "ja_new": "コーティング"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainAnomalousRewardTitle",
+    "ja_new": "呪物"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainContractRewardTitle",
+    "ja_new": "偽造サイン"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomEffectRewardTitle",
+    "ja_new": "フォーチュンクッキー"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainSpellCardTitle",
+    "ja_new": "無料スペル！"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "MoneyRewardDescription",
+    "ja_new": "<Money>+{Money}</><img id=\"Money\" height=\"50\" width=\"desired\"/>を獲得する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainContractRewardDescription",
+    "ja_new": "無料の契約を<Amount>1</>つ獲得する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "OrganRewardDescription",
+    "ja_new": "ランダムな臓器カードを<Amount>1</>枚獲得する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomItemsRewardDescription",
+    "ja_new": "ランダムな{ItemType}アイテムを<Amount>2</>個獲得する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainSpellCardDescription",
+    "ja_new": "スペルカードを最大<Amount>2</>枚獲得する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomItemsRewardTitle",
+    "ja_new": "福袋"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "MoneyRewardTitle",
+    "ja_new": "幸運のコイン"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "OrganRewardTitle",
+    "ja_new": "臓器提供"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "UpgradeTarotCardTitle",
+    "ja_new": "アップグレード"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "UpgradeTarotCardDescription",
+    "ja_new": "ランダムなタロットカード<Amount>1</>枚をアップグレードする。"
+  }
+]

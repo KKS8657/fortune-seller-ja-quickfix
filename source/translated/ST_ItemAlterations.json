@@ -1,0 +1,97 @@
+[
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "MagicDescription",
+    "ja_new": "アイテムのスコア獲得時、ランダムな小アルカナの進行度に<Amount>+1</>する。"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "GoldenDescription",
+    "ja_new": "アイテムのスコア獲得時、<Money>+1</><img id=\"Money\" height=\"50\" width=\"desired\"/>を得る。"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "BlessedDescription",
+    "ja_new": "アイテムのスコア獲得時、<Amount>1</>スタックを追加する。"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "BlessedName",
+    "ja_new": "祝福"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "EggDescription",
+    "ja_new": "アイテムを卵に変化させる。\n価値が<Multiplier>0.5x</>になる。"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "CounterfeitName",
+    "ja_new": "偽造"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "DiseasedName",
+    "ja_new": "汚染"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "EggName",
+    "ja_new": "卵化"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "FleshName",
+    "ja_new": "血肉"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "GoldenName",
+    "ja_new": "黄金"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "MirroredDescription",
+    "ja_new": "アイテムを左右反転させる。"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "DiseasedDescription",
+    "ja_new": "アイテムのスコア獲得時、価値が<Amount>+5</>増加する。"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "MagicName",
+    "ja_new": "魔力"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "MirroredName",
+    "ja_new": "鏡像"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "FleshDescription",
+    "ja_new": "価値を<Multiplier>4x</>にする。\n<Amount>3</>日後にアイテムを破壊する。"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "PolishedDescription",
+    "ja_new": "価値を<Multiplier>1x</>〜<Multiplier>3x</>にする。"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "PolishedName",
+    "ja_new": "研磨"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "TradeItemName",
+    "ja_new": "看板商品"
+  },
+  {
+    "namespace": "ST_ItemAlterations",
+    "key": "CounterfeitDescription",
+    "ja_new": "アイテムタイプを<Junk>ジャンク</>に変える。\n価値が<Multiplier>0.5x</>になる。"
+  }
+]

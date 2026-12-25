@@ -1,0 +1,572 @@
+[
+  {
+    "namespace": "ST_MenuContents",
+    "key": "WinTitleSuffix",
+    "ja_new": "！"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BreakdownBaseScoreTitle",
+    "ja_new": "(基本スコア)"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BreakdownItemEffectsTitle",
+    "ja_new": "(アイテム効果)"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BreakdownModifiersTitle",
+    "ja_new": "(スロット補正)"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BreakdownTarotAltTitle",
+    "ja_new": "(タロットカード)"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BreakdownTradeBonusTitle",
+    "ja_new": "(トレードボーナス)"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LoseTitleSuffix",
+    "ja_new": "。"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "AddAmountFormat",
+    "ja_new": "<AmountOutline>+{Amount}</>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SubAmountFormat",
+    "ja_new": "<AmountOutline>-{Amount}</>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "MoneyAmountFormat",
+    "ja_new": "<Money>{MoneyAmount}</><img id=\"Money\" height=\"50\" width=\"desired\"/>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "AddMoneyFormat",
+    "ja_new": "<MoneyOutline>+{Amount}</><img id=\"Money\" height=\"50\" width=\"desired\"/>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SubMoneyFormat",
+    "ja_new": "<MoneyOutline>-{Amount}</><img id=\"Money\" height=\"50\" width=\"desired\"/>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "AddMultFormat",
+    "ja_new": "<MultiplierOutline>+{Amount}x</>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SubMultFormat",
+    "ja_new": "<MultiplierOutline>-{Amount}x</>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "MultiplyFormat",
+    "ja_new": "<MultiplierOutline>{Multiplier}x</>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "AddPercentFormat",
+    "ja_new": "<PercentOutline>+{Amount}%</>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SubPercentFormat",
+    "ja_new": "<PercentOutline>-{Amount}%</>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "AddScoreFormat",
+    "ja_new": "<ScoreOutline>+{Amount}</>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SubScoreFormat",
+    "ja_new": "<ScoreOutline>-{Amount}</>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "StacksOutlineFormat",
+    "ja_new": "<StacksOutline>X{StacksAmount}</>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "AdditionalInfoTitle",
+    "ja_new": "追加情報："
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "ApplyOptionsButton",
+    "ja_new": "適用"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BackButtonTitle",
+    "ja_new": "戻る"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BaseMoneyTitle",
+    "ja_new": "基本"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BestBoxtTitle",
+    "ja_new": "最高ボックス"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageBrazilianPortugueseTitle",
+    "ja_new": "ポルトガル語（ブラジル）"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "DemoLockedContentDescription",
+    "ja_new": "製品版を購入するとアンロックされます。"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BuyingPhaseShopTitle",
+    "ja_new": "購入フェーズ"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageCatSpeakTitle",
+    "ja_new": "猫語"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "RewardPhaseTitle",
+    "ja_new": "報酬を選択！"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "MainMenuClearProfileButton",
+    "ja_new": "プロフィール消去"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "CodexButtonName",
+    "ja_new": "コーデックス"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "TradeChoiceCollapseTitle",
+    "ja_new": "折りたたむ"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "CompendiumTitle",
+    "ja_new": "図鑑"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "ShaderCompilationTitle",
+    "ja_new": "シェーダーをコンパイル中：{ShadersCompiledPercent}%"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BuyingPhaseContinueButton",
+    "ja_new": "次へ進む"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "MainMenuContinueButton",
+    "ja_new": "続ける"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "ContractsButtonTitle",
+    "ja_new": "契約"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "ContractsSignedTitle",
+    "ja_new": "契約"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "CreditsButtonTitle",
+    "ja_new": "クレジット"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "CurrentValueCards",
+    "ja_new": "現在："
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "RemainingCustomersTitle",
+    "ja_new": "残りの客 ({Amount})"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LoseScreenDayFormat",
+    "ja_new": "{Days}日目"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "DaysPassedTitle",
+    "ja_new": "日数"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "EndlessButton",
+    "ja_new": "エンドレスモード"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageEnglishTitle",
+    "ja_new": "英語"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "AllRunsTitle",
+    "ja_new": "累計"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "TradeChoiceExpandTitle",
+    "ja_new": "展開"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LeaderboardsLoadingFailed",
+    "ja_new": "ランキングの読み込みに失敗しました。{Platform}に接続されているか確認してください。"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BreakdownFillBonusTitle",
+    "ja_new": "充填ボーナス"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "FilledBoxesTitle",
+    "ja_new": "埋めたボックス ({Amount})"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "FreeShopRerollFormat",
+    "ja_new": "無料：<Amount>{Amount}</>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageFrenchTitle",
+    "ja_new": "フランス語"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "FriendsLeaderBoardTitle",
+    "ja_new": "フレンド"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageGermanTitle",
+    "ja_new": "ドイツ語"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "GlobalLeaderBoardTitle",
+    "ja_new": "グローバル"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "MoneyBreakdownGreed",
+    "ja_new": "強欲 ({Amount})"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "HoldToBuyTitle",
+    "ja_new": "長押しで購入"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageItalianTitle",
+    "ja_new": "イタリア語"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BreakdownItemsTitle",
+    "ja_new": "アイテム"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "ItemsButtonTitle",
+    "ja_new": "アイテム"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "ItemsSoldTitle",
+    "ja_new": "販売したアイテム"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageJapaneseTitle",
+    "ja_new": "日本語"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageKoreanTitle",
+    "ja_new": "韓国語"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LeaderboardTitle",
+    "ja_new": "ランキング"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LocalizationCreditsTitle",
+    "ja_new": "ローカライズ"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "MoneyEarnedTitle",
+    "ja_new": "お金"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "MainMenuNewRunButton",
+    "ja_new": "新規ラン"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "UnlockedContentPopup",
+    "ja_new": "新しい{UnlockType}をアンロック！"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "ConfirmPromptButtonNo",
+    "ja_new": "いいえ"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "MainMenuOptionsButton",
+    "ja_new": "オプション"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "RouletteOrganTitle",
+    "ja_new": "臓器"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BreakdownTitle",
+    "ja_new": "報酬"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "MainMenuQuitButton",
+    "ja_new": "終了"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "RetryButton",
+    "ja_new": "再び目覚める"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "DiscardButtonDescription",
+    "ja_new": "現在のインベントリをストックのアイテムと入れ替える。"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "RerollButtonName",
+    "ja_new": "リロール"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "RerollButtonDescription",
+    "ja_new": "ショップの品揃えをリロールする。"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "RerollRewardsDescription",
+    "ja_new": "報酬をリロールする。"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "DiscardButtonName",
+    "ja_new": "補充"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageRussianTitle",
+    "ja_new": "ロシア語"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SpellCardSelectionTitle",
+    "ja_new": "スペルカードを1枚選択してください。"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "TarotCardSelectionTitle",
+    "ja_new": "タロットカードを1枚選択してください。"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SellButtonTitle",
+    "ja_new": "売る"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SellCardDescription",
+    "ja_new": "売却：<Money>{MoneyAmount}</><img id=\"Money\" height=\"50\" width=\"desired\"/>"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageSimpChineseTitle",
+    "ja_new": "中国語（簡体字）"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SkipButtonTitle",
+    "ja_new": "スキップ"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageSpanishTitle",
+    "ja_new": "スペイン語"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SpecialThanksCreditsTitle",
+    "ja_new": "スペシャルサンクス"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SpellCardUnlockedName",
+    "ja_new": "スペルカード"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SpellCardsButtonTitle",
+    "ja_new": "スペルカード"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SpellsUsedTitle",
+    "ja_new": "使用したスペル"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "SpinButtonTitle",
+    "ja_new": "スピン"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageSwedishTitle",
+    "ja_new": "スウェーデン語"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "RouletteTarotTitle",
+    "ja_new": "タロット"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "TarotCardUnlockedName",
+    "ja_new": "タロットカード"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BreakdownTarotTitle",
+    "ja_new": "タロットカード"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "TarotCardsButtonTitle",
+    "ja_new": "タロットカード"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "ThisRunTitle",
+    "ja_new": "今回のラン"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BreakdownResultTitle",
+    "ja_new": "合計"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "TotalTitle",
+    "ja_new": "合計"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "TradeUnlockedName",
+    "ja_new": "トレード"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "TradesButtonTitle",
+    "ja_new": "トレード"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LanguageTradChineseTitle",
+    "ja_new": "中国語（繁体字）"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "UnlockedByFormat",
+    "ja_new": "アンロック条件：\n{Value}"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "UseButtonTitle",
+    "ja_new": "使う"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "CurrentWeekFormat",
+    "ja_new": "第{WeekNumber}週"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "TradeSelectionTitle",
+    "ja_new": "あなたは何者？"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "WishlistButton",
+    "ja_new": "Steamでウィッシュリストに追加！"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "ConfirmPromptButtonYes",
+    "ja_new": "はい"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "LoseTitle",
+    "ja_new": "敗北"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "WinTitle",
+    "ja_new": "勝利"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "BreakdownFormat",
+    "ja_new": "{Category}：{Score}"
+  },
+  {
+    "namespace": "ST_MenuContents",
+    "key": "PluralDayAmount",
+    "ja_new": "{DayAmount}日"
+  }
+]

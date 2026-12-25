@@ -1,0 +1,92 @@
+[
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomCoatingRewardDescription",
+    "ja_new": "ランダムな\nタロットカード\n<Amount>1</>枚に{TarotCoating}を\n付与する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainAnomalousRewardDescription",
+    "ja_new": "ストックに\nランダムな<Eldritch>異常</>\nアイテムを<Amount>1</>\n個追加する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomEffectRewardDescription",
+    "ja_new": "効果を持たない\nランダムなアイテム\n<Amount>3</>個に{ItemEffect}を\n付与する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomCoatingRewardTitle",
+    "ja_new": "コーティング"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainAnomalousRewardTitle",
+    "ja_new": "呪物"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainContractRewardTitle",
+    "ja_new": "偽造サイン"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomEffectRewardTitle",
+    "ja_new": "フォーチュンクッキー"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainSpellCardTitle",
+    "ja_new": "無料スペル！"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "MoneyRewardDescription",
+    "ja_new": "<Money>+{Money}</><img id=\"Money\" height=\"50\" width=\"desired\"/>を\n獲得する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainContractRewardDescription",
+    "ja_new": "無料の契約を<Amount>1</>つ\n獲得する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "OrganRewardDescription",
+    "ja_new": "ランダムな\n臓器カードを<Amount>1</>\n枚獲得する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomItemsRewardDescription",
+    "ja_new": "ランダムな{ItemType}\nアイテムを<Amount>2</>\n個獲得する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainSpellCardDescription",
+    "ja_new": "スペルカードを最大\n<Amount>2</>枚獲得する。"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "GainRandomItemsRewardTitle",
+    "ja_new": "福袋"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "MoneyRewardTitle",
+    "ja_new": "幸運のコイン"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "OrganRewardTitle",
+    "ja_new": "臓器提供"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "UpgradeTarotCardTitle",
+    "ja_new": "アップグレード"
+  },
+  {
+    "namespace": "ST_Rewards",
+    "key": "UpgradeTarotCardDescription",
+    "ja_new": "ランダムな\nタロットカード\n<Amount>1</>枚を\nアップグレードする。"
+  }
+]

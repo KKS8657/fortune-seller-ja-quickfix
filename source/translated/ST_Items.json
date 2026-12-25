@@ -1,0 +1,417 @@
+[
+  {
+    "namespace": "ST_Items",
+    "key": "CapricorniStatuetteGimickDescription",
+    "ja_new": "スロット補正が発動するたび、価値<Amount>+100</>。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "LibranJusticeGimickDescription",
+    "ja_new": "このアイテムが販売されるたび、価値<Amount>+10</>。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "ScorpionicSpecimenGimickDescription",
+    "ja_new": "<Organic>有機物</>アイテムが販売されるたび、価値<Amount>+10</>。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "VirgoanNecklaceGimickDescription",
+    "ja_new": "小アルカナのランク1つにつき、価値<Amount>+10</>。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "TauriLougeGimickDescription",
+    "ja_new": "所持している<img id=\"Money\" height=\"50\" width=\"desired\"/>1つにつき、価値<Amount>+10</>。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "PisceanVialGimickDescription",
+    "ja_new": "1週間経過するたび、<Amount>+1</>スタック。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "ArietisCorpseGimickDescription",
+    "ja_new": "アイテムが破壊されるたび、価値<Amount>+25</>。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "AbnormalRodentName",
+    "ja_new": "異形のネズミ"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "AlchemyItemTypeName",
+    "ja_new": "錬金術"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "EldritchItemTypeName",
+    "ja_new": "異常"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "AntiqueItemTypeName",
+    "ja_new": "骨董品"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "AquariaExtractName",
+    "ja_new": "水瓶座の抽出液"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "ArietisCorpseName",
+    "ja_new": "牡羊座の亡骸"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "BottlesOfGinName",
+    "ja_new": "ジンの瓶"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "BrassLanternName",
+    "ja_new": "真鍮のランタン"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "BufotalinName",
+    "ja_new": "ブフォタリン"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "CansName",
+    "ja_new": "缶"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "CapricorniStatuetteName",
+    "ja_new": "山羊座の小像"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "CarcinusAlembicName",
+    "ja_new": "蟹座の蒸留器"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "CeremonialShearsName",
+    "ja_new": "儀式の鋏"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "AnomalousDescription",
+    "ja_new": "あらゆるアイテムタイプとして扱われる。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "CradleBerryName",
+    "ja_new": "ゆりかごの実"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "LeonRugGimickDescription",
+    "ja_new": "客のインベントリが常に満杯として扱われる。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "DarkAmuletsName",
+    "ja_new": "闇の護符"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "DivinationTableName",
+    "ja_new": "占術台"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "DusterName",
+    "ja_new": "はたき"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "DustyLampName",
+    "ja_new": "埃かぶったランプ"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "EggName",
+    "ja_new": "卵"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "EyeBobberName",
+    "ja_new": "目玉の浮き瓶"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "FloralGemName",
+    "ja_new": "花露ジェル"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "ForeignStringsName",
+    "ja_new": "異国の弦楽器"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "GeminusCocktailName",
+    "ja_new": "双子座のカクテル"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "GetFitQuickName",
+    "ja_new": "即効ダイエット！"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "HandcuffsName",
+    "ja_new": "手錠"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "HeirloomItemTypeName",
+    "ja_new": "家宝"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "HelpfulExtractorName",
+    "ja_new": "便利な抽出器"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "HunterName",
+    "ja_new": "狩人"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "SagittariiVaseGimickDescription",
+    "ja_new": "このアイテムのみを販売した場合：\nランダムなコモンのタロットカードを<Amount>1</>枚得る。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "GeminusCocktailGimickDescription",
+    "ja_new": "カードを逆位置にするたび、価値<Amount>+25</>。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "IntravenousMixName",
+    "ja_new": "点滴混合液"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "JollyJestersName",
+    "ja_new": "陽気な道化師"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "JunkItemTypeName",
+    "ja_new": "ジャンク"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "KingsKudzuName",
+    "ja_new": "王者の葛"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "LeonRugName",
+    "ja_new": "獅子座の敷物"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "LibranJusticeName",
+    "ja_new": "天秤座の正義"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "LittleLolitaName",
+    "ja_new": "リトル・ロリータ"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "MetroClockName",
+    "ja_new": "気象時計"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "MournfulMirrorName",
+    "ja_new": "嘆きの鏡"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "MyiaticCervidName",
+    "ja_new": "蛆湧く鹿"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "NightshadeName",
+    "ja_new": "ナイトシェード"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "NurseryCompanionName",
+    "ja_new": "ゆりかごの相棒"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "LockedItemDescription",
+    "ja_new": "トレードをさらに獲得する。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "OldScimitarName",
+    "ja_new": "古びた曲刀"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "FrogCapName",
+    "ja_new": "滲み出るアミガサタケ"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "OpaqueFluidName",
+    "ja_new": "濁った液体"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "OrganicItemTypeName",
+    "ja_new": "有機物"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "OrganicGemName",
+    "ja_new": "生きた宝石"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "OvergrownCherubName",
+    "ja_new": "蔓這う天使像"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "WeirdBunName",
+    "ja_new": "原卵"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "PasserineWingName",
+    "ja_new": "小鳥の翼"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "PisceanVialName",
+    "ja_new": "魚座の小瓶"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "PointingPendantName",
+    "ja_new": "指差すペンダント"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "PseudoscienceGlobeName",
+    "ja_new": "疑似科学の地球儀"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "RadiatingJugName",
+    "ja_new": "放射性の水差し"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "CarciniAlembicGimickDescription",
+    "ja_new": "効果から得る価値が<Multiplier>2倍</>になる。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "SacrificialLambName",
+    "ja_new": "生贄の子羊"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "SagittariiVaseName",
+    "ja_new": "射手座の花瓶"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "ScopusFlowerName",
+    "ja_new": "凝視の花"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "ScorpionicSpecimenName",
+    "ja_new": "蠍座の標本"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "SewingKitName",
+    "ja_new": "裁縫セット"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "SightedKeyName",
+    "ja_new": "瞳の鍵"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "SpiritPhoneName",
+    "ja_new": "霊界電話"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "StimulantInhalerName",
+    "ja_new": "興奮剤吸入器"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "TalismanName",
+    "ja_new": "護符"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "TauriLoungeName",
+    "ja_new": "牡牛座のソファ"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "TheGrandfatherName",
+    "ja_new": "グランドファーザー"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "ToddlersTeethName",
+    "ja_new": "幼子の乳歯"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "ItemScoreDisplay",
+    "ja_new": "価値：<Score>{ItemValue}</>"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "VintageCouchName",
+    "ja_new": "ヴィンテージソファ"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "VirgoanNecklaceName",
+    "ja_new": "乙女座のネックレス"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "WildcardItemTypeName",
+    "ja_new": "ワイルドカード"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "AquariaExtractGimickDescription",
+    "ja_new": "常にインベントリに出現する。"
+  },
+  {
+    "namespace": "ST_Items",
+    "key": "AdditionalItemInfoFormat",
+    "ja_new": "{InfoType}：\n{InfoDescription}"
+  }
+]

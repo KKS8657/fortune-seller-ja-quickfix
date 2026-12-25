@@ -1,0 +1,30 @@
+name: Validate Translations & Package
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate translation parity, tags, placeholders, and locres byte budget
+        run: python scripts/validate_translations.py
+
+      - name: Check for accidental local absolute paths or machine-specific strings
+        run: |
+          if grep -rnE '([A-Za-z]:\\Users\\|[A-Za-z]:\\CodexCLI|FortuneSellerfOtKg)' scripts/ apply_mod.ps1 restore_original.ps1 README.md HANDOFF_FOR_LLM.md; then
+            echo "ERROR: Local machine-specific path or identifier detected!"
+            exit 1
+          fi
+          echo "No local machine-specific paths detected."

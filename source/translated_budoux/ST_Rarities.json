@@ -1,0 +1,22 @@
+[
+  {
+    "namespace": "ST_Rarities",
+    "key": "CommonName",
+    "ja_new": "コモン"
+  },
+  {
+    "namespace": "ST_Rarities",
+    "key": "LegendaryName",
+    "ja_new": "レジェンダリー"
+  },
+  {
+    "namespace": "ST_Rarities",
+    "key": "RareName",
+    "ja_new": "レア"
+  },
+  {
+    "namespace": "ST_Rarities",
+    "key": "UncommonName",
+    "ja_new": "アンコモン"
+  }
+]

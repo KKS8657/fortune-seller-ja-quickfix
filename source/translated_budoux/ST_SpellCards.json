@@ -1,0 +1,207 @@
+[
+  {
+    "namespace": "ST_SpellCards",
+    "key": "GamblersFallacyDescription",
+    "ja_new": "<Percent>50/50%</>の確率で、\n所持している<img id=\"Money\" height=\"50\" width=\"desired\"/>が\n2倍になるか、\nすべて失う。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "AltiareName",
+    "ja_new": "アルティアーレ"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "EnchantDescription",
+    "ja_new": "選択した\nタロットカードに\nランダムな\nコーティングを<Amount>1</>つ\n付与する。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "ItemAlterationSpellCardDescription",
+    "ja_new": "選択したアイテム<Amount>1</>\nつに「{ItemAlteration}」を\n付与する。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "AscendName",
+    "ja_new": "昇華"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "MoonlightDescription",
+    "ja_new": "明日の月を\nランダムな\nムーンイベントに\n変更する。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "SleightOfHandDescription",
+    "ja_new": "現在の\nスロット補正を\nすべてプラスの\nワイルド補正に\n変更する。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "MoonlightLockedDescription",
+    "ja_new": "すべての\nムーンイベントを\n完了する。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "DemandName",
+    "ja_new": "要求"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "TenderizeLockedDescription",
+    "ja_new": "価値が<Amount>800</>\n以上のアイテムを\n破壊する。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "WitherDescription",
+    "ja_new": "選択したアイテムを\n破壊する。\n<Money>+2</><img id=\"Money\" height=\"50\" width=\"desired\"/>を得る。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "EnchantName",
+    "ja_new": "エンチャント"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "FloodName",
+    "ja_new": "奔流"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "ImbueLockedDescription",
+    "ja_new": "小アルカナで\nストレートを作る。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "GamblersFallacyName",
+    "ja_new": "ギャンブラーの誤謬"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "HarvestName",
+    "ja_new": "収穫"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "HarvestLockedDescription",
+    "ja_new": "手札をすべて\n臓器カードで\n埋める。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "EnchantLockedDescription",
+    "ja_new": "手札をすべて\nコーティング付きの\nタロットカードで\n埋める。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "MirrorDescription",
+    "ja_new": "選択したアイテム<Amount>1</>\nつを左右反転する。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "IgniteName",
+    "ja_new": "点火"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "ImbueName",
+    "ja_new": "魔力注入"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "IncubateName",
+    "ja_new": "孵化"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "InfectName",
+    "ja_new": "感染"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "AltiareDescription",
+    "ja_new": "ランダムな\n小アルカナを<Amount>1</>つ\nレベルアップする。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "MidasTouchName",
+    "ja_new": "ミダスの手"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "MirrorName",
+    "ja_new": "ミラー"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "MoonlightName",
+    "ja_new": "月光"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "AltiareLockedDescription",
+    "ja_new": "<Amount>1</>回の\nランですべての\n小アルカナを\n最高ランクにする。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "RefineName",
+    "ja_new": "精錬"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "HarvestDescription",
+    "ja_new": "客を永久に<Amount>1</>\n人取り除く。\nランダムな\n臓器カードを\n1枚得る。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "ReverseName",
+    "ja_new": "リバース"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "ReverseDescription",
+    "ja_new": "選択した\nタロットカード<Amount>1</>\n枚を逆位置にする。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "ReverseAdditionalInfo",
+    "ja_new": "カードを逆位置にすると、異なる効果を発揮する。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "DemandDescription",
+    "ja_new": "アイテムを1つ\n選択し、同じ\nタイプのアイテムを\n<Amount>1</>つ得る。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "IncubateLockedDescription",
+    "ja_new": "アイテムを<Amount>1000</>\n個販売する。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "InfectLockedDescription",
+    "ja_new": "<Amount>1</>回のランで\n看板商品を<Amount>50</>\n回販売する。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "SleightOfHandName",
+    "ja_new": "手先の早業"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "GamblersFallacyLockedDescription",
+    "ja_new": "ルーレットを<Amount>100</>\n回回す。"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "TenderizeName",
+    "ja_new": "軟化"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "ThunderName",
+    "ja_new": "雷撃"
+  },
+  {
+    "namespace": "ST_SpellCards",
+    "key": "WitherName",
+    "ja_new": "枯死"
+  }
+]

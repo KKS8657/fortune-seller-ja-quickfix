@@ -1,0 +1,122 @@
+[
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "MinorArcanaLevelRequirement",
+    "ja_new": "({CurrentAmount}/{TotalAmount}個売却)"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "SimpleCardValueAceName",
+    "ja_new": "A"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueAceName",
+    "ja_new": "エース"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CupsName",
+    "ja_new": "カップ"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueEightName",
+    "ja_new": "8"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueFiveName",
+    "ja_new": "5"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueFourName",
+    "ja_new": "4"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "SimpleCardValueJackName",
+    "ja_new": "J"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueJackName",
+    "ja_new": "ジャック"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "SimpleCardValueKingName",
+    "ja_new": "K"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueKingName",
+    "ja_new": "キング"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueNineName",
+    "ja_new": "9"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "PentaclesName",
+    "ja_new": "ペンタクル"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "SimpleCardValueQueenName",
+    "ja_new": "Q"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueQueenName",
+    "ja_new": "クイーン"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueSevenName",
+    "ja_new": "7"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueSixName",
+    "ja_new": "6"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "SwordsName",
+    "ja_new": "ソード"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueTenName",
+    "ja_new": "10"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueThreeName",
+    "ja_new": "3"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "CardValueTwoName",
+    "ja_new": "2"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "WandsName",
+    "ja_new": "ワンド"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "MinorArcanaNameFormat",
+    "ja_new": "{CardSuit}の{CardValue}"
+  },
+  {
+    "namespace": "ST_MinorArcanas",
+    "key": "MinorArcanaDescription",
+    "ja_new": "{ItemType}アイテムの価値が<Multiplier>{MultiplierAmount}x</>になる。"
+  }
+]

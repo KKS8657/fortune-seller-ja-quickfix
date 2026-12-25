@@ -1,0 +1,267 @@
+[
+  {
+    "namespace": "ST_Options",
+    "key": "UIVolumeDescription",
+    "ja_new": "UIの音量を調整します。例：\nボタンにカーソルを合わせたときの効果音など。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "EffectsVolumeDescription",
+    "ja_new": "効果音の音量を調整します。例：\nアイテムを掴む・置くときの音など。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "FPSLimitOptionsMobileDescription",
+    "ja_new": "ゲームの最大フレームレートを調整します。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "FPSLimitOptionsDescription",
+    "ja_new": "ゲームの最大フレームレートを調整します。\n無制限にすると、GPUやCPUの使用率が過度に高くなり、発熱の原因になる場合があります。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "MasterVolumeDescription",
+    "ja_new": "ゲーム全体の音量を調整します。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "MusicVolumeDescription",
+    "ja_new": "BGMの音量を調整します。例：\n環境音楽の音量など。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ResolutionDescription",
+    "ja_new": "ゲームの解像度を調整します：\nフルスクリーン - レンダリング解像度を変更します。\n\nウィンドウ - ウィンドウサイズを変更します。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "GameSpeedDescription",
+    "ja_new": "レシート精算など、さまざまなゲーム演出の速度を調整します。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "MobileGrabOffsetDescription",
+    "ja_new": "掴んだアイテムの画面上の表示位置を調整します。指でアイテムが隠れるのを防ぐのに役立ちます。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ApplySettingsConfirmationTitle",
+    "ja_new": "設定を適用"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ClearSaveFileFirstWarning",
+    "ja_new": "本当によろしいですか？"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "AudioOptionsTitle",
+    "ja_new": "オーディオ"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "BlackboardDrawingTitle",
+    "ja_new": "黒板への書き込み"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ClearSaveOptionTitle",
+    "ja_new": "セーブデータ消去"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ClearSaveFileTitle",
+    "ja_new": "セーブデータの消去"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "EffectsVolumeTitle",
+    "ja_new": "効果音の音量"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "FPSLimitOptionsTitle",
+    "ja_new": "フレームレート上限"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "WindowModeOptionFullscreen",
+    "ja_new": "フルスクリーン"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "FullscreenModeDescription",
+    "ja_new": "フルスクリーン - 排他フルスクリーンで画面全体に表示し、解像度を変更できます。\n\nボーダーレスウィンドウ - 枠なしで画面全体に表示します。\n\nウィンドウ - ウィンドウモードで表示し、解像度を変更できます。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "FullscreenModeTitle",
+    "ja_new": "画面モード"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "GameSpeedTitle",
+    "ja_new": "ゲーム速度"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "GeneralOptionsTitle",
+    "ja_new": "一般"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "MobileGrabOffsetTitle",
+    "ja_new": "掴み位置の調整"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "HighOptionSelection",
+    "ja_new": "高"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "InstantSellDescription",
+    "ja_new": "オンにすると、販売のすべての処理が即座に完了します。動作に不具合が生じる可能性があるため、必要な場合のみ使用してください。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ScientificNotationDescription",
+    "ja_new": "オンにすると、大きな数値が省略表記ではなく指数表記（科学的記数法）で表示されます。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "InstantSellTitle",
+    "ja_new": "即時販売"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "LowOptionSelection",
+    "ja_new": "低"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "MasterVolumeTitle",
+    "ja_new": "マスター音量"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "MediumOptionSelection",
+    "ja_new": "中"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "MusicVolumeTitle",
+    "ja_new": "BGMの音量"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "OffOptionSelection",
+    "ja_new": "オフ"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "OnOptionSelection",
+    "ja_new": "オン"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ParticlesOptionsTitle",
+    "ja_new": "パーティクル"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ResolutionTitle",
+    "ja_new": "解像度"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ScientificNotationTitle",
+    "ja_new": "指数表記"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ClearSaveFileDescription",
+    "ja_new": "この項目を選択するとセーブファイルが消去され、すべてのデータが削除されます。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ShowInfoOnTarotCardTitle",
+    "ja_new": "カード進捗の表示"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ShowInfoOnTarotCardDescription",
+    "ja_new": "タロットカードの現在の進行状況をカード上に直接表示します。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "VSyncOptionsDescription",
+    "ja_new": "ゲームのフレームレートをモニターのリフレッシュレートに同期します。\n画面のティアリングを防ぎますが、入力遅延が増加する場合があります。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ClearSaveFileSecondWarning",
+    "ja_new": "これまでの進行状況がすべて削除され、元に戻すことはできません。本当に、本当によろしいですか？"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ParticlesOptionsDescription",
+    "ja_new": "パーティクルの表示を切り替えます。オフにするとパフォーマンスが大幅に向上します。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "BlackboardDrawingDescription",
+    "ja_new": "黒板に文字や絵を書き込む機能のオン／オフを切り替えます。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "SoftwareCursorDescription",
+    "ja_new": "カスタムカーソルの使用を切り替えます。オフにすると操作の応答性が向上します。"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "UIVolumeTitle",
+    "ja_new": "UIの音量"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "UnlimitedOptionSelection",
+    "ja_new": "無制限"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "UnsavedSettingsPromptTitle",
+    "ja_new": "未保存の変更"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "SoftwareCursorTitle",
+    "ja_new": "カスタムカーソル"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "VSyncOptionsTitle",
+    "ja_new": "垂直同期"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "VideoOptionsTitle",
+    "ja_new": "ビデオ"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "WindowModeOptionWindowed",
+    "ja_new": "ウィンドウ"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "WindowModeOptionWindowedFullscreen",
+    "ja_new": "ボーダーレスウィンドウ"
+  },
+  {
+    "namespace": "ST_Options",
+    "key": "ApplySettingsConfirmationMessage",
+    "ja_new": "変更を適用しますか？"
+  }
+]

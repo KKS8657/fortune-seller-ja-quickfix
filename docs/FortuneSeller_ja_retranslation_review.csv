@@ -1,0 +1,1940 @@
+﻿namespace,key,en,ja_old,ja_new,changed
+ST_Buyables,FreeLable,<Money>Free!</>,<Money>無料！</>,<Money>無料！</>,NO
+ST_Buyables,AdditionalTarotCardName,Hidden Card,隠しカード,隠しカード,NO
+ST_Buyables,SpellboxDescription,Lets you choose <Amount>{CardAmount}</> Spell Card.,スペルカードを<Amount>{CardAmount}</>選択してください。,"スペルカードを
+<Amount>{CardAmount}</>枚選べる。",YES
+ST_Buyables,TarotboxDescription,Lets you choose <Amount>{CardAmount}</> Tarot Card.,タロットカードを<Amount>{CardAmount}</>選択してください。,"タロットカードを
+<Amount>{CardAmount}</>枚選べる。",YES
+ST_Buyables,AdditionalTarotCardDescription,Reveal another card.,もう1枚カードを公開する。,"カードをもう
+1枚公開する。",YES
+ST_Buyables,SaleLable,Sale!,セール！,セール！,NO
+ST_Buyables,SmallSpellboxName,Spell Box,スペルボックス,スペルボックス,NO
+ST_Buyables,SmallTarotboxName,Tarot Box,タロットボックス,タロットボックス,NO
+ST_Buyables,UpgradeLable,Upgrade!,アップグレード！,アップグレード！,NO
+ST_Codex,AutoTranslationCodexButton,Auto Translation,自動翻訳,自動翻訳,NO
+ST_Codex,BuyingPhaseCodexTitle,Buying Phase,購入フェーズ,購入フェーズ,NO
+ST_Codex,CompendiumCodexTitle,Compendium,概要,図鑑,YES
+ST_Codex,ContractsCodexTitle,Contracts,契約,契約,NO
+ST_Codex,ContractsCodexDescription,"Contracts are passive effects that cannot be interacted with. They can be signed in the buying phase, but instead of costing money, they give you some kind of debuff as payment.
+​
+You can have <Amount>5</> unique contracts at once, but if you sign a contract you already have, it will give you another instance of that effect.
+​
+If one of your contracts disappears in any way, the passive effect will disappear, but all payments are permanent; there are no refunds.","契約は、相互作用することはできないパッシブな効果です。契約は購入フェーズに締結することができますが、金銭を支払う代わりに何らかのデバフを受け取ることになります。
+
+一度に<Amount>を5</>つ持つことができますが、すでに持っている契約書に再度サインをすると、その効果がもう1つ追加されます。
+
+何らかの理由で契約の1つが消滅した場合は、パッシブ効果は消滅しますが、すべての支払いは永続的なものであり、返金はありません。","契約は直接操作できないパッシブ効果です。購入フェーズで締結できますが、お金を支払う代わりに何らかのデバフを代償として受け取ることになります。
+​
+同時に所持できる契約は<Amount>5</>種類までですが、すでに所持している契約をもう一度締結すると、同じ効果がさらに1つ追加されます。
+​
+何らかの方法で契約が消滅した場合、そのパッシブ効果は失われますが、支払った代償は永続的に残ります。返金はありません。",YES
+ST_Codex,CustomersCodexTitle,Customers,客,客,NO
+ST_Codex,DebtCodexTitle,Debt,負債,負債,NO
+ST_Codex,DebtCodexDescription,"Debt is the amount of score you need to earn to complete a day.
+It increases each day, and if you run out of customers before you pay back the daily debt, you lose.","負債とは、1日を完了するために獲得する必要のあるスコアの量のことです。
+負債は毎日増えていき、その日の借金を返す前に客がいなくなると負けとなる。","負債とは、1日をクリアするために稼ぐ必要があるスコアの目標値です。
+負債は毎日増加し、その日の負債を返済する前に客がいなくなると敗北となります。",YES
+ST_Codex,TarotAndSpellBoxesCodexDescription,"During the buying phase, you can buy both tarot boxes and spell boxes. They start off by showing you one revealed card, and you can pay to reveal up to <Amount>2</> more cards to choose from.",購入フェーズでは、タロットボックスとスペルボックスの両方を購入できます。最初は1枚のカードが公開されており、追加料金を支払うことで、最大<Amount>2</>枚までのカードをさらに公開し、その中から選ぶことができます。,購入フェーズでは、タロットボックスとスペルボックスを購入できます。最初は1枚のカードが公開されており、お金を支払うことでさらに最大<Amount>2</>枚のカードを公開して選択肢を増やすことができます。,YES
+ST_Codex,CustomersCodexDescription,"Each day has a number of customers for you to sell items to. Some customers prefer certain item types, while others don’t.
+
+Their preferences determine which slot modifiers will appear in the customers inventory. If the customers doesn't have any preferences the slot modifiers will be randomized.","毎日、アイテムを販売できる客の数が決まっています。特定のアイテムを好む客もいれば、そうでない客もいます。
+
+客の好みによって、どのスロット変更子が客のインベントリに表示されるかが決まります。顧客の好みがない場合は、スロット変更子はランダムに表示されます。","毎日、決まった人数の客にアイテムを販売します。特定のアイテムタイプを好む客もいれば、特に好みのない客もいます。
+
+客の好みによって、その客のインベントリにどのスロット補正が出現するかが決まります。好みのない客の場合、スロット補正はランダムになります。",YES
+ST_Codex,ItemTypesCodexDescription,"Each item has one of the following types:
+- <Junk>Junk</>
+- <Heirloom>Heirloom</>
+- <Antique>Antique</>
+- <Organic>Organic</>
+- <Alchemy>Alchemical</>
+- <Eldritch>Anomalous</>
+
+<Junk>Junk</> items are worth very little but are also very small so they can be used to fill out boxes.
+
+<Eldritch>Anomalous</> items are worth a lot but are also very big. They will also act like they're any of the other item types, like a wildcard.
+
+<Heirloom>Heirloom</>, <Antique>Antique</>, <Organic>Organic</> and <Alchemy>Alchemical</> items all behave the same way. 
+When one of them are sold they will increase the progress of their respective Minor Arcana.","各アイテムは、以下のいずれかのタイプに分類されます：
+- <Junk>ジャンク品</>
+- <Heirloom>家宝</>
+- <Antique>骨董品</>
+- <Organic>オーガニック品</>
+- <Alchemy>錬金術品</>
+- <Eldritch>異質品</>
+
+<Junk>ジャンク品</>には価値がほとんどありませんが、大きさが非常に小さいため、ボックスを埋めるのに利用できます。
+
+<Eldritch>異質品</>は価値が高いですが、大きさも非常に大きいです。また、ワイルドカードのように、他のどのアイテムタイプとしても機能することが可能です。
+
+<Heirloom>家宝</>、<Antique>骨董品</>、<Organic>オーガニック品</>、および<Alchemy>錬金術品</>のアイテムは、すべて同じように動作します。
+これらのいずれかが売却されると、それぞれの小アルカナの進行度が増加します。","すべてのアイテムは以下のいずれかのタイプを持っています：
+- <Junk>ジャンク</>
+- <Heirloom>家宝</>
+- <Antique>骨董品</>
+- <Organic>有機物</>
+- <Alchemy>錬金術</>
+- <Eldritch>異常</>
+
+<Junk>ジャンク</>アイテムは価値が非常に低いものの、サイズがとても小さいため、ボックスの隙間を埋めるのに役立ちます。
+
+<Eldritch>異常</>アイテムは価値が非常に高い反面、サイズもとても大きいです。また、ワイルドカードのように他のすべてのアイテムタイプとして扱われます。
+
+<Heirloom>家宝</>、<Antique>骨董品</>、<Organic>有機物</>、<Alchemy>錬金術</>のアイテムはすべて同じように機能します。
+これらを販売すると、それぞれに対応する小アルカナの進行度が増加します。",YES
+ST_Codex,SignatureItemCodexDescription,"Each trade has <Amount>1</> unique signature item. They have a special effect that changes how they behave compared to the rest of the items in the game.
+
+A signature item cannot be destroyed; there will always be at least <Amount>1</>.
+
+They can't have any alterations on them, only item effects.","各交易には<Amount>1</>ユニークな看板商品があります。それらはゲーム内の他のアイテムと比較して挙動が変化する特別な効果を持っています。
+
+看板商品は破壊することができず、常に<Amount>1</>は存在します。
+
+看板商品には、いかなる変更も加えられません。","各トレードには固有の看板商品が<Amount>1</>つあります。看板商品は特別な効果を持っており、他のアイテムとは異なる挙動をします。
+
+看板商品は破壊できず、常に最低<Amount>1</>つは残ります。
+
+看板商品にはアイテム変質を付与できず、アイテム効果のみ付与できます。",YES
+ST_Codex,WeeksCodexDescription,"Each week is composed of <Amount>5</> days, and after completing the fourth week, you win the game. After that, you get the option to continue in the endless mode.",各週は<Amount>5</>日で構成され、4週目をクリアするとゲームに勝利します。その後、エンドレスモードに進むことができる。,1週間は<Amount>5</>日間で構成されており、4週目をクリアするとゲームに勝利します。その後はエンドレスモードで続けることもできます。,YES
+ST_Codex,EndlessModeCodexTitle,Endless Mode,エンドレスモード,エンドレスモード,NO
+ST_Codex,FillBonusCodexTitle,Fill Bonus,充填ボーナス,充填ボーナス,NO
+ST_Codex,InventoryCodexTitle,Inventory,インベントリ,インベントリ,NO
+ST_Codex,ItemAlterationsCodexTitle,Item Alterations,アイテムの変更,アイテム変質,YES
+ST_Codex,ItemEffectsCodexTitle,Item Effects,アイテムの効果,アイテム効果,YES
+ST_Codex,ItemSizeCodexTitle,Item Size,アイテムの大きさ,アイテムサイズ,YES
+ST_Codex,ItemSupplyCodexTitle,Item Supply,アイテムの在庫,ストック,YES
+ST_Codex,ItemTypesCodexTitle,Item Types,アイテムの種類,アイテムタイプ,YES
+ST_Codex,ItemValueCodexTitle,Item Value,アイテムの価値,アイテム価値,YES
+ST_Codex,ItemsCodexTitle,Items,アイテム,アイテム,NO
+ST_Codex,ItemsCodexDescription,"Items are the objects you sell to customers to try to repay the debt each day. Whenever you sell an item to a customer, it will reappear in your supply.",アイテムとは、あなたが毎日負債を返済するために顧客に売る品物のことです。アイテムを客に売るたびに、そのアイテムは再び在庫に追加されます。,アイテムは、毎日の負債を返済するために客へ販売する品物です。客に販売したアイテムは、再びストックに戻ります。,YES
+ST_Codex,ItemAlterationsCodexDescription,"Items can have alterations that affect the item itself in different ways.
+These are permanent, once an alteration has been applied, it can’t be changed.","アイテムには、アイテム自体に様々な影響を与える変更を施すことができます。
+この変更は永久的なものであり、一度変更を加えると元に戻すことはできません。","アイテムには、そのアイテム自体に様々な影響を与える「アイテム変質」が付与されることがあります。
+変質は永続的であり、一度付与されると変更できません。",YES
+ST_Codex,ItemEffectsCodexDescription,"Items can have effects that affect how it interacts with items around itself. 
+
+These are the available effects:
+- <Charged>Charge</>
+- <Fire>Ignite</>
+- <Wave>Wave</>
+
+If an effect covers half of another item, half of that items value will be boosted. So to get the full effect, an item needs to be fully covered.
+
+If you manage to get multiple effects overlapping on the same item it will get multiplied for each effect.","アイテムは、周囲のアイテムとの相互作用に影響を与える効果を設定することができます。
+
+使用可能な効果は以下の通りです：
+- <Charged>チャージ</>。
+- <Fire>イグナイト</>。
+- <Wave>ウェーブ</>。
+
+効果が他のアイテムの半分をカバーしている場合、そのアイテムの半分の値がブーストされます。そのため、効果を完全に得るためには、アイテムが完全にカバーされている必要があります。
+
+同じアイテムに複数の効果が重なった場合は、それぞれの効果に乗算されます。","アイテムには、周囲のアイテムとの相互作用に影響を与える「アイテム効果」が付与されることがあります。
+
+アイテム効果は以下の3種類です：
+- <Charged>チャージ</>
+- <Fire>フレイム</>
+- <Wave>ウェーブ</>
+
+ある効果が別のアイテムの半分だけを覆っている場合、そのアイテムの価値の半分だけが強化されます。効果の恩恵を最大限に得るには、アイテム全体を覆う必要があります。
+
+同じアイテムに複数の効果が重なった場合、それぞれの効果が乗算されます。",YES
+ST_Codex,StacksCodexDescription,Items can have stacks on them. They determine how many times an item scores and how many times it triggers the effect of tarot cards.,アイテムはスタックを持つことができます。スタックは、アイテムの得点とタロットカードの効果の誘発回数を決定します。,アイテムにはスタックが付与されることがあります。スタックは、そのアイテムが何回スコアを獲得するか、またタロットカードの効果を何回発動させるかを決定します。,YES
+ST_Codex,ItemSizeCodexDescription,"Items have different sizes and are based on how many slots they cover.
+Usually, the bigger an item is, the greater its value is.","アイテムには様々な大きさがあり、アイテムがスロットをどれだけ占めるのかによって決まります。
+通常は、アイテムが大きいほど価値も高くなります。","アイテムには様々なサイズがあり、占有するスロット数によって決まります。
+通常、大きいアイテムほど価値も高くなります。",YES
+ST_Codex,LeaderboardCodexTitle,Leaderboard,リーダーボード,ランキング,YES
+ST_Codex,MammonaCodexTitle,Mammona,マモン,マモナ,YES
+ST_Codex,MinorArcanasCodexTitle,Minor Arcanas,小アルカナ,小アルカナ,NO
+ST_Codex,MoneyCodexTitle,Money,お金,お金,NO
+ST_Codex,MoneyCodexDescription,"Money is used for anything that has a price; it could be buying something from the shop or spinning the roulette wheel.
+​
+At the end of each day, you receive:
+- <Amount>5</> coins for your hard work
+- <Amount>2</> coins for each remaining customer
+- <Amount>1</> coin for each completely filled inventory sold
+
+Outside of that, there are a lot of other ways of earning money.","お金は、値段が付いている物なら何にでも使うことができます。店で何かを買ったり、ルーレットを回すことも可能です。
+
+一日の終わりに以下のものを受け取れます：
+- 頑張ったご褒美として<Amount>5</> コインを受け取ります。
+- 客が一人残るごとに<Amount>2</> コインが貰えます。
+- 在庫がすべてある商品を1つ売るごとに<Amount>1</>コイン貰えます。
+
+それ以外にも、お金を稼ぐ方法はたくさんあります。","お金は、ショップでの買い物やルーレットを回すなど、価格が設定されたあらゆるものに使います。
+​
+1日の終わりには、以下のコインを受け取れます：
+- 労働の報酬として<Amount>5</>コイン
+- 残っている客1人につき<Amount>2</>コイン
+- 完全に埋めたインベントリを1つ販売するごとに<Amount>1</>コイン
+
+これ以外にも、お金を稼ぐ方法はたくさんあります。",YES
+ST_Codex,MoonEventsCodexTitle,Moon Events,ムーンイベント,ムーンイベント,NO
+ST_Codex,MoonEventsCodexDescription,"On the last day of every week, you have a guaranteed Moon event. These events alter gameplay in different ways. Surviving a selling phase during one of the moon events takes you to the reward phase to pick a free reward.
+​
+Every moon event multiplies that day’s debt by <Multiplier>1.25x</>, but they also have other unique gimmicks.
+
+These are the Moon Events:
+- Blood Moon - Multiplies the debt by <Multiplier>1.75x</> instead.
+- Eclipse Moon - Hides the type of all slot modifiers.
+- Blue Moon - Lets you restock only once per customer.
+- Scorch Moon - Makes <Amount>1</> random item effect useless for each customer.
+- Missing Moon - Makes <Amount>1</> random tarot card useless for each customer.
+- Harvest Moon - Reset the rank of <Amount>1</> minor arcana for each customer.","週の最終日には、毎週ムーンイベントが発生します。これらのイベントは、ゲームプレイに様々な変化をもたらします。ムーンイベント中の販売フェーズを生き残ることができれば、報酬フェーズに進むことができ、無料の報酬を受け取ることができます。
+​
+どのムーンイベントでも、その日の負債に<Multiplier>1.25倍</>が乗算されますが、それぞれ独自の仕掛けをご用意しています。
+
+ムーンイベントは以下の通りです：
+- ブラッド･ムーン - 負債を<Multiplier>1.75倍</>に増幅します。
+- 月食の月 - すべてのスロット変更子のタイプを非表示にします。
+- 青い月 - 顧客1人につき1回のみ商品の補充が可能です。
+- スコーチ･ムーン - 顧客1人につき、ランダムに選ばれた<Amount>1</>個のアイテムの効果を無効にします。
+- 失われた月 - 顧客1人につき、<Amount>1</>個のランダムなタロットカードの効果を無効にします。
+- 収穫の月 - 顧客1人につき、<Amount>1</>枚の小アルカナのランクをリセットします。","毎週最終日には必ずムーンイベントが発生します。ムーンイベントはゲームプレイに様々な変化をもたらします。ムーンイベント中の販売フェーズを乗り切ると報酬フェーズへ進み、無料の報酬を1つ選ぶことができます。
+​
+すべてのムーンイベントはその日の負債を<Multiplier>1.25x</>にしますが、さらにそれぞれ固有のギミックを持っています。
+
+ムーンイベントの種類は以下の通りです：
+- ブラッドムーン - 代わりに負債が<Multiplier>1.75x</>になります。
+- エクリプスムーン - すべてのスロット補正のタイプが隠されます。
+- ブルームーン - 客1人につき補充を1回しか行えません。
+- スコーチムーン - 客ごとにランダムなアイテム効果<Amount>1</>つが無効になります。
+- ミッシングムーン - 客ごとにランダムなタロットカード<Amount>1</>枚が無効になります。
+- ハーベストムーン - 客ごとに小アルカナ<Amount>1</>つのランクがリセットされます。",YES
+ST_Codex,RestockCodexTitle,Restock,再入荷,補充,YES
+ST_Codex,RewardPhaseCodexTitle,Reward Phase,報酬フェーズ,報酬フェーズ,NO
+ST_Codex,RouletteWheelCodexTitle,Roulette Wheel,ルーレット盤,ルーレット,YES
+ST_Codex,ScoreCodexTitle,Score,スコア,スコア,NO
+ST_Codex,ScoringCalculationTitle,Scoring Calculation,得点計算,スコア計算,YES
+ST_Codex,SellingPhaseCodexTitle,Selling Phase,販売フェーズ,販売フェーズ,NO
+ST_Codex,SignatureItemCodexTitle,Signature Items,看板商品,看板商品,NO
+ST_Codex,SlotModifiersCodexTitle,Slot Modifiers,スロット変更子,スロット補正,YES
+ST_Codex,SlotModifiersCodexDescription,"Slot modifiers are slots that appear in each customer's inventory. They can either boost or remove value from the item that is placed upon it.
+
+The modifier will only trigger if the item that is placed on it matches the item type on the modifier.
+<Eldritch>Anomalous</> items will trigger any type of modifier. 
+
+Some modifiers are wildcard modifiers, they will trigger with any item type, including <Junk>Junk</>.","スロット変更子は、各顧客のインベントリに表示されるスロットです。このスロットは、置かれたアイテムの価値を上げたり、下げたりすることができます。
+
+変更子は、その上に置かれたアイテムが変更子のアイテムの種類と一致する場合にのみ発動します。
+<Eldritch>異常</>アイテムはどのタイプの変更子でも発動する。
+
+一部のモディファイアはワイルドカード変更子あり、<Junk>ジャンク品</>を含むあらゆるアイテムの種類で誘発されます。","スロット補正は、客のインベントリに出現する特殊なスロットです。そこに置かれたアイテムの価値を上げたり下げたりします。
+
+スロット補正は、置かれたアイテムのタイプが補正のタイプと一致したときにのみ発動します。
+<Eldritch>異常</>アイテムは、どのタイプのスロット補正でも発動させます。
+
+一部の補正はワイルド補正となっており、<Junk>ジャンク</>を含むすべてのアイテムタイプで発動します。",YES
+ST_Codex,SpellCardsCodexTitle,Spell Cards,スペルカード,スペルカード,NO
+ST_Codex,SpellCardsCodexDescription,"Spell cards are consumable cards that the player uses or activates. They have a wide range of different behaviors. 
+
+You can have multiple copies of the same spell card, but you can only have <Amount>4</> cards at the same time.
+If you have reached that limit, you'll have to either use or sell a card if you want a new one.","スペルカードはプレイヤーが使用したり発動したりする消耗品です。スペルカードには様々な挙動があります。
+
+同じスペル・カードを複数枚持つことはできますが、同時に持てるのは<Amount>4</>枚までです。
+その限界に達した場合、新しいカードが欲しければカードを使うか売らなければなりません。","スペルカードは、プレイヤーが使用または発動する消耗型のカードです。多種多様な効果を持っています。
+
+同じスペルカードを複数枚所持できますが、同時に持てるのは<Amount>4</>枚までです。
+上限に達している場合、新しいカードを手に入れるには所持中のカードを使うか売る必要があります。",YES
+ST_Codex,StacksCodexTitle,Stacks,スタック,スタック,NO
+ST_Codex,TarotCardsCodexTitle,Tarot Cards,タロットカード,タロットカード,NO
+ST_Codex,TarotCoatingsCodexTitle,Tarot Coatings,タロット・コーティング,タロットコーティング,YES
+ST_Codex,TarotAndSpellBoxesCodexTitle,Tarot and Spell Boxes,タロットとスペルボックス,タロットボックスとスペルボックス,YES
+ST_Codex,TarotCardsCodexDescription,"Tarot cards are passive cards that get triggered automatically during the selling process.
+They trigger from left to right, but you can reorder the cards to change how they interact with each other.
+
+Each Tarot card has a rarity, which determines how much the card costs. More powerful cards have a higher rarity.
+
+They are ordered like this:
+- <Common>Common</>
+- <Uncommon>Uncommon</>
+- <Rare>Rare</>
+- <Legendary>Legendary</>
+
+You can only have one of each tarot card, but if you find a second copy of one of your cards then it will become an upgraded variant of that card.
+
+You can at most have <Amount>6</> tarot cards, but there are ways to increase or decrease the number of tarot cards you can have.
+
+Another unique feature of tarot cards is that you can reverse them, which changes their effects. Keep in mind that a reversed tarot card is still the same tarot card as the upright card, meaning you cannot obtain one copy of the upright card and one copy of the reversed card.","タロットカードは、販売プロセス中に自動的に発動する受動的なカードです。
+発動は左から右へと行われますが、カードの順番を変更することで、カード同士の相互作用を変えることができます。
+
+各タロットカードにはレアリティがあり、それによってカードの値段が決まります。より強力なカードほどレアリティが高くなります。
+
+レアリティの順序は以下の通りです：
+- <Common>コモン</>
+- <Uncommon>アンコモン</>
+- <Rare>レア</>
+- <Legendary>レジェンダリー</>
+
+各タロットカードは1枚しか所持できませんが、同じカードを2枚目に入手すると、そのカードはアップグレードされたバリエーションになります。
+
+所持できるタロットカードは最大で<Amount>6</>枚ですが、所持枚数を増減させる方法もあります。
+
+タロットカードのもう一つの特徴は、カードを逆位置にすることができる点です。これにより、カードの効果が変わります。逆位置のタロットカードは、正位置のカードと同じカードであることに注意してください。つまり、正位置のカードと逆位置のカードをそれぞれ1枚ずつ所持することはできません。","タロットカードは、販売処理中に自動的に発動するパッシブカードです。
+左から右の順に発動しますが、カードの並び順を入れ替えることでカード同士の相互作用を変えることができます。
+
+各タロットカードにはレアリティがあり、価格が決まります。強力なカードほどレアリティが高くなります。
+
+レアリティは以下の通りです：
+- <Common>コモン</>
+- <Uncommon>アンコモン</>
+- <Rare>レア</>
+- <Legendary>レジェンダリー</>
+
+同じタロットカードは1枚しか所持できませんが、すでに所持しているカードの2枚目を見つけると、そのカードのアップグレード版になります。
+
+タロットカードは最大<Amount>6</>枚まで所持できますが、所持上限を増減させる方法もあります。
+
+タロットカードのもう1つの特徴は、逆位置にして効果を変えられる点です。ただし、逆位置のタロットカードも正位置と同じカードとして扱われるため、正位置と逆位置を1枚ずつ同時に所持することはできません。",YES
+ST_Codex,TarotCoatingsCodexDescription,"Tarot coatings are effects that can be applied to tarot cards. They change both how the card itself works but also cards around it. 
+Their effects are very powerful and thereby can be quite hard to come by.","タロット・コーティングとは、タロット・カードに施す効果のことです。カードそのものだけでなく、その周りのカードも変化させます。
+その効果は非常に強力であるため、手に入れるのは非常に困難です。","タロットコーティングは、タロットカードに施せる効果です。そのカード自身の働きだけでなく、周囲のカードにも影響を与えます。
+非常に強力な効果を持つため、入手するのは容易ではありません。",YES
+ST_Codex,BuyingPhaseCodexDescription,"The buying phase is where you prepare to pay off your debt by buying new cards and items.
+Each day, there will be one free item waiting for you.
+​
+If you deplete the shop or are just not happy with the options, you can always reroll it; contracts won't get rerolled.","購入フェーズとは、新しいカードやアイテムを購入することで、借金を返済する準備をする段階のことです。
+毎日1個、無料アイテムがあなたを待っています。
+
+ショップのアイテムを買い尽くしてしまったり、オプションに満足できない場合は、いつでもリロールすることができます。","購入フェーズでは、新しいカードやアイテムを購入して負債返済の準備を整えます。
+毎日、無料アイテムが1つ用意されています。
+​
+ショップの商品を買い尽くしたり、品揃えに満足できない場合はいつでもリロールできます。ただし、契約はリロールされません。",YES
+ST_Codex,CompendiumCodexDescription,"The compendium can be reached from the main menu.
+This is where you can see all of the game's content that you have already unlocked and not yet unlocked.
+If you hover an entry with a lock, you can see what you need to do to unlock it.","概要はメインメニューからアクセスできます。
+ここでは、すでにアンロックしたもの、まだアンロックしていないものなど、ゲーム内のすべてのコンテンツを見ることができます。
+ロックがかかっている項目にカーソルを合わせると、アンロックするために必要なことが表示されます。","図鑑はメインメニューから開くことができます。
+ここでは、アンロック済み・未アンロックを問わず、ゲーム内のすべてのコンテンツを確認できます。
+鍵アイコンが付いた項目にカーソルを合わせると、アンロック条件を確認できます。",YES
+ST_Codex,FillBonusCodexDescription,"The fill bonus is displayed as a percentage on the left side of the screen during the selling phase. When you have no items in the customer's inventory, it is <Percent>0%</>, and when you have completely filled the inventory, it is <Percent>100%</>.
+​
+You can get a fill bonus much higher than <Percent>100%</> by the effects of different components, such as the tarot cards.
+​
+During the scoring calculation, the score will increase with the fill bonus percentage. If your fill bonus is <Percent>0%</>, the score won’t change; if it is <Percent>100%</>, the score will double; if it is <Percent>200%</>, the score will triple.","販売フェーズ時に、充填ボーナスはスクリーンの左側にパーセントで表示されます。顧客のインベントリにアイテムがない場合は<Percent>0%</>で、インベントリを完全に埋めた場合は<Percent>100%</>となります。
+
+タロットカードのような異なるコンポーネントの効果によって、<Percent>100%</>よりもはるかに高い充填ボーナスを得ることができます。
+
+得点計算の際、得点は充填ボーナスのパーセンテージに応じて増加します。充填ボーナスが<Percent>0%</>の場合、スコアは変わりません。<Percent>100%</>の場合はスコアは2倍になり、<Percent>200%</>の場合、スコアは3倍になります。","充填ボーナスは、販売フェーズ中に画面左側へパーセンテージで表示されます。客のインベントリにアイテムが1つもないときは<Percent>0%</>、完全に埋め尽くすと<Percent>100%</>になります。
+​
+タロットカードなどの様々な効果によって、充填ボーナスを<Percent>100%</>よりもはるかに高くすることができます。
+​
+スコア計算時、スコアは充填ボーナスの割合に応じて増加します。充填ボーナスが<Percent>0%</>ならスコアは変わらず、<Percent>100%</>なら2倍、<Percent>200%</>なら3倍になります。",YES
+ST_Codex,ItemSupplyCodexDescription,"The item supply stores all of your items. When your inventory gets restocked, this is where they're taken from. 
+Whenever you're not in the Selling Phase you will be able to see the supply on the right side of your screen. To manually open this menu you can press the calendar button in the top left corner.
+
+At the bottom of the supply you can see a number displaying how many items you still have in your supply. When the supply is fully depleted or a new day arrives, it will refresh itself and all the items will be available again.
+You can easily see which items are available in the supply by looking for the fully opaque items.","アイテムの在庫には、すべてのアイテムが保管されています。在庫が補充される場合は、ここから補充されます。
+販売フェーズでない時でも、いつでも画面右側にある在庫から確認することができます。このメニューを手動で開くには、左上のカレンダーボタンを押してください。
+
+在庫が麺の下には、在庫にあるアイテムの数が表示されます。補給品が完全に無くなったり、日付が更新されると在庫も自動的に更新され、すべてのアイテムが再び利用できるようになります。
+どのアイテムが在庫にあるのかは、完全に不透明なアイテムを探せばすぐにわかります。","ストックには、あなたが所持しているすべてのアイテムが保管されています。インベントリを補充するときは、ここからアイテムが取り出されます。
+販売フェーズ以外のときは、画面右側でいつでもストックを確認できます。手動でこのメニューを開くには、左上のカレンダーボタンを押してください。
+
+ストックの下部には、残っているアイテム数が表示されます。ストックがすべて尽きるか新しい日を迎えると、ストックは更新され、すべてのアイテムが再び利用可能になります。
+不透明に表示されているアイテムを見れば、現在ストックにあるアイテムが一目でわかります。",YES
+ST_Codex,LeaderboardCodexDescription,"The leaderboard shows you which placement your best sold box has, both globally and in your friends list. This menu can be accessed either from the main menu or when you win a run.",リーダーボードには、あなたの最も売れたボックスが、世界全体と友達リスト内でどの順位なのかが表示されます。このメニューはメインメニューから、またはランで勝利した際にアクセスできます。,ランキングでは、あなたが販売した最高スコアのボックスが世界全体およびフレンド内で何位かを確認できます。このメニューはメインメニュー、またはランに勝利した際に開くことができます。,YES
+ST_Codex,RouletteWheelCodexDescription,The roulette wheel appears after completing the third day of any week. Here you can spin the wheel to win amazing prizes.,ルーレットは週の3日目を終えると現れます。ルーレットを回して豪華賞品をゲットしましょう。,ルーレットは各週の3日目をクリアすると出現します。ルーレットを回して豪華な景品を手に入れましょう。,YES
+ST_Codex,ScoreCodexDescription,"The score is the value that reduces your debt. When pressing the sell button, the scoring calculation starts, and at the end of the calculation, you see a “Total” on the receipt showing you how much you decreased your debt.",スコアは負債を減らす値です。売却ボタンを押すとスコア計算が始まり、計算が終わるとレシートに「合計」と表示され、どれだけ借金が減ったかが分かります。,スコアは負債を減らすための数値です。販売ボタンを押すとスコア計算が始まり、計算が終わるとレシートに「合計」が表示され、負債がどれだけ減ったかを確認できます。,YES
+ST_Codex,ScoringCalculationDescription,"The scoring calculation is a multi-step process to determine the final score you get from your sale.
+​
+The order of the steps from first to last goes as follows:
+- Contracts apply their effects (if the effect of the contract has to do with selling).
+- The value of each item is displayed.
+- All tarot cards trigger their effects from left to right.
+- Slot modifiers with their conditions met are triggered.
+- Item effects triggers.
+- The value of all items is summed together and added to the score.
+- Multiply the score by the fill bonus multiplier.","スコアの計算は、販売によって得られる最終スコアを決定するための、複数のステップからなるプロセスです。
+​
+各ステップの順序は、最初から最後まで以下の通りです：
+- 契約の効果を適用します。（契約の効果が販売に関連する場合）
+- 各アイテムの価値が表示されます。
+- すべてのタロットカードが、左から右の順に効果を発動します。
+- 条件を満たしたスロット修正効果が発動します。
+- アイテム効果が発動します。
+- すべてのアイテムの価値を合計し、スコアに加算します。
+- スコアに充填ボーナスの倍率を掛けます。","スコア計算は、販売から得られる最終スコアを決定するための多段階プロセスです。
+​
+処理は最初から最後へ以下の順序で行われます：
+- 契約の効果が適用されます（販売に関係する効果の場合）。
+- 各アイテムの価値が表示されます。
+- すべてのタロットカードが左から右の順に効果を発動します。
+- 条件を満たしたスロット補正が発動します。
+- アイテム効果が発動します。
+- すべてのアイテムの価値が合算され、スコアに加算されます。
+- スコアに充填ボーナスの倍率が掛かります。",YES
+ST_Codex,SellingPhaseCodexDescription,"The selling phase is where you sell items to the customers to pay off your debt.
+​
+If you, for any reason, don’t want to sell any items, you can press and hold the sell button, and you will sell an empty box.","販売フェーズは、負債を返済するために顧客に商品を売る段階のことです。
+
+もし、何らかの理由でアイテムを売りたくない場合は、売りボタンを長押しすることで、空のボックスを売ることができます。","販売フェーズでは、負債を返済するために客へアイテムを販売します。
+​
+何らかの理由でアイテムを1つも売りたくない場合は、販売ボタンを長押しすることで空のボックスを売ることができます。",YES
+ST_Codex,TradesCodexDescription,"The trades are ""classes"" that the player can choose at the start of each run. They determine what items and cards you start your run with. Each trade has a unique signature item, which has a special effect that no other item has.",トレードは「クラス」と呼ばれ、各ラン開始時にプレイヤーが選択可能です。このクラスによって、どのようなアイテムやカードを持ってランを始めるかが決まります。それぞれのトレードには、他のアイテムにはない特別な効果を持つ、ユニークな看板商品があります。,トレードは、各ランの開始時にプレイヤーが選択できる「クラス」です。ラン開始時のアイテムやカードはトレードによって決まります。各トレードには、他のアイテムにはない特別な効果を持つ固有の看板商品があります。,YES
+ST_Codex,ItemValueCodexDescription,This can be seen when you hover an item. It determines how much the debt decreases when selling that item.,アイテムにカーソルを合わせると表示されます。これは、該当するアイテムを売った際に負債がどれだけ減るのかを決めます。,アイテムにカーソルを合わせると確認できます。そのアイテムを販売したときに負債がどれだけ減るかを決定します。,YES
+ST_Codex,MammonaCodexDescription,"This is the boss of the game; you encounter it on the last day of week <Amount>4</>. If you manage to beat them, you win.
+​
+But it will not be easy, as this day has a special Moon Event, Divine Wrath. This special Moon Event combines the effects of all other moon events, except the Blood Moon.","このゲームのボスで、<Amount>4</>週の最終日に遭遇します。この敵をなんとか倒すことができれば勝利となります。
+
+しかし、この日は特別な月イベント「神の怒り」があるため、簡単にはいかないでしょう。この特別なムーンイベントは、ブラッド･ムーンを除く他のすべてのムーンイベントの効果を併せ持っています。","このゲームのボスであり、第<Amount>4</>週の最終日に遭遇します。見事打ち倒せばゲームの勝利となります。
+​
+しかし容易ではありません。この日は特別なムーンイベント「神の怒り」が発生します。このムーンイベントは、ブラッドムーンを除く他のすべてのムーンイベントの効果を併せ持っています。",YES
+ST_Codex,NoCodexTranslationWarning,This page will be translated soon!,このページはまもなく翻訳されます！,このページはまもなく翻訳されます！,NO
+ST_Codex,TradesCodexTitle,Trades,トレード,トレード,NO
+ST_Codex,UnlockingNewContentCodexTitle,Unlocking new content,新コンテンツのアンロック,新コンテンツのアンロック,NO
+ST_Codex,WeeksCodexTitle,Weeks,週間,週,YES
+ST_Codex,EndlessModeCodexDescription,"When you win a run, you get the option to continue the game in endless mode, and Mammona will not appear during the rest of that run.
+This will let you continue the run and try to survive as long as possible with an infinitely increasing debt.
+​
+This mode is great if you’re competing for the top of the leaderboards, trying to unlock new things that require a lot of setup, or simply want to see how far you can get.
+​
+Losing in endless mode will not reset your win streak.","一度のプレイで勝つと、エンドレスモードでゲームを続行するオプションが得られます。
+これにより、あなたはゲームを続けることができるようになり、無限に増える負債でできるだけ長く生き残ることができます。
+
+このモードは、リーダーボードのトップを狙っている場合や、多くのセットアップを必要とする新要素をアンロックしたい場合、単純にどこまで行けるか試してみたい場合に最適なモードです。
+
+エンドレスモードで負けても、連勝記録はリセットされません。","ランに勝利すると、エンドレスモードでゲームを続ける選択肢が現れます。そのランの残りではマモナは出現しなくなります。
+無限に増え続ける負債に抗いながら、どこまで生き残れるか挑戦できます。
+​
+ランキングの上位を狙いたいとき、準備に時間のかかる新要素をアンロックしたいとき、あるいは単にどこまで進めるか試したいときにぴったりのモードです。
+​
+エンドレスモードで敗北しても、連勝記録はリセットされません。",YES
+ST_Codex,UnlockingNewContentCodexDescription,"You can unlock new content by completing different requirements. Each unlockable has its own unique condition, which you can see in the compendium.",様々な条件をクリアすることで、新しいコンテンツをアンロックすることができます。アンロック可能なコンテンツにはそれぞれ固有の条件があります。概要をご参照ください。,様々な条件を達成することで新しいコンテンツをアンロックできます。アンロック可能な要素にはそれぞれ固有の条件があり、図鑑で確認できます。,YES
+ST_Codex,RestockCodexDescription,"You can use the restock button to ""discard"" your current inventory and take new items from the supply.
+
+When restocking items, there are things to keep in mind:
+- Only items in your inventory will be swapped (items in the customers inventory will stay).
+- The ""discarded"" items will not get removed, they will appear again the next time the supply refreshes.
+- Items that would exceed the maximum number of slots in the inventory are skipped.","再入荷ボタンを使えば、現在の在庫を「破棄」し、供給品から新しいアイテムを取り出すことができます。
+
+アイテムを補充する際、以下の点にご注意ください：
+- あなたのインベントリにあるアイテムだけが交換されます（顧客のインベントリにあるアイテムは残ります）。
+- 「破棄」されたアイテムは削除されず、次回供給品が更新された際に再び表示されます。
+- インベントリの最大スロット数を超えるアイテムはスキップされます。","補充ボタンを使うと、現在のインベントリのアイテムを「捨てて」、ストックから新しいアイテムを取り出すことができます。
+
+補充する際は以下の点に注意してください：
+- 入れ替わるのは自分のインベントリにあるアイテムだけです（客のインベントリにあるアイテムはそのまま残ります）。
+- 「捨てた」アイテムは消滅せず、次にストックが更新されたときに再び出現します。
+- インベントリの最大スロット数を超えてしまうアイテムはスキップされます。",YES
+ST_Codex,RewardPhaseCodexDescription,"You will enter the reward phase if you beat a moon event. You get to choose <Amount>1</> out of <Amount>3</> free rewards.
+If you're not happy with the rewards, you can reroll them for a small fee.","ムーンイベントで勝利すると、報酬フェーズに突入します。報酬は<Amount>3</>の中から<Amount>1</>を選ぶことができます。
+報酬に満足できない場合は、少額の手数料でリロールすることも可能です。","ムーンイベントを突破すると報酬フェーズに入ります。<Amount>3</>つの無料報酬から<Amount>1</>つを選ぶことができます。
+報酬が気に入らない場合は、少額の手数料でリロールすることも可能です。",YES
+ST_Codex,MinorArcanasCodexDescription,"Your Minor Arcanas are located in the top right corner of the screen. Each of them represents one of the <Amount>4</> ""regular"" item types.
+You can increase the rank of each of the minor arcanas by selling items of their respective item types.
+
+The types are the following:
+- Pentacles -> <Heirloom>Heirloom</>
+- Cups -> <Alchemy>Alchemical</>
+- Swords -> <Antique>Antique</>
+- Wands -> <Organic>Organic</>
+
+The higher the rank of the minor arcana, the more valuable the items of the respective type become.
+​
+<Junk>Junk</> items are unaffected by the minor arcana and also don’t progress any of them, while <Eldritch>Anomalous</> items are affected by the minor arcana with the greatest rank and progress all of them.","小アルカナは画面右上に表示されます。それぞれ<Amount>+{Amount>4</>の「レギュラー」アイテムの種類を表しています。
+小アルカナのランクは、小アルカナに対応しているアイテムの種類を売ることで、上げることができます。
+
+種類は以下の通りです：
+- ペンタクル→<Heirloom>家宝</>。
+- カップ -> <Alchemy>錬金術品</>。
+- ソード -> <Antique>骨董品</>。
+- ワンド→<Organic>オーガニック品</>。
+
+小アルカナのランクが高いほど、それぞれの種類のアイテムの価値は高くなります。
+
+<Junk>ジャンク品</>は小アルカナの影響を受けず、また小アルカナの進行させることはありませんが、<Eldritch>異質品</>は最も高いランクの小アルカナの影響を受け、すべての小アルカナを進行させます。","小アルカナは画面右上に表示されます。それぞれが<Amount>4</>種類の「通常」アイテムタイプに対応しています。
+対応するタイプのアイテムを販売することで、各小アルカナのランクを上げることができます。
+
+対応関係は以下の通りです：
+- ペンタクル -> <Heirloom>家宝</>
+- カップ -> <Alchemy>錬金術</>
+- ソード -> <Antique>骨董品</>
+- ワンド -> <Organic>有機物</>
+
+小アルカナのランクが高いほど、対応するタイプのアイテムの価値が高くなります。
+​
+<Junk>ジャンク</>アイテムは小アルカナの影響を受けず進行度も増やしませんが、<Eldritch>異常</>アイテムは最もランクの高い小アルカナの影響を受け、すべての小アルカナの進行度を増やします。",YES
+ST_Codex,InventoryCodexDescriptionMobile,"Your inventory is located on the right side of your screen and holds the items you can sell to a customer.
+The inventory randomly selects items from your supply every time it is restocked.
+
+The number at the bottom represents how many slots of items your inventory can hold, not the amount of items. 
+So you can either get a lot of small items or very few large items, as long as the total amount of slots match the limit.","インベントリは画面の右側にあり、顧客に販売できるアイテムが収納されています。
+インベントリは、補充されるたびに在庫からランダムにアイテムを選択します。
+
+下部に表示されている数字は、インベントリが収容できるスロットの数であり、アイテムの数量ではありません。
+したがって、スロットの総数が上限に合致していれば、小さなアイテムをたくさん入手することも、大きなアイテムをごく少量入手することも可能です。","インベントリは画面の右側にあり、客に販売できるアイテムが入っています。
+補充されるたびに、ストックからランダムにアイテムが選ばれます。
+
+下部に表示されている数字は、アイテムの個数ではなく、インベントリに収容できるスロット数を表しています。
+そのため、スロットの合計が上限に収まる範囲であれば、小さなアイテムをたくさん入れることも、大きなアイテムを少数入れることもできます。",YES
+ST_Codex,InventoryCodexDescription,"Your inventory is located on the right side of your screen and holds the items you can sell to a customer.
+The inventory randomly selects items from your supply every time it is restocked.
+
+To quickly move items between inventories you can hold {InputKey} while selecting an item.
+
+The number at the bottom represents how many slots of items your inventory can hold, not the amount of items. 
+So you can either get a lot of small items or very few large items, as long as the total amount of slots match the limit.","インベントリは画面の右側にあり、顧客に販売できるアイテムを保管しています。
+インベントリは補充されるたびに、あなたの在庫からランダムにアイテムを選択します。
+
+インベントリ間でアイテムを素早く移動するには、{InputKey}を押しながらアイテムを選択してください。
+
+一番下の数字は、アイテムの量ではなく、インベントリが保持できるアイテムのスロット数を表しています。
+つまり、スロットを合計した数が上限と一致していれば、小さなアイテムをたくさん手に入れることも、大きなアイテムをほとんど手に入れることもできます。","インベントリは画面の右側にあり、客に販売できるアイテムが入っています。
+補充されるたびに、ストックからランダムにアイテムが選ばれます。
+
+インベントリ間でアイテムを素早く移動するには、{InputKey}を押しながらアイテムを選択してください。
+
+下部に表示されている数字は、アイテムの個数ではなく、インベントリに収容できるスロット数を表しています。
+そのため、スロットの合計が上限に収まる範囲であれば、小さなアイテムをたくさん入れることも、大きなアイテムを少数入れることもできます。",YES
+ST_Contracts,PrideDescription,Add <Amount>1</> Tarot slot.,タロットスロットを<Amount>1</>追加する。,"タロットスロットを
+<Amount>1</>つ追加する。",YES
+ST_Contracts,CharityDescription,Add <Amount>1</> customer.,顧客を<Amount>1</>追加してください。,客を<Amount>1</>人追加する。,YES
+ST_Contracts,SlothDescription,Add <Amount>1</> free reroll in the shop and <Amount>1</> restock.,ショップに<Amount>1</>回の無料の再抽選と<Amount>1</>再入荷を追加する。,"ショップの
+無料リロールを
+<Amount>1</>回、補充を<Amount>1</>
+回追加する。",YES
+ST_Contracts,LustDescription,Add <Amount>1</> positive modifier.,<Amount>1</> の正の変更子を加える。,"プラス補正を<Amount>1</>つ
+追加する。",YES
+ST_Contracts,WrathDescription,Add <Amount>2</> stacks to a random item.,ランダムなアイテムにスタックを<Amount>2つ</>追加する。,"ランダムな
+アイテムに<Amount>2</>
+スタック追加する。",YES
+ST_Contracts,GluttonyPaymentDescription,Add <Junk>Counterfeit</> to <Amount>1</> random item in the supply.,<Amount>1</>サプライのランダムなアイテムに<Junk>偽造品</>を追加する。,"ストック内の
+ランダムなアイテム
+<Amount>1</>つに<Junk>偽造</>を
+付与する。",YES
+ST_Contracts,CharityName,Charity,チャリティー,慈愛,YES
+ST_Contracts,HopeDescription,Decrease debt by <Percent>15%</>.,負債を<Percent>15%</>減らす。,"負債を<Percent>15%</>
+減少させる。",YES
+ST_Contracts,EnvyName,Envy,嫉妬,嫉妬,NO
+ST_Contracts,FaithName,Faith,信仰,信仰,NO
+ST_Contracts,GreedDescription,"Gain <Money>1</><img id=""Money"" height=""50"" width=""desired""/> each day.","<Money>1</><img id=""Money"" height=""50"" width=""desired""/> 毎日獲得できます。","毎日<Money>1</><img id=""Money"" height=""50"" width=""desired""/>を得る。",YES
+ST_Contracts,GluttonyName,Gluttony,貪食,暴食,YES
+ST_Contracts,GreedName,Greed,強欲,強欲,NO
+ST_Contracts,HopeName,Hope,希望,希望,NO
+ST_Contracts,HopePaymentDescription,"Increase prices in shop by <Money>1</><img id=""Money"" height=""50"" width=""desired""/>.","ショップの価格を<Money>1つ</><img id=""Money"" height=""50"" width=""desired""/>分値上げする。","ショップの価格が<Money>1</>
+<img id=""Money"" height=""50"" width=""desired""/>上昇する。",YES
+ST_Contracts,SlothPaymentDescription,Lose <Amount>1</> rank from all Minor Arcanas.,すべての小アルカナからランクを<Amount>1つ</>失う。,"すべての
+小アルカナの
+ランクが<Amount>1</>下がる。",YES
+ST_Contracts,LustName,Lust,色欲,色欲,NO
+ST_Contracts,LustPaymentDescription,Permanently add <Amount>1</> negative modifier.,永久的に<Amount>1</> のマイナスの修正値を永久に追加する。,"マイナス補正を
+永久に<Amount>1</>
+つ追加する。",YES
+ST_Contracts,CharityPaymentDescription,Permanently increase the debt by <Multiplier>1.5x</>.,<Multiplier>1.5倍</>の負債を永久に増加させる。,"負債が永久に
+<Multiplier>1.5倍</>になる。",YES
+ST_Contracts,PridePaymentDescription,Permanently remove <Amount>1</> customer.,顧客を永久に<Amount>1名</>削除します。,"客を永久に<Amount>1</>
+人取り除く。",YES
+ST_Contracts,PaymentDescriptionTemplate,"Price:
+{PaymentDescription}","価格：
+{PaymentDescription}","代償：
+{PaymentDescription}",YES
+ST_Contracts,PrideName,Pride,プライド,傲慢,YES
+ST_Contracts,FaithPaymentDescription,Remove <Amount>1</> Tarot slot and destroys a random Tarot Card if needed.,タロット枠を<Amount>1つ</>取り除き、必要な場合はランダムなタロット・カードを破壊する。,"タロットスロットを
+<Amount>1</>つ取り除き、
+必要に応じて
+ランダムな
+タロットカードを
+破壊する。",YES
+ST_Contracts,WrathPaymentDescription,Remove <Amount>1</> random Contract.,<Amount>1</> ランダムな契約を削除します。,"ランダムな契約を<Amount>1</>
+つ取り除く。",YES
+ST_Contracts,GreedPaymentDescription,"Remove all your <img id=""Money"" height=""50"" width=""desired""/>.","<img id=""Money"" height=""50"" width=""desired""/>をすべて削除します。","所持している<img id=""Money"" height=""50"" width=""desired""/>を
+すべて失う。",YES
+ST_Contracts,GluttonyDescription,Removes <Amount>1</> empty slot when selling.,売却時に <Amount>1つ</> 空きスロットを削除する。,"販売時、
+空きスロットを<Amount>1</>
+つ取り除く。",YES
+ST_Contracts,FaithDescription,Retrigger <Amount>1</> random Tarot Card.,ランダムなタロットカードを<Amount>1枚</>再発動させる。,"ランダムな
+タロットカード<Amount>1</>
+枚を再発動する。",YES
+ST_Contracts,EnvyPaymentDescription,Reverse <Amount>1</> random Tarot Card.,逆位置のランダムなタロットカードを<Amount>1枚</>裏返します。,"ランダムな
+タロットカード<Amount>1</>
+枚を逆位置にする。",YES
+ST_Contracts,SlothName,Sloth,怠惰,怠惰,NO
+ST_Contracts,EnvyDescription,Upgrade <Amount>1</> random contract.,ランダムな契約を<Amount>1つ</>アップグレードさせる。,"ランダムな
+契約を<Amount>1</>つ
+アップグレードする。",YES
+ST_Contracts,WrathName,Wrath,憤怒,憤怒,NO
+ST_Customers,Generic3Dialouge1,...,...,……,YES
+ST_Customers,DominatrixDialouge2,A pet without a collar? Does your master know that?,首輪のないペットだって？ご主人はそれを知っているのか？,"あら、首輪もつけていない
+ペットなの？ ご主人様は
+ご存じかしら？",YES
+ST_Customers,SeerDialouge1,"Afternoon, dearie. Got anything glamorous tonight?",こんにちは、お嬢さん。今夜は何か華やかな予定はおありで？,"こんにちは、おちびちゃん。
+今夜は何かきらびやかな品は
+あるかしら？",YES
+ST_Customers,MammonaWinDialogue,Ah. What... what is this feeling? Satisfaction?,あっ。なんだ…この感覚は一体？満足感か？,"ああ……なんだ、この
+感覚は……？ これが、満足だと
+いうのか？",YES
+ST_Customers,MammonaPrefightDialogue2,But the gold you bring only tease my hunger for your body.,だが、お前が持ってきた金じゃ、お前の肉体に対する私の欲望をくすぐるだけだ。,"だが、お前が運んでくる
+金貨など、お前の肉体への飢えを
+煽るだけだ。",YES
+ST_Customers,ButcherName,Butcher,肉屋,肉屋,NO
+ST_Customers,CollectorName,Collector,収集家,収集家,NO
+ST_Customers,MammonaDialouge1,"Come, join the others in my bottomless pit of desire.",さあ、私の底なしの欲望の淵へ、他の者たちと共に飛び込むがいい。,"さあ、他の者どもと共に、我が
+底なしの欲望の淵へ堕ちるが
+いい。",YES
+ST_Customers,DaughterName,Daughter,娘,娘,NO
+ST_Customers,DevoteeName,Devotee,信者,信者,NO
+ST_Customers,DoctorName,Doctor,医師,医師,NO
+ST_Customers,DominatrixName,Dominatrix,ドミナトリックス,ドミナトリックス,NO
+ST_Customers,EntrepreneurDialouge1,"Don't keep me, I have a meeting in ten.",10分後に会議があるんだ。,"待たせるなよ、10分後に会議が
+あるんだ。",YES
+ST_Customers,HunterDialouge2,Don't stall.,ぐずぐずするな。,手間取らせるな。,YES
+ST_Customers,MammonaLoseDialouge2,"Don't worry, I will savor your body...",心配するな、お前の体を味わってやる...,"案ずるな、お前の
+身体はじっくりと
+味わってやろう……",YES
+ST_Customers,MammonaPrefightDialogue1,Enough. I tire of this. You have survived this far...,もういい。うんざりだ。お前はここまでよく生き延びた…,"もう十分だ。飽きたぞ。ここまで
+よく生き延びたものだが……",YES
+ST_Customers,EntrepreneurName,Entrepreneur,起業家,起業家,NO
+ST_Customers,Generic3Dialouge2,Excuse me...,すみません...,あの、すみません……,YES
+ST_Customers,GardenerDialouge2,Excuse... the smell. I was out... di...gging.,臭くて…すまない。私は外に出て...掘ってたんだ。,"臭くて……すまない。外で……
+穴を……掘っ、てたんだ。",YES
+ST_Customers,Generic1Dialouge2,G'day.,ごきげんよう。,やあ、こんにちは。,YES
+ST_Customers,GardenerName,Gardener,庭師,庭師,NO
+ST_Customers,ButcherDialouge1,"Give me fresh meat, little morsel.",新鮮な肉をくれ、小さな塊だ。,"新鮮な肉をよこせ、ちっぽけな
+肉片め。",YES
+ST_Customers,DaughterDialouge1,Good day! I'm here to pick up medicine for my Ma'!,こんにちは！お母さんに薬をもらいに来たの！,"こんにちは！ お母さんのお薬を
+もらいに来たの！",YES
+ST_Customers,DoctorDialouge1,Greetings! We need you to assist in our research.,ごきげんよう！私共の調査に協力していただきたい。,"ごきげんよう！ 我々の研究に
+協力してもらいたいのだがね。",YES
+ST_Customers,GardenerDialouge1,H...ello... Can I have som...e water?,こん…にちは...水を…いただけるかな？,"こ……こんにちは……水を……
+少し、もらえ……るかな？",YES
+ST_Customers,HunterDialouge1,Hand me my usual. I have a hunt tonight.,いつものを貸してくれ。今夜は狩りがある。,"いつものを出しな。今夜は
+狩りがある。",YES
+ST_Customers,Generic1Dialouge1,Hello.,こんにちは。,こんにちは。,NO
+ST_Customers,MammonaDialouge2,How you play! You can't satisfy the demon of greed!,なんという戯れか！強欲の悪魔を満足させることなどできん！,"よくも足掻くものだ！ 強欲の
+悪魔を満たすことなどできは
+せん！",YES
+ST_Customers,HunterName,Hunter,ハンター,ハンター,NO
+ST_Customers,DominatrixDialouge1,"Hurry up, I have a client who needs... something sharp.",急いでくれ、クライアントが必要なんだ...何かシャープなヤツを頼む。,"さっさとしてちょうだい。鋭い
+何かを……欲しがっている
+お客様が待っているの。",YES
+ST_Customers,CollectorDialouge2,I crave riches today! Don't let me down now...,私は今日、富を切望してるのよ！失望させないでちょうだい...,"今日はお宝が欲しくて
+たまらないの！ 失望させないで
+ちょうだいね……",YES
+ST_Customers,CollectorDialouge1,I got the money if you got the goods.,あなたが良い商品を持ってるなら、私にはそれを買うお金があるわ。,"いい品があるなら、
+金ならいくらでも払うわよ。",YES
+ST_Customers,PunkDialogue2,"I have a few pals waitin' ouside. You don't want to let them down, yeah?",外で何人かの友達が待ってんだ。あいつらを失望させる訳ないよな？,"外でダチが何人か
+待ってんだ。あいつらを
+ガッカリさせたくねぇよな？",YES
+ST_Customers,DoctorDialouge2,I'd fancy something... stimulating... Our body aches tonight.,何か...刺激的なものが欲しいな...今夜は体が痛い。,"何か……刺激的なものが
+欲しいな……今夜は我々の身体が
+うずくのだ。",YES
+ST_Customers,Generic2Dialouge1,I'm hungry... Got anythin' to eat?,腹が減ったなぁ...何か食べるものあるかい？,"腹が減ったよ……何か食べる
+ものはあるかい？",YES
+ST_Customers,SeerDialouge2,"Lovely day for a bit of shopping, isn't it?",ショッピングするには最高の日よね、そう思わない？,"ちょっとしたお買い物には最高の
+日和ね、そう思わない？",YES
+ST_Customers,MammonaName,Mammona,マモン,マモナ,YES
+ST_Customers,MammonaDialouge3,More... Give me more!,もっと...もっとくれ！,もっとだ……もっとよこせ！,YES
+ST_Customers,ButcherDialouge2,My cleaver quivers today. Satiate it.,今日は包丁が震える。飽き飽きする。,"今日は肉切り包丁が
+うずいてやがる。満たしてやれ。",YES
+ST_Customers,DaughterDialouge2,My mom said I can buy treats after I get her medicine!,お母さんは、薬をもらったらおやつを買っていいって言われたの！,"お薬をもらったら、おやつを
+買ってもいいってお母さんが
+言ってたの！",YES
+ST_Customers,PunkName,Punk,パンク,パンク,NO
+ST_Customers,SeerName,Seer,シアー,占い師,YES
+ST_Customers,MammonaRewardDialogue,Select a reward.,報酬を選択する。,報酬を選べ。,YES
+ST_Customers,Generic2Dialouge2,Smells nice. Can I 'ave a piece?,いい匂いだな。ちょっと食べてもいいかな？,"いい匂いだなぁ。
+ひと口もらってもいいかい？",YES
+ST_Customers,TheBlackName,The Black,ザ・ブラック,黒きもの,YES
+ST_Customers,GenericName1,The Man,ザ・マン,ある男,YES
+ST_Customers,GenericName2,The Person,ザ・パーソン,ある人物,YES
+ST_Customers,TheRedName,The Red,ザ・レッド,赤きもの,YES
+ST_Customers,TheWhiteName,The White,ザ・ホワイト,白きもの,YES
+ST_Customers,GenericName3,The Woman,ザ・ウーマン,ある女,YES
+ST_Customers,TheYellowName,The Yellow,ザ・イエロー,黄なるもの,YES
+ST_Customers,DevoteeDialouge1,"The blessing from our lord shines bright, will you let him in tonight?",主からの祝福は輝いているのです。,"主の祝福は燦然と輝いています。
+今宵、主を迎え入れませんか？",YES
+ST_Customers,WitchDialouge2,The moon... hungers...,月は...飢え...,月が……飢えている……,YES
+ST_Customers,DevoteeDialouge2,The people who hold riches are destined to burn. Let me ease your burden.,富を持つ者は、燃え尽きる運命にあるのです。私があなたの重荷を軽くしましょう。,"富を抱く者は焼かれる
+定めなのです。さあ、
+あなたの重荷を軽くして
+差し上げましょう。",YES
+ST_Customers,MammonaLoseDialogue,These mere pennies are not enough... I suppose your flesh will have to do.,この小銭では足りない…　お前の肉体がそうさせるのだろう。,"こんなはした金では
+到底足りん……お前の肉体で
+償ってもらうとしようか。",YES
+ST_Customers,PunkDialogue1,Wazzup. I'm lookin' for the good stuff.,元気か。いいものを探してるんだ。,"よぉ。いい
+モン探してんだけどさ。",YES
+ST_Customers,WitchName,Witch,魔女,魔女,NO
+ST_Customers,EntrepreneurDialouge2,You should invest in my coin. You look like you need it.,私のコインに投資すべきだ。君はそれを欲しがっているじゃないか。,"俺のコインに投資したほうが
+いいぞ。金に困ってる顔を
+してるからな。",YES
+ST_Customers,WitchDialouge1,You... Give me... What I need.,あなたは...私に...必要なものを与えてくれた。,"お前……よこせ……私が必要な
+ものを。",YES
+ST_InputActions,ApplySpellAction,Apply spell,呪文を適用する,スペルを使用,YES
+ST_InputActions,BuyAction,Buy,購入する,購入,YES
+ST_InputActions,ClaimAction,Claim,受け取る,受け取る,NO
+ST_InputActions,DeselectCard,Deselect,選択を解除する,選択解除,YES
+ST_InputActions,HoldToTriggerAction,Hold to {Action},{Action} を長押し,長押しで{Action},YES
+ST_InputActions,LessInfoAction,Less info,詳細を非表示にする,詳細を閉じる,YES
+ST_InputActions,AdditionalInfoAction,More info,詳細はこちら,詳細を見る,YES
+ST_InputActions,MoveCard,Move,移動する,移動,YES
+ST_InputActions,PickupItemAction,Pick up,拾う,掴む,YES
+ST_InputActions,PlaceItemAction,Place,場所,置く,YES
+ST_InputActions,RotateItemAction,Rotate,回転させる,回転,YES
+ST_InputActions,SelectCard,Select,選択する,選択,YES
+ST_InputActions,SignAction,Sign,サイン,署名,YES
+ST_InputActions,UseAction,Use,使用する,使用,YES
+ST_ItemAlterations,MagicDescription,<Amount>+1</> to a random Minor Arcanas current progress when the item scores.,<Amount>+1</> アイテムが得点した場合、ランダムな小アルカナの現在の進行度に加算される。,"アイテムの
+スコア獲得時、
+ランダムな
+小アルカナの
+進行度に<Amount>+1</>する。",YES
+ST_ItemAlterations,GoldenDescription,"<Money>+1</><img id=""Money"" height=""50"" width=""desired""/> when the item scores.","<Money>+1</><img id=""Money"" height=""50"" width=""desired""/>アイテムが得点したとき。","アイテムの
+スコア獲得時、<Money>+1</>
+<img id=""Money"" height=""50"" width=""desired""/>を得る。",YES
+ST_ItemAlterations,BlessedDescription,Adds <Amount>1</> stack when the item scores.,得点時に<Amount>1</>スタックを追加する。,"アイテムの
+スコア獲得時、
+<Amount>1</>スタックを
+追加する。",YES
+ST_ItemAlterations,BlessedName,Blessed,祝福された,祝福,YES
+ST_ItemAlterations,EggDescription,"Converts the item into an egg.
+Value is decreased by <Multiplier>0.5x</>.","アイテムを卵に変換する。
+値を<Multiplier>0.5倍</>減少させる。","アイテムを卵に
+変化させる。
+価値が<Multiplier>0.5x</>に
+なる。",YES
+ST_ItemAlterations,CounterfeitName,Counterfeit,偽造品,偽造,YES
+ST_ItemAlterations,DiseasedName,Diseased,病気,汚染,YES
+ST_ItemAlterations,EggName,Egg,卵,卵化,YES
+ST_ItemAlterations,FleshName,Flesh,肉,血肉,YES
+ST_ItemAlterations,GoldenName,Golden,ゴールデン,黄金,YES
+ST_ItemAlterations,MirroredDescription,Horizontally flips the item.,アイテムを水平に反転させる。,"アイテムを
+左右反転させる。",YES
+ST_ItemAlterations,DiseasedDescription,Increases the value by <Amount>+5</> when the item scores.,アイテムが得点したとき、その値を<Amount>+5</>増加させる。,"アイテムの
+スコア獲得時、
+価値が<Amount>+5</>増加する。",YES
+ST_ItemAlterations,MagicName,Magic,マジック,魔力,YES
+ST_ItemAlterations,MirroredName,Mirrored,ミラー,鏡像,YES
+ST_ItemAlterations,FleshDescription,"Multiplies value by <Multiplier>4x</>.
+Destroy item after <Amount>3</> days.","値に<Multiplier>4x</>倍にする。
+<Amount>3</>日後にアイテムを破棄する。","価値を<Multiplier>4x</>にする。
+<Amount>3</>日後にアイテムを
+破壊する。",YES
+ST_ItemAlterations,PolishedDescription,Multiplies value by between <Multiplier>1x</> and <Multiplier>3x</>.,値を<Multiplier>1x</>倍から <Multiplier>3x</> の間で乗算する。,"価値を
+<Multiplier>1x</>〜<Multiplier>3x</>にする。",YES
+ST_ItemAlterations,PolishedName,Polished,磨き上げられた,研磨,YES
+ST_ItemAlterations,TradeItemName,Signature,署名,看板商品,YES
+ST_ItemAlterations,CounterfeitDescription,"Turns the item type to <Junk>Junk</>.
+Decrease the value by <Multiplier>0.5x</>.","アイテムの種類を<Junk>ジャンク</>にする。
+値を<Multiplier>0.5倍</>減少させる。","アイテムタイプを
+<Junk>ジャンク</>に変える。
+価値が<Multiplier>0.5x</>に
+なる。",YES
+ST_ItemEffects,FireDescription,Boosts all slots above and below this item by <Multiplier>{Value}x</>.,このアイテムの上下にあるすべてのスロットの効果を<Multiplier>{Value}倍</>に強化する。,"このアイテムの
+上下にあるすべての
+スロットを<Multiplier>{Value}倍</>に
+強化する。",YES
+ST_ItemEffects,ChargedDescription,Boosts all slots around this item by <Multiplier>{Value}x</>.,このアイテム周辺の全スロットを<Multiplier>{Value}倍</>に強化する。,"このアイテムの
+周囲にあるすべての
+スロットを<Multiplier>{Value}倍</>に
+強化する。",YES
+ST_ItemEffects,WaveDescription,Boosts all slots to the left and right of this item by <Multiplier>{Value}x</>.,このアイテムの左右にある全スロットの効果を<Multiplier>{Value}倍</>に強化する。,"このアイテムの
+左右にあるすべての
+スロットを<Multiplier>{Value}倍</>に
+強化する。",YES
+ST_ItemEffects,ChargedName,Charge,チャージ,チャージ,NO
+ST_ItemEffects,FireName,Flame,炎,フレイム,YES
+ST_ItemEffects,WaveName,Wave,ウェーブ,ウェーブ,NO
+ST_Items,CapricorniStatuetteGimickDescription,<Amount>+100</> value for each modifier triggered.,各修飾子が発動するたびに、<Amount>+100</> の値が加算される。,"スロット補正が
+発動するたび、価値
+<Amount>+100</>。",YES
+ST_Items,LibranJusticeGimickDescription,<Amount>+10</> value each time this item is sold.,このアイテムが売れるたびに値が<Amount>+10</>加算される。,"このアイテムが
+販売されるたび、
+価値<Amount>+10</>。",YES
+ST_Items,ScorpionicSpecimenGimickDescription,<Amount>+10</> value for each <Organic>Organic</> item sold.,販売された <Organic>オーガニック</>のアイテムが1つ売れるごとに、値が<Amount>+10</>付与される。,"<Organic>有機物</>アイテムが
+販売されるたび、
+価値<Amount>+10</>。",YES
+ST_Items,VirgoanNecklaceGimickDescription,<Amount>+10</> value for each rank of the Minor Arcanas.,<Amount>+10</> 値が各ランクの小アルカナに割り当てられる。,"小アルカナの
+ランク1つにつき、
+価値<Amount>+10</>。",YES
+ST_Items,TauriLougeGimickDescription,"<Amount>+10</> value for every <img id=""Money"" height=""50"" width=""desired""/> owned.","所有する値の<img id=""Money"" height=""50"" width=""desired""/>ごとに<Amount>+10</>の値が加算されます。","所持している<img id=""Money"" height=""50"" width=""desired""/>
+1つにつき、価値
+<Amount>+10</>。",YES
+ST_Items,PisceanVialGimickDescription,<Amount>+1</> stack for each week that has passed.,1週間経過するごとに<Amount>+1</>スタック加算される。,"1週間経過するたび、
+<Amount>+1</>スタック。",YES
+ST_Items,ArietisCorpseGimickDescription,<Amount>+25</> value each time an item is destroyed.,アイテムが破壊されるたびに<Amount>+25</>加算される。,"アイテムが
+破壊されるたび、
+価値<Amount>+25</>。",YES
+ST_Items,AbnormalRodentName,Abnormal Rodent,異常な齧歯類,異形のネズミ,YES
+ST_Items,AlchemyItemTypeName,Alchemical,アルケミカル,錬金術,YES
+ST_Items,EldritchItemTypeName,Anomalous,アノマラス,異常,YES
+ST_Items,AntiqueItemTypeName,Antique,アンティーク,骨董品,YES
+ST_Items,AquariaExtractName,Aquaria Extract,アクアリアエキス,水瓶座の抽出液,YES
+ST_Items,ArietisCorpseName,Arietis Corpse,アリエティスの死骸,牡羊座の亡骸,YES
+ST_Items,BottlesOfGinName,Bottles of Gin,ジンのボトル,ジンの瓶,YES
+ST_Items,BrassLanternName,Brass Lantern,真鍮製ランタン,真鍮のランタン,YES
+ST_Items,BufotalinName,Bufotalin,ブフォタリン,ブフォタリン,NO
+ST_Items,CansName,Cans,缶,缶,NO
+ST_Items,CapricorniStatuetteName,Capricorni Statuette,山羊座の像,山羊座の小像,YES
+ST_Items,CarcinusAlembicName,Carcinus Alembic,カルサイナス・アレンビック,蟹座の蒸留器,YES
+ST_Items,CeremonialShearsName,Ceremonial Shears,儀式用鋏,儀式の鋏,YES
+ST_Items,AnomalousDescription,Counts as any item type.,どのアイテムの種類としてもカウントされる。,"あらゆる
+アイテムタイプと
+して扱われる。",YES
+ST_Items,CradleBerryName,Cradle Berry,クレイドル・ベリー,ゆりかごの実,YES
+ST_Items,LeonRugGimickDescription,Customers inventory always counts as full.,顧客の在庫は常に満杯としてカウントされる。,"客のインベントリが
+常に満杯として
+扱われる。",YES
+ST_Items,DarkAmuletsName,Dark Amulets,闇のお守り,闇の護符,YES
+ST_Items,DivinationTableName,Divination Table,占いの表,占術台,YES
+ST_Items,DusterName,Duster,はたき,はたき,NO
+ST_Items,DustyLampName,Dusty Lamp,ダスティ･ランプ,埃かぶったランプ,YES
+ST_Items,EggName,Egg,卵,卵,NO
+ST_Items,EyeBobberName,Eye Bobber,アイ・ボバー,目玉の浮き瓶,YES
+ST_Items,FloralGemName,Floral Gel,フローラル・ジェル,花露ジェル,YES
+ST_Items,ForeignStringsName,Foreign Strings,外国の弦楽器,異国の弦楽器,YES
+ST_Items,GeminusCocktailName,Geminus Cocktail,ジェミヌス・カクテル,双子座のカクテル,YES
+ST_Items,GetFitQuickName,Get Fit Quick!,素早くフィットする！,即効ダイエット！,YES
+ST_Items,HandcuffsName,Handcuffs,手錠,手錠,NO
+ST_Items,HeirloomItemTypeName,Heirloom,家宝,家宝,NO
+ST_Items,HelpfulExtractorName,Helpful Extractor,有用な抽出器,便利な抽出器,YES
+ST_Items,HunterName,Hunter,ハンター,狩人,YES
+ST_Items,SagittariiVaseGimickDescription,"If this is the only item sold:
+Add <Amount>1</> random common Tarot Card.","この商品しか売られていない場合：
+ランダムなコモン・タロットカードを<Amount>1枚</>追加する。","このアイテムのみを
+販売した場合：
+ランダムなコモンの
+タロットカードを<Amount>1</>
+枚得る。",YES
+ST_Items,GeminusCocktailGimickDescription,Increase value by <Amount>+25</> everytime you reverse a card.,選択したタロットカードを<Amount>1枚</>裏返す。,"カードを
+逆位置にするたび、
+価値<Amount>+25</>。",YES
+ST_Items,IntravenousMixName,Intravenous Mix,静脈内混合液,点滴混合液,YES
+ST_Items,JollyJestersName,Jolly Jesters,陽気なジェスターたち,陽気な道化師,YES
+ST_Items,JunkItemTypeName,Junk,ジャンク品,ジャンク,YES
+ST_Items,KingsKudzuName,King's Kudzu,キングス・クズ,王者の葛,YES
+ST_Items,LeonRugName,Leon Rug,ライオンの敷物,獅子座の敷物,YES
+ST_Items,LibranJusticeName,Libran Justice,リブラン・ジャスティス,天秤座の正義,YES
+ST_Items,LittleLolitaName,Little Lolita,リトル・ロリータ,リトル・ロリータ,NO
+ST_Items,MetroClockName,Metero Clock,メテロ･クロック,気象時計,YES
+ST_Items,MournfulMirrorName,Mournful Mirror,嘆きの鏡,嘆きの鏡,NO
+ST_Items,MyiaticCervidName,Myiatic Cervid,マイアティック･サーヴィッド,蛆湧く鹿,YES
+ST_Items,NightshadeName,Nightshade,ナイトシェード,ナイトシェード,NO
+ST_Items,NurseryCompanionName,Nursery Companion,保育担当者,ゆりかごの相棒,YES
+ST_Items,LockedItemDescription,Obtain more Trades.,トレードを増やす。,"トレードをさらに
+獲得する。",YES
+ST_Items,OldScimitarName,Old Scimitar,古いシミタール刀,古びた曲刀,YES
+ST_Items,FrogCapName,Oozing Morel,にじみ出るアミガサタケ,滲み出るアミガサタケ,YES
+ST_Items,OpaqueFluidName,Opaque Fluid,不透明な液体,濁った液体,YES
+ST_Items,OrganicItemTypeName,Organic,オーガニック,有機物,YES
+ST_Items,OrganicGemName,Organic Gem,オーガニック・ジェム,生きた宝石,YES
+ST_Items,OvergrownCherubName,Overgrown Cherub,成長しすぎた智天使,蔓這う天使像,YES
+ST_Items,WeirdBunName,Ovum,卵子,原卵,YES
+ST_Items,PasserineWingName,Passerine Wing,スズメ目の翼,小鳥の翼,YES
+ST_Items,PisceanVialName,Piscean Vial,魚の小瓶,魚座の小瓶,YES
+ST_Items,PointingPendantName,Pointing Pendant,ポインティング・ペンダント,指差すペンダント,YES
+ST_Items,PseudoscienceGlobeName,Pseudoscience Globe,疑似科学の地球儀,疑似科学の地球儀,NO
+ST_Items,RadiatingJugName,Radiating Jug,放射状の水差し,放射性の水差し,YES
+ST_Items,CarciniAlembicGimickDescription,Recives <Multiplier>2x</> value from effects.,エフェクトから<Multiplier>2x</>倍の値を受け取る。,"効果から得る価値が
+<Multiplier>2倍</>になる。",YES
+ST_Items,SacrificialLambName,Sacrificial Lamb,犠牲の子羊,生贄の子羊,YES
+ST_Items,SagittariiVaseName,Sagittarii Vase,いて座ζ星の花瓶,射手座の花瓶,YES
+ST_Items,ScopusFlowerName,Scopus Flower,スコーパス・フラワー,凝視の花,YES
+ST_Items,ScorpionicSpecimenName,Scorpionic Specimen,蠍座の標本,蠍座の標本,NO
+ST_Items,SewingKitName,Sewing Kit,ソーイング・キット,裁縫セット,YES
+ST_Items,SightedKeyName,Sighted Key,視覚の鍵,瞳の鍵,YES
+ST_Items,SpiritPhoneName,Spirit Phone,スピリット・フォン,霊界電話,YES
+ST_Items,StimulantInhalerName,Stimulant Inhaler,刺激性吸入器,興奮剤吸入器,YES
+ST_Items,TalismanName,Talisman,お守り,護符,YES
+ST_Items,TauriLoungeName,Tauri Lounge,タウリ・ラウンジ,牡牛座のソファ,YES
+ST_Items,TheGrandfatherName,The Grandfather,ザ･グランドファーザー,グランドファーザー,YES
+ST_Items,ToddlersTeethName,Toddler's Teeth,幼児の歯,幼子の乳歯,YES
+ST_Items,ItemScoreDisplay,Value: <Score>{ItemValue}</>,値： <Score>{ItemValue}</>。,価値：<Score>{ItemValue}</>,YES
+ST_Items,VintageCouchName,Vintage Couch,ヴィンテージソファ,ヴィンテージソファ,NO
+ST_Items,VirgoanNecklaceName,Virgoan Necklace,乙女座のネックレス,乙女座のネックレス,NO
+ST_Items,WildcardItemTypeName,Wildcard,ワイルドカード,ワイルドカード,NO
+ST_Items,AquariaExtractGimickDescription,Will always appear in the inventory.,常に一覧表に表示される。,"常にインベントリに
+出現する。",YES
+ST_Items,AdditionalItemInfoFormat,"{InfoType}:
+{InfoDescription}","{InfoType}:
+{InfoDescription}","{InfoType}：
+{InfoDescription}",YES
+ST_MenuContents,WinTitleSuffix,!,!,！,YES
+ST_MenuContents,BreakdownBaseScoreTitle,(Base Score),(基本スコア),(基本スコア),NO
+ST_MenuContents,BreakdownItemEffectsTitle,(Item Effects),(アイテム効果）,(アイテム効果),YES
+ST_MenuContents,BreakdownModifiersTitle,(Modifiers),(修飾語),(スロット補正),YES
+ST_MenuContents,BreakdownTarotAltTitle,(Tarot Cards),(タロットカード),(タロットカード),NO
+ST_MenuContents,BreakdownTradeBonusTitle,(Trade Bonus),(トレード・ボーナス),(トレードボーナス),YES
+ST_MenuContents,LoseTitleSuffix,.,.,。,YES
+ST_MenuContents,AddAmountFormat,<AmountOutline>+{Amount}</>,<AmountOutline>+{Amount}</>,<AmountOutline>+{Amount}</>,NO
+ST_MenuContents,SubAmountFormat,<AmountOutline>-{Amount}</>,<AmountOutline>-{Amount}</>,<AmountOutline>-{Amount}</>,NO
+ST_MenuContents,MoneyAmountFormat,"<Money>{MoneyAmount}</><img id=""Money"" height=""50"" width=""desired""/>","<Money>{MoneyAmount}</><img id=""Money"" height=""50"" width=""desired""/>","<Money>{MoneyAmount}</><img id=""Money"" height=""50"" width=""desired""/>",NO
+ST_MenuContents,AddMoneyFormat,"<MoneyOutline>+{Amount}</><img id=""Money"" height=""50"" width=""desired""/>","<MoneyOutline>+{Amount}</><img id=""Money"" height=""50"" width=""desired""/>","<MoneyOutline>+{Amount}</><img id=""Money"" height=""50"" width=""desired""/>",NO
+ST_MenuContents,SubMoneyFormat,"<MoneyOutline>-{Amount}</><img id=""Money"" height=""50"" width=""desired""/>","<MoneyOutline>-{Amount}</><img id=""Money"" height=""50"" width=""desired""/>","<MoneyOutline>-{Amount}</><img id=""Money"" height=""50"" width=""desired""/>",NO
+ST_MenuContents,AddMultFormat,<MultiplierOutline>+{Amount}x</>,<MultiplierOutline>+{Amount}x</>,<MultiplierOutline>+{Amount}x</>,NO
+ST_MenuContents,SubMultFormat,<MultiplierOutline>-{Amount}x</>,<MultiplierOutline>-{Amount}x</>,<MultiplierOutline>-{Amount}x</>,NO
+ST_MenuContents,MultiplyFormat,<MultiplierOutline>{Multiplier}x</>,<MultiplierOutline>{Multiplier}x</>,<MultiplierOutline>{Multiplier}x</>,NO
+ST_MenuContents,AddPercentFormat,<PercentOutline>+{Amount}%</>,<PercentOutline>+{Amount}%</>,<PercentOutline>+{Amount}%</>,NO
+ST_MenuContents,SubPercentFormat,<PercentOutline>-{Amount}%</>,<PercentOutline>-{Amount}%</>,<PercentOutline>-{Amount}%</>,NO
+ST_MenuContents,AddScoreFormat,<ScoreOutline>+{Amount}</>,<ScoreOutline>+{Amount}</>,<ScoreOutline>+{Amount}</>,NO
+ST_MenuContents,SubScoreFormat,<ScoreOutline>-{Amount}</>,<ScoreOutline>-{Amount}</>,<ScoreOutline>-{Amount}</>,NO
+ST_MenuContents,StacksOutlineFormat,<StacksOutline>X{StacksAmount}</>,<StacksOutline>X{StacksAmount}</>,<StacksOutline>X{StacksAmount}</>,NO
+ST_MenuContents,AdditionalInfoTitle,Additional Info:,追加情報,追加情報：,YES
+ST_MenuContents,ApplyOptionsButton,Apply,適用する,適用,YES
+ST_MenuContents,BackButtonTitle,Back,戻る,戻る,NO
+ST_MenuContents,BaseMoneyTitle,Base,基本報酬,基本,YES
+ST_MenuContents,BestBoxtTitle,Best Box,最高値のボックス,最高ボックス,YES
+ST_MenuContents,LanguageBrazilianPortugueseTitle,Brazilian Portuguese,ブラジル・ポルトガル語,ポルトガル語（ブラジル）,YES
+ST_MenuContents,DemoLockedContentDescription,Buy The Full Game To Unlock.,アンロックするためにゲームの本編を購入する。,製品版を購入するとアンロックされます。,YES
+ST_MenuContents,BuyingPhaseShopTitle,Buying Phase,購入の段階,購入フェーズ,YES
+ST_MenuContents,LanguageCatSpeakTitle,Cat-Speak,猫語,猫語,NO
+ST_MenuContents,RewardPhaseTitle,Choose your reward!,報酬を選ぶ,報酬を選択！,YES
+ST_MenuContents,MainMenuClearProfileButton,Clear Profile,プロフィールをクリアにする,プロフィール消去,YES
+ST_MenuContents,CodexButtonName,Codex,コーデックス,コーデックス,NO
+ST_MenuContents,TradeChoiceCollapseTitle,Collapse,画面を減らす,折りたたむ,YES
+ST_MenuContents,CompendiumTitle,Compendium,概要,図鑑,YES
+ST_MenuContents,ShaderCompilationTitle,Compiling Shaders: {ShadersCompiledPercent}%,シェーダーをコンパイルしています：{ShadersCompiledPercent}パーセント,シェーダーをコンパイル中：{ShadersCompiledPercent}%,YES
+ST_MenuContents,BuyingPhaseContinueButton,Continue,続ける,次へ進む,YES
+ST_MenuContents,MainMenuContinueButton,Continue,続ける,続ける,NO
+ST_MenuContents,ContractsButtonTitle,Contracts,契約,契約,NO
+ST_MenuContents,ContractsSignedTitle,Contracts,契約,契約,NO
+ST_MenuContents,CreditsButtonTitle,Credits,クレジット,クレジット,NO
+ST_MenuContents,CurrentValueCards,Current:,現在値：,現在：,YES
+ST_MenuContents,RemainingCustomersTitle,Customers Left ({Amount}),残りの顧客 ({Amount}),残りの客 ({Amount}),YES
+ST_MenuContents,LoseScreenDayFormat,Day {Days},{Days}日,{Days}日目,YES
+ST_MenuContents,DaysPassedTitle,Days,日数,日数,NO
+ST_MenuContents,EndlessButton,Endless Mode,エンドレスモード,エンドレスモード,NO
+ST_MenuContents,LanguageEnglishTitle,English,英語,英語,NO
+ST_MenuContents,AllRunsTitle,Ever,これまで,累計,YES
+ST_MenuContents,TradeChoiceExpandTitle,Expand,拡大する,展開,YES
+ST_MenuContents,LeaderboardsLoadingFailed,"Failed to load leaderboards, make sure you are connected to {Platform}",リーダーボードの読み込みに失敗しました{Platform},ランキングの読み込みに失敗しました。{Platform}に接続されているか確認してください。,YES
+ST_MenuContents,BreakdownFillBonusTitle,Fill Bonus,ボーナスを埋める,充填ボーナス,YES
+ST_MenuContents,FilledBoxesTitle,Filled Boxes ({Amount}),ボックスを埋める ({Amount}),埋めたボックス ({Amount}),YES
+ST_MenuContents,FreeShopRerollFormat,Free: <Amount>{Amount}</>,無料：<Amount>+{Amount}</>,無料：<Amount>{Amount}</>,YES
+ST_MenuContents,LanguageFrenchTitle,French,フランス語,フランス語,NO
+ST_MenuContents,FriendsLeaderBoardTitle,Friends,友達,フレンド,YES
+ST_MenuContents,LanguageGermanTitle,German,ドイツ語,ドイツ語,NO
+ST_MenuContents,GlobalLeaderBoardTitle,Global,グローバル,グローバル,NO
+ST_MenuContents,MoneyBreakdownGreed,Greed ({Amount}),貪欲 ({Amount}),強欲 ({Amount}),YES
+ST_MenuContents,HoldToBuyTitle,Hold to Buy,ホールドからバイへ,長押しで購入,YES
+ST_MenuContents,LanguageItalianTitle,Italian,イタリア語,イタリア語,NO
+ST_MenuContents,BreakdownItemsTitle,Items,項目,アイテム,YES
+ST_MenuContents,ItemsButtonTitle,Items,アイテム,アイテム,NO
+ST_MenuContents,ItemsSoldTitle,Items Sold,販売済みの商品,販売したアイテム,YES
+ST_MenuContents,LanguageJapaneseTitle,Japanese,日本語,日本語,NO
+ST_MenuContents,LanguageKoreanTitle,Korean,韓国語,韓国語,NO
+ST_MenuContents,LeaderboardTitle,Leaderboard,リーダーボード,ランキング,YES
+ST_MenuContents,LocalizationCreditsTitle,Localization,ローカライゼーション,ローカライズ,YES
+ST_MenuContents,MoneyEarnedTitle,Money,お金,お金,NO
+ST_MenuContents,MainMenuNewRunButton,New Run,新規実行,新規ラン,YES
+ST_MenuContents,UnlockedContentPopup,New {UnlockType} Unlocked!,新しい{UnlockType}がアンロックされました！,新しい{UnlockType}をアンロック！,YES
+ST_MenuContents,ConfirmPromptButtonNo,No,いいえ,いいえ,NO
+ST_MenuContents,MainMenuOptionsButton,Options,オプション,オプション,NO
+ST_MenuContents,RouletteOrganTitle,Organ,オルガン,臓器,YES
+ST_MenuContents,BreakdownTitle,Payout,支払い,報酬,YES
+ST_MenuContents,MainMenuQuitButton,Quit,やめる,終了,YES
+ST_MenuContents,RetryButton,Reawake,復活させる,再び目覚める,YES
+ST_MenuContents,DiscardButtonDescription,Replace your current inventory with items from the supply.,現在の所持品を供給されたアイテムと置き換える。,現在のインベントリをストックのアイテムと入れ替える。,YES
+ST_MenuContents,RerollButtonName,Reroll,リロール,リロール,NO
+ST_MenuContents,RerollButtonDescription,Rerolls the content of the shop.,ショップの内容を入れ替える。,ショップの品揃えをリロールする。,YES
+ST_MenuContents,RerollRewardsDescription,Rerolls the rewards.,報酬を再支給する。,報酬をリロールする。,YES
+ST_MenuContents,DiscardButtonName,Restock,再入荷,補充,YES
+ST_MenuContents,LanguageRussianTitle,Russian,ロシア語,ロシア語,NO
+ST_MenuContents,SpellCardSelectionTitle,Select a Spell Card.,呪文のカードを選択する。,スペルカードを1枚選択してください。,YES
+ST_MenuContents,TarotCardSelectionTitle,Select a Tarot Card.,タロットカードを選択する。,タロットカードを1枚選択してください。,YES
+ST_MenuContents,SellButtonTitle,Sell,売る,売る,NO
+ST_MenuContents,SellCardDescription,"Sell: <Money>{MoneyAmount}</><img id=""Money"" height=""50"" width=""desired""/>","売る：<Money>{MoneyAmount}</><img id=""Money"" height=""50"" width=""desired""/>","売却：<Money>{MoneyAmount}</><img id=""Money"" height=""50"" width=""desired""/>",YES
+ST_MenuContents,LanguageSimpChineseTitle,Simplified Chinese,簡体字中国語,中国語（簡体字）,YES
+ST_MenuContents,SkipButtonTitle,Skip,スキップする,スキップ,YES
+ST_MenuContents,LanguageSpanishTitle,Spanish,スペイン語,スペイン語,NO
+ST_MenuContents,SpecialThanksCreditsTitle,Special Thanks,特別な感謝を添えて,スペシャルサンクス,YES
+ST_MenuContents,SpellCardUnlockedName,Spell Card,呪文のカード,スペルカード,YES
+ST_MenuContents,SpellCardsButtonTitle,Spell Cards,呪文のカード,スペルカード,YES
+ST_MenuContents,SpellsUsedTitle,Spells Used,使用された呪文,使用したスペル,YES
+ST_MenuContents,SpinButtonTitle,Spin,スピンする,スピン,YES
+ST_MenuContents,LanguageSwedishTitle,Swedish,スウェーデン,スウェーデン語,YES
+ST_MenuContents,RouletteTarotTitle,Tarot,タロット,タロット,NO
+ST_MenuContents,TarotCardUnlockedName,Tarot Card,タロットカード,タロットカード,NO
+ST_MenuContents,BreakdownTarotTitle,Tarot Cards,タロットカード,タロットカード,NO
+ST_MenuContents,TarotCardsButtonTitle,Tarot Cards,タロットカード,タロットカード,NO
+ST_MenuContents,ThisRunTitle,This Run,このラン,今回のラン,YES
+ST_MenuContents,BreakdownResultTitle,Total,合計,合計,NO
+ST_MenuContents,TotalTitle,Total,合計,合計,NO
+ST_MenuContents,TradeUnlockedName,Trade,貿易,トレード,YES
+ST_MenuContents,TradesButtonTitle,Trades,取引,トレード,YES
+ST_MenuContents,LanguageTradChineseTitle,Traditional Chinese,繁体字中国語,中国語（繁体字）,YES
+ST_MenuContents,UnlockedByFormat,"Unlocked by:
+{Value}","ロック解除
+{Value}","アンロック条件：
+{Value}",YES
+ST_MenuContents,UseButtonTitle,Use,使う,使う,NO
+ST_MenuContents,CurrentWeekFormat,Week {WeekNumber},週{WeekNumber},第{WeekNumber}週,YES
+ST_MenuContents,TradeSelectionTitle,Who are You?,あなたは誰ですか？,あなたは何者？,YES
+ST_MenuContents,WishlistButton,Wishlist on Steam!,Steamのウィッシュリスト！,Steamでウィッシュリストに追加！,YES
+ST_MenuContents,ConfirmPromptButtonYes,Yes,はい,はい,NO
+ST_MenuContents,LoseTitle,You Lost,あなたの負け,敗北,YES
+ST_MenuContents,WinTitle,You Win,あなたの勝ち,勝利,YES
+ST_MenuContents,BreakdownFormat,{Category}: {Score},{Category}: {Score},{Category}：{Score},YES
+ST_MenuContents,PluralDayAmount,{DayAmount} Days,{DayAmount} 日,{DayAmount}日,YES
+ST_MinorArcanas,MinorArcanaLevelRequirement,({CurrentAmount}/{TotalAmount} items sold),({CurrentAmount}/{TotalAmount} 個の販売品目),({CurrentAmount}/{TotalAmount}個売却),YES
+ST_MinorArcanas,SimpleCardValueAceName,A,A,A,NO
+ST_MinorArcanas,CardValueAceName,Ace,エース,エース,NO
+ST_MinorArcanas,CupsName,Cups,カップ,カップ,NO
+ST_MinorArcanas,CardValueEightName,Eight,エイト,8,YES
+ST_MinorArcanas,CardValueFiveName,Five,ファイブ,5,YES
+ST_MinorArcanas,CardValueFourName,Four,フォー,4,YES
+ST_MinorArcanas,SimpleCardValueJackName,J,J,J,NO
+ST_MinorArcanas,CardValueJackName,Jack,ジャック,ジャック,NO
+ST_MinorArcanas,SimpleCardValueKingName,K,K,K,NO
+ST_MinorArcanas,CardValueKingName,King,キング,キング,NO
+ST_MinorArcanas,CardValueNineName,Nine,ナイン,9,YES
+ST_MinorArcanas,PentaclesName,Pentacles,ペンタクル,ペンタクル,NO
+ST_MinorArcanas,SimpleCardValueQueenName,Q,Q,Q,NO
+ST_MinorArcanas,CardValueQueenName,Queen,クイーン,クイーン,NO
+ST_MinorArcanas,CardValueSevenName,Seven,セブン,7,YES
+ST_MinorArcanas,CardValueSixName,Six,シックス,6,YES
+ST_MinorArcanas,SwordsName,Swords,剣,ソード,YES
+ST_MinorArcanas,CardValueTenName,Ten,テン,10,YES
+ST_MinorArcanas,CardValueThreeName,Three,スリー,3,YES
+ST_MinorArcanas,CardValueTwoName,Two,ツー,2,YES
+ST_MinorArcanas,WandsName,Wands,杖,ワンド,YES
+ST_MinorArcanas,MinorArcanaNameFormat,{CardValue} of {CardSuit},{CardSuit}の{CardValue},{CardSuit}の{CardValue},NO
+ST_MinorArcanas,MinorArcanaDescription,{ItemType} items are worth <Multiplier>{MultiplierAmount}x</>.,{ItemType} アイテムは <Multiplier>{MultiplierAmount}x</> の価値があります。,"{ItemType}アイテムの
+価値が<Multiplier>{MultiplierAmount}x</>に
+なる。",YES
+ST_Modifiers,MultiplierModifierDescription,<Multiplier>{MultiplierAmount}x</> on covered item.,<Multiplier>{MultiplierAmount}x</>でカバーされたアイテム。,"上に置かれた
+アイテムの価値を
+<Multiplier>{MultiplierAmount}x</>にする。",YES
+ST_Modifiers,NegativeMultiplierModifierName,Negative Modifier,負の変更子,マイナス補正,YES
+ST_Modifiers,PositiveMultiplierModifierName,Positive Modifier,正の変更子,プラス補正,YES
+ST_MoonEvents,BloodMoonName,Blood Moon,ブラッド・ムーン,ブラッドムーン,YES
+ST_MoonEvents,BlueMoonName,Blue Moon,青い月,ブルームーン,YES
+ST_MoonEvents,MammoonaName,Divine Wrath,神の怒り,神の怒り,NO
+ST_MoonEvents,EclipseMoonName,Eclipse Moon,月食の月,エクリプスムーン,YES
+ST_MoonEvents,HarvestMoonName,Harvest Moon,収穫の月,ハーベストムーン,YES
+ST_MoonEvents,EclipseMoonDescription,Hides the type of all modifiers.,すべての変更子の種類を隠す。,"すべての
+スロット補正の
+種類を隠す。",YES
+ST_MoonEvents,BlueMoonDescription,Lets you restock only once per customer.,再入荷は1顧客につき1回のみです。,"客1人に
+つき補充できる
+回数が1回のみに
+なる。",YES
+ST_MoonEvents,MissingMoonDescription,Makes <Amount>1</> random Tarot Card useless for the day.,<Amount>1</>ランダムなタロットカードをその日一日中使えなくします。,"その日の間、
+ランダムな
+タロットカード<Amount>1</>
+枚が無効になる。",YES
+ST_MoonEvents,ScorchMoonDescription,Makes <Amount>1</> random item effect useless for the day.,<Amount>1つ</>のランダムアイテム効果を、その日の間無意味にする。,"その日の間、
+ランダムな
+アイテム効果<Amount>1</>つが
+無効になる。",YES
+ST_MoonEvents,BloodMoonDescription,Makes the days debt <Multiplier>1.75x</> larger.,負債日数を<Multiplier>1.75倍</>にする。,"その日の負債が
+<Multiplier>1.75x</>になる。",YES
+ST_MoonEvents,ScorchMoonActiveDescription,Makes the {ItemEffect} effect useless for the day.,{ItemEffect}の効果を一日無駄にします。,"その日の間、
+{ItemEffect}効果が
+無効になる。",YES
+ST_MoonEvents,MissingMoonName,Missing Moon,失われた月,ミッシングムーン,YES
+ST_MoonEvents,HarvestMoonDescription,Reset the rank of <Amount>1</> Minor Arcana for the day.,その日の小アルカナのランクを<Amount>1</> リセットします。,"その日の間、
+小アルカナ<Amount>1</>
+つのランクを
+リセットする。",YES
+ST_MoonEvents,HarvestMoonActiveDescription,Reset the rank of the {ItemType} Minor Arcana for the day.,その日の{ItemType}の小アルカナのランクをリセットします。,"その日の間、
+{ItemType}の
+小アルカナの
+ランクを
+リセットする。",YES
+ST_MoonEvents,ScorchMoonName,Scorch Moon,焼け付くような月,スコーチムーン,YES
+ST_Options,UIVolumeDescription,"Adjusts the UI volume. For example:
+Button Hover Sound Volume.","UIの音量を調整します。例：
+ボタンホバー音の音量。","UIの音量を調整します。例：
+ボタンにカーソルを合わせたときの効果音など。",YES
+ST_Options,EffectsVolumeDescription,"Adjusts the effects volume. For example:
+Picking up/Placing down items.","効果音の音量を調整します。例：
+アイテムを拾う/置く動作。","効果音の音量を調整します。例：
+アイテムを掴む・置くときの音など。",YES
+ST_Options,FPSLimitOptionsMobileDescription,Adjusts the game's maximum frame rate.,ゲームの最大フレームレートを調整します。,ゲームの最大フレームレートを調整します。,NO
+ST_Options,FPSLimitOptionsDescription,"Adjusts the game's maximum frame rate.
+Unlimited may cause excessive GPU and CPU usage and overheating.","ゲームの最大フレームレートを調整します。
+無制限にすると、GPUやCPUの使用率が高くなり、オーバーヒートする場合があります。","ゲームの最大フレームレートを調整します。
+無制限にすると、GPUやCPUの使用率が過度に高くなり、発熱の原因になる場合があります。",YES
+ST_Options,MasterVolumeDescription,Adjusts the general game volume.,ゲーム全体の音量を調整します。,ゲーム全体の音量を調整します。,NO
+ST_Options,MusicVolumeDescription,"Adjusts the music volume. For example:
+Ambient Music Volume.","音楽の音量を調整します。例：
+環境音楽の音量。","BGMの音量を調整します。例：
+環境音楽の音量など。",YES
+ST_Options,ResolutionDescription,"Adjusts the resolution of the game:
+Fullscreen - Changes rendering resolution.
+
+Windowed - Changes window size.","ゲームの解像度を調整します：
+フルスクリーン - レンダリングの解像度を変更します。
+
+ウィンドウ表示- ウィンドウの大きさを変更します。","ゲームの解像度を調整します：
+フルスクリーン - レンダリング解像度を変更します。
+
+ウィンドウ - ウィンドウサイズを変更します。",YES
+ST_Options,GameSpeedDescription,Adjusts the speed of various game elements such as the Selling Breakdown.,販売の内訳などの様々なゲーム要素のスピードを調整します。,レシート精算など、さまざまなゲーム演出の速度を調整します。,YES
+ST_Options,MobileGrabOffsetDescription,Adjusts where the grabbed item is positioned on the screen. Can help with items getting covered by the fingers.,画面上で持っているアイテムの位置を調整します。指でアイテムが隠れてしまうのを防ぐのに役立ちます。,掴んだアイテムの画面上の表示位置を調整します。指でアイテムが隠れるのを防ぐのに役立ちます。,YES
+ST_Options,ApplySettingsConfirmationTitle,Apply Settings,設定を適用する,設定を適用,YES
+ST_Options,ClearSaveFileFirstWarning,Are you sure?,本当か？,本当によろしいですか？,YES
+ST_Options,AudioOptionsTitle,Audio,オーディオ,オーディオ,NO
+ST_Options,BlackboardDrawingTitle,Blackboard Drawing,黒板画,黒板への書き込み,YES
+ST_Options,ClearSaveOptionTitle,Clear Save,保存をクリアにする,セーブデータ消去,YES
+ST_Options,ClearSaveFileTitle,Clear Save File!,セーブファイルを消去する！,セーブデータの消去,YES
+ST_Options,EffectsVolumeTitle,Effects Volume,効果音のボリューム,効果音の音量,YES
+ST_Options,FPSLimitOptionsTitle,Framerate Limit,フレームレート制限,フレームレート上限,YES
+ST_Options,WindowModeOptionFullscreen,Fullscreen,フルスクリーン,フルスクリーン,NO
+ST_Options,FullscreenModeDescription,"Fullscreen - Runs the game in exclusive fullscreen, taking up the entire screen and allows changing resolution.
+
+Windowed Fullscreen  - Runs the game borderless, taking up the entire screen.
+
+Windowed - Runs the game with a window, allows changing resolution.","フルスクリーン - 画面をフルスクリーンで表示し、解像度を変更することができます。
+
+ウィンドウモードの全画面表示 - ボーダーレスで画面全体を使用してゲームを実行します。
+
+全画面表示 - ウィンドウでゲームを実行し、解像度を変更できます。","フルスクリーン - 排他フルスクリーンで画面全体に表示し、解像度を変更できます。
+
+ボーダーレスウィンドウ - 枠なしで画面全体に表示します。
+
+ウィンドウ - ウィンドウモードで表示し、解像度を変更できます。",YES
+ST_Options,FullscreenModeTitle,Fullscreen Mode,フルスクリーンモード,画面モード,YES
+ST_Options,GameSpeedTitle,Game Speed,ゲームスピード,ゲーム速度,YES
+ST_Options,GeneralOptionsTitle,General,一般,一般,NO
+ST_Options,MobileGrabOffsetTitle,Grab Offset,持ち位置調整,掴み位置の調整,YES
+ST_Options,HighOptionSelection,High,高い,高,YES
+ST_Options,InstantSellDescription,"If on, all selling steps will happen instantly. This can be game breaking, use only if necessary.",オンにすると、すべての販売ステップが即座に実行されます。これはゲームを壊す可能性がある。,オンにすると、販売のすべての処理が即座に完了します。動作に不具合が生じる可能性があるため、必要な場合のみ使用してください。,YES
+ST_Options,ScientificNotationDescription,"If on, bigger values will be written with scientific notation instead of the abbreviations.",オンの場合、大きな値は略語の代わりに科学的記数法で表記される。,オンにすると、大きな数値が省略表記ではなく指数表記（科学的記数法）で表示されます。,YES
+ST_Options,InstantSellTitle,Instant Sell,インスタント・セル,即時販売,YES
+ST_Options,LowOptionSelection,Low,低,低,NO
+ST_Options,MasterVolumeTitle,Master Volume,マスターボリューム,マスター音量,YES
+ST_Options,MediumOptionSelection,Medium,中,中,NO
+ST_Options,MusicVolumeTitle,Music Volume,音楽の音量,BGMの音量,YES
+ST_Options,OffOptionSelection,Off,オフ,オフ,NO
+ST_Options,OnOptionSelection,On,オン,オン,NO
+ST_Options,ParticlesOptionsTitle,Particles,粒子,パーティクル,YES
+ST_Options,ResolutionTitle,Resolution,決議,解像度,YES
+ST_Options,ScientificNotationTitle,Scientific Notation,科学的表記法,指数表記,YES
+ST_Options,ClearSaveFileDescription,Selecting this options will clear your save file and everything will be deleted.,このオプションを選択すると、セーブファイルがクリアされ、すべてが削除されます。,この項目を選択するとセーブファイルが消去され、すべてのデータが削除されます。,YES
+ST_Options,ShowInfoOnTarotCardTitle,Show Card Progress,カードの進捗状況を表示,カード進捗の表示,YES
+ST_Options,ShowInfoOnTarotCardDescription,Shows the current progress of a Tarot Card on the actual card.,タロットカードの現在の進行状況を、実際のカード上に表示します。,タロットカードの現在の進行状況をカード上に直接表示します。,YES
+ST_Options,VSyncOptionsDescription,"Synchronizes the game's frame rate to the monitor's refresh rate.
+Eliminates screen tearing at the cost of increased input delay.","ゲームのフレームレートを、モニターのリフレッシュレートに同期します。
+入力遅延の増加の代償として、スクリーンテアリングを排除します。","ゲームのフレームレートをモニターのリフレッシュレートに同期します。
+画面のティアリングを防ぎますが、入力遅延が増加する場合があります。",YES
+ST_Options,ClearSaveFileSecondWarning,This will delete all of your progress and cannot be undone. Are you really really sure?,これにより、あなたの進行状況はすべて削除され、元に戻すことはできません。本当によろしいですか？,これまでの進行状況がすべて削除され、元に戻すことはできません。本当に、本当によろしいですか？,YES
+ST_Options,ParticlesOptionsDescription,Toggles if any particles gets shown. This increases performance by a lot.,パーティクルを表示するかどうかを切り替えます。これによりパフォーマンスが大幅に向上します。,パーティクルの表示を切り替えます。オフにするとパフォーマンスが大幅に向上します。,YES
+ST_Options,BlackboardDrawingDescription,Toggles the ability to draw on the blackboards.,黒板に書き込む機能をオン／オフに切り替えます。,黒板に文字や絵を書き込む機能のオン／オフを切り替えます。,YES
+ST_Options,SoftwareCursorDescription,Toggles the custom cursor. Disable it for a more responsive feel.,カスタムカーソルを切り替えます。無効にすると、より反応しやすくなります。,カスタムカーソルの使用を切り替えます。オフにすると操作の応答性が向上します。,YES
+ST_Options,UIVolumeTitle,UI Volume,UIボリューム,UIの音量,YES
+ST_Options,UnlimitedOptionSelection,Unlimited,無制限,無制限,NO
+ST_Options,UnsavedSettingsPromptTitle,Unsaved Changes,未保存の変更,未保存の変更,NO
+ST_Options,SoftwareCursorTitle,Use Custom Cursor,カスタムカーソルの使用,カスタムカーソル,YES
+ST_Options,VSyncOptionsTitle,V-Sync,V-Sync,垂直同期,YES
+ST_Options,VideoOptionsTitle,Video,ビデオ,ビデオ,NO
+ST_Options,WindowModeOptionWindowed,Windowed,窓付き,ウィンドウ,YES
+ST_Options,WindowModeOptionWindowedFullscreen,Windowed Fullscreen,ウィンドウ表示フルスクリーン,ボーダーレスウィンドウ,YES
+ST_Options,ApplySettingsConfirmationMessage,Would you like to apply your changes?,変更を適用しますか？,変更を適用しますか？,NO
+ST_Rarities,CommonName,Common,共通,コモン,YES
+ST_Rarities,LegendaryName,Legendary,伝説の,レジェンダリー,YES
+ST_Rarities,RareName,Rare,希少,レア,YES
+ST_Rarities,UncommonName,Uncommon,珍しい,アンコモン,YES
+ST_Rewards,GainRandomCoatingRewardDescription,Add {TarotCoating} to <Amount>1</> random Tarot Card.,ランダムなタロットカードに{TarotCoating}を<Amount>1つ</>追加する。,"ランダムな
+タロットカード
+<Amount>1</>枚に{TarotCoating}を
+付与する。",YES
+ST_Rewards,GainAnomalousRewardDescription,Adds <Amount>1</> random <Eldritch>Anomalous</> item to the supply.,<Amount>1</>ランダム且つ<Eldritch>異常な</>アイテムを補給品に追加する。,"ストックに
+ランダムな<Eldritch>異常</>
+アイテムを<Amount>1</>
+個追加する。",YES
+ST_Rewards,GainRandomEffectRewardDescription,Applies {ItemEffect} to <Amount>3</> random items without an effect.,エフェクトのないランダムアイテムに{ItemEffect}を<Amount>3つ</>適用する。,"効果を持たない
+ランダムなアイテム
+<Amount>3</>個に{ItemEffect}を
+付与する。",YES
+ST_Rewards,GainRandomCoatingRewardTitle,Coat,コート,コーティング,YES
+ST_Rewards,GainAnomalousRewardTitle,Cursed Object,呪われた物体,呪物,YES
+ST_Rewards,GainContractRewardTitle,Forged Signature,偽造サイン,偽造サイン,NO
+ST_Rewards,GainRandomEffectRewardTitle,Fortune Cookie,フォーチュン・クッキー,フォーチュンクッキー,YES
+ST_Rewards,GainSpellCardTitle,Free Spells!,無料の呪文！,無料スペル！,YES
+ST_Rewards,MoneyRewardDescription,"Gain <Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>.","<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>.","<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>を
+獲得する。",YES
+ST_Rewards,GainContractRewardDescription,Gives you <Amount>1</> free Contract.,無料契約を<Amount>1つ</>与える。,"無料の契約を<Amount>1</>つ
+獲得する。",YES
+ST_Rewards,OrganRewardDescription,Gives you <Amount>1</> random Organ Card.,ランダムな臓器カードを<Amount>1つ</>ゲットする。,"ランダムな
+臓器カードを<Amount>1</>
+枚獲得する。",YES
+ST_Rewards,GainRandomItemsRewardDescription,Gives you <Amount>2</> random {ItemType} items.,ランダムな {ItemType} アイテムを <Amount>2つ</>与える。,"ランダムな{ItemType}
+アイテムを<Amount>2</>
+個獲得する。",YES
+ST_Rewards,GainSpellCardDescription,Gives you up to <Amount>2</> Spell Cards.,スペルカードを<Amount>2</>枚まで獲得できる。,"スペルカードを最大
+<Amount>2</>枚獲得する。",YES
+ST_Rewards,GainRandomItemsRewardTitle,Goodie Bag,福袋,福袋,NO
+ST_Rewards,MoneyRewardTitle,Lucky Coin,ラッキーなコイン,幸運のコイン,YES
+ST_Rewards,OrganRewardTitle,Organ Donation,臓器提供,臓器提供,NO
+ST_Rewards,UpgradeTarotCardTitle,Upgrade,アップグレード,アップグレード,NO
+ST_Rewards,UpgradeTarotCardDescription,Upgrade <Amount>1</> random Tarot Card.,ランダムなタロットカードを<Amount>1枚</>アップグレードする。,"ランダムな
+タロットカード
+<Amount>1</>枚を
+アップグレードする。",YES
+ST_SpellCards,GamblersFallacyDescription,"<Percent>50/50%</> chance to double or lose all your <img id=""Money"" height=""50"" width=""desired""/>.","<Percent>50/50%</>の確率で、あなたの<img id=""Money"" height=""50"" width=""desired""/>が倍になるか、全て失います。","<Percent>50/50%</>の確率で、
+所持している<img id=""Money"" height=""50"" width=""desired""/>が
+2倍になるか、
+すべて失う。",YES
+ST_SpellCards,AltiareName,Altiare,アルティアーレ,アルティアーレ,NO
+ST_SpellCards,EnchantDescription,Applies <Amount>1</> random coating to selected Tarot Card.,選択したタロットカードに<Amount>1枚</>のランダムコーティングを施す。,"選択した
+タロットカードに
+ランダムな
+コーティングを<Amount>1</>つ
+付与する。",YES
+ST_SpellCards,ItemAlterationSpellCardDescription,Applies {ItemAlteration} to <Amount>1</> selected item.,{ItemAlteration}を選択されたアイテムに<Amount>1つ</>適用します。,"選択したアイテム<Amount>1</>
+つに「{ItemAlteration}」を
+付与する。",YES
+ST_SpellCards,AscendName,Ascend,昇る,昇華,YES
+ST_SpellCards,MoonlightDescription,Change tomorrows moon to a random moon event.,明日の月を、ランダムな月のイベントに変更する。,"明日の月を
+ランダムな
+ムーンイベントに
+変更する。",YES
+ST_SpellCards,SleightOfHandDescription,Changes all current slot modifiers to positive wildcard.,現在のスロット変更子を、すべて正のワイルドカードに変更する。,"現在の
+スロット補正を
+すべてプラスの
+ワイルド補正に
+変更する。",YES
+ST_SpellCards,MoonlightLockedDescription,Complete every moon event.,すべての月のイベントを完了する。,"すべての
+ムーンイベントを
+完了する。",YES
+ST_SpellCards,DemandName,Demand,要求,要求,NO
+ST_SpellCards,TenderizeLockedDescription,Destroy an item worth <Amount>800</> or more.,<Amount>800個</>以上のアイテムを破壊する。,"価値が<Amount>800</>
+以上のアイテムを
+破壊する。",YES
+ST_SpellCards,WitherDescription,"Destroys the selected item.
+Gain <Money>+2</><img id=""Money"" height=""50"" width=""desired""/>.","選択したアイテムを破壊する。
+<Money>+2</><img id=""Money"" height=""50"" width=""desired""/>獲得する。","選択したアイテムを
+破壊する。
+<Money>+2</><img id=""Money"" height=""50"" width=""desired""/>を得る。",YES
+ST_SpellCards,EnchantName,Enchant,魅了する,エンチャント,YES
+ST_SpellCards,FloodName,Flood,洪水,奔流,YES
+ST_SpellCards,ImbueLockedDescription,Form a straight using the Minor Arcanas.,小アルカナを使ってストレートを形成する。,"小アルカナで
+ストレートを作る。",YES
+ST_SpellCards,GamblersFallacyName,Gambler's Fallacy,ギャンブラーの誤謬,ギャンブラーの誤謬,NO
+ST_SpellCards,HarvestName,Harvest,収穫,収穫,NO
+ST_SpellCards,HarvestLockedDescription,Have a full hand of Organ Cards.,手札の臓器カードをすべて揃える。,"手札をすべて
+臓器カードで
+埋める。",YES
+ST_SpellCards,EnchantLockedDescription,Have a full hand of Tarot Cards with coatings.,コーティングされたタロットカードを手にする。,"手札をすべて
+コーティング付きの
+タロットカードで
+埋める。",YES
+ST_SpellCards,MirrorDescription,Horizontally flips <Amount>1</> selected item.,<Amount>1</>で選択されているアイテムを、水平方向に反転させる。,"選択したアイテム<Amount>1</>
+つを左右反転する。",YES
+ST_SpellCards,IgniteName,Ignite,イグナイト,点火,YES
+ST_SpellCards,ImbueName,Imbue,染み込ませる,魔力注入,YES
+ST_SpellCards,IncubateName,Incubate,卵を孵す,孵化,YES
+ST_SpellCards,InfectName,Infect,感染症,感染,YES
+ST_SpellCards,AltiareDescription,Levels up <Amount>1</> random Minor Arcana.,ランダムな小アルカナを<Amount>1つ</>レベルアップさせる。,"ランダムな
+小アルカナを<Amount>1</>つ
+レベルアップする。",YES
+ST_SpellCards,MidasTouchName,Midas Touch,マイダス・タッチ,ミダスの手,YES
+ST_SpellCards,MirrorName,Mirror,鏡,ミラー,YES
+ST_SpellCards,MoonlightName,Moonlight,月明かり,月光,YES
+ST_SpellCards,AltiareLockedDescription,Reach the highest rank for all Minor Arcanas in <Amount>1</> run.,<Amount>1回</>のプレイで、すべての小アルカナの最高ランクに到達する。,"<Amount>1</>回の
+ランですべての
+小アルカナを
+最高ランクにする。",YES
+ST_SpellCards,RefineName,Refine,精製する,精錬,YES
+ST_SpellCards,HarvestDescription,"Remove <Amount>1</> customer permanently.
+Gain a random organ card.","<Amount>1</>の顧客を永続的に削除する。
+ランダムな臓器カードを1枚獲得する。","客を永久に<Amount>1</>
+人取り除く。
+ランダムな
+臓器カードを
+1枚得る。",YES
+ST_SpellCards,ReverseName,Reverse,裏返す,リバース,YES
+ST_SpellCards,ReverseDescription,Reverse <Amount>1</> selected Tarot Card.,カードをめくるたびに、値を<Amount>+25</>増加させる。,"選択した
+タロットカード<Amount>1</>
+枚を逆位置にする。",YES
+ST_SpellCards,ReverseAdditionalInfo,Reversing a card gives it a different effect.,カードを反転させると、別の効果が得られる。,カードを逆位置にすると、異なる効果を発揮する。,YES
+ST_SpellCards,DemandDescription,"Select an item, gain <Amount>1</> item of the same type.",アイテムを選択し、同じ種類のアイテムを<Amount>1つ</>獲得する。,"アイテムを1つ
+選択し、同じ
+タイプのアイテムを
+<Amount>1</>つ得る。",YES
+ST_SpellCards,IncubateLockedDescription,Sell <Amount>1000</> items.,<Amount>1000個</>アイテムを販売します。,"アイテムを<Amount>1000</>
+個販売する。",YES
+ST_SpellCards,InfectLockedDescription,Sell your signature item <Amount>50</> times in <Amount>1</> run.,自分のシグネチャーアイテムを<Amount>50回</>、<Amount>1</>回のランで売る。,"<Amount>1</>回のランで
+看板商品を<Amount>50</>
+回販売する。",YES
+ST_SpellCards,SleightOfHandName,Sleight of Hand,手先の早業,手先の早業,NO
+ST_SpellCards,GamblersFallacyLockedDescription,Spin the Roulette Wheel <Amount>100</> times.,ルーレットを<Amount>100回</>回す。,"ルーレットを<Amount>100</>
+回回す。",YES
+ST_SpellCards,TenderizeName,Tenderize,柔らかくする,軟化,YES
+ST_SpellCards,ThunderName,Thunder,雷,雷撃,YES
+ST_SpellCards,WitherName,Wither,ウィザー,枯死,YES
+ST_TarotCards,StrengthReversedDescription,<Amount>+1</> stack to each item with <Amount>{Amount}</> or less slots.,<Amount>{Amount}</>以下のスロットを持つ各アイテムに<Amount>+1</>をスタックする。,"スロット数<Amount>{Amount}</>
+以下の各アイテムに
+スタック<Amount>+1</>。",YES
+ST_TarotCards,LungsDescription,<Amount>+2</> stack(s) to each item with an effect.,効果を持つ各アイテムに<Amount>+2</>量のスタックを与える。,"効果を
+持つ各アイテムに
+スタック<Amount>+2</>。",YES
+ST_TarotCards,LiverReverseDescription,<Amount>+3</> stack(s) to each <Junk>Junk</> item.,<Amount>+3</> スタックを各<Junk>ジャンク</>アイテムに追加する。,"各<Junk>ジャンク</>
+アイテムに
+スタック<Amount>+3</>。",YES
+ST_TarotCards,CurrentAmountFormat,<Amount>+{Amount}</>,<Amount>+{Amount}</>,<Amount>+{Amount}</>,NO
+ST_TarotCards,TheLoversDescription,<Amount>+{Amount}</> stack(s) to each item that triggered a modifier.,<Amount>+{Amount}</> スタックを、変更子を誘発させた各アイテムに追加する。,"補正を発動した
+各アイテムに
+スタック<Amount>+{Amount}</>。",YES
+ST_TarotCards,StrengthDescription,<Amount>+{Amount}</> stack(s) to each item with <Amount>4</> or more slots.,各アイテムに、スロットが<Amount>+{Amount}</>以上ある場合、<Amount>4</>個のスタックを追加する。,"スロット数<Amount>4</>以上の
+各アイテムに
+スタック<Amount>+{Amount}</>。",YES
+ST_TarotCards,HellhoundReversedDescription,"<Amount>+{Amount}</> stack(s) to each item.
+Reverse this card.","<Amount>+{Amount}</>スタックを各アイテムに加える。
+このカードを裏返す。","各アイテムに
+スタック<Amount>+{Amount}</>。
+このカードを
+反転する。",YES
+ST_TarotCards,TheDevilDescription,<Amount>+{Amount}</> stack(s) to the largest item.,<Amount>+{Amount}</> スタックを最大アイテムに追加する。,"最大のアイテムに
+スタック<Amount>+{Amount}</>。",YES
+ST_TarotCards,TheHierophantReversedDescription,<Amount>+{Amount}</> value to each <Junk>Junk</> item.,<Amount>+{Amount}</> の値を各 <Junk> ジャンク</> アイテムに設定します。,"各<Junk>ジャンク</>
+アイテムの価値
+<Amount>+{Amount}</>。",YES
+ST_TarotCards,TheMagicianReversedDescription,<Amount>+{Amount}</> value to each item for each Spell Card used.,<Amount>+{Amount}</>の値を、スペルカードを使用するごとに各アイテムに与えます。,"使用した
+スペルカード
+1枚につき、
+各アイテムの価値
+<Amount>+{Amount}</>。",YES
+ST_TarotCards,TheHermitReversedDescription,<Amount>+{Amount}</> value to each item for each adjacent empty slot.,隣接する空きスロットごとに、<Amount>+{Amount}</>の値を各アイテムに割り当てます。,"隣接する
+空きスロット
+1つにつき、
+各アイテムの価値
+<Amount>+{Amount}</>。",YES
+ST_TarotCards,TheChariotDescription.,<Amount>+{Amount}</> value to each item for each item with a matching type.,型が一致する各アイテムに対して、<Amount>+{Amount}</>の値を割り当てます。,"同じタイプの
+アイテム
+1つにつき、
+各アイテムの価値
+<Amount>+{Amount}</>。",YES
+ST_TarotCards,TheWorldReversedDescription,<Amount>+{Amount}</> value to each item if the amount of items sold are uneven.,<Amount>+{Amount}</>の値を各アイテムに設定します。,"売却した
+アイテム数が奇数の
+場合、各アイテムの
+価値<Amount>+{Amount}</>。",YES
+ST_TarotCards,TheLoversReversedDescription,<Amount>+{Amount}</> value to each item that did not trigger a modifier.,<Amount>+{Amount}</>の値を、変更子を発動しなかった各アイテムに与える。,"補正を
+発動しなかった
+各アイテムの価値
+<Amount>+{Amount}</>。",YES
+ST_TarotCards,DeathDescription,<Amount>+{Amount}</> value to each item without effect.,<Amount>+{Amount}</> の値は、各アイテムに影響がありません。,"効果を持たない
+各アイテムの価値
+<Amount>+{Amount}</>。",YES
+ST_TarotCards,TheTowerDescription,<Amount>+{Amount}</> value to each item.,<Amount>+{Amount}</>の値を各アイテムに設定します。,"各アイテムの価値
+<Amount>+{Amount}</>。",YES
+ST_TarotCards,ValueTypeValueFormat,<Amount>+{Value} value</>,<Amount>+{Value}の値</>,<Amount>価値+{Value}</>,YES
+ST_TarotCards,HeartReversedDescription,"<Money>+1</><img id=""Money"" height=""50"" width=""desired""/> for each rank of your weakest Minor Arcana.","<Money>+1</><img id=""Money"" height=""50"" width=""desired""/> 最も弱い小アルカナの各ランクごとに。","最もランクの
+低い小アルカナの
+ランク1につき、<Money>+1</>
+<img id=""Money"" height=""50"" width=""desired""/>を得る。",YES
+ST_TarotCards,CurrentMoneyFormat,"<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>","<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>","<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>",NO
+ST_TarotCards,TheFoolReversedDescription,"<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/> for each {ItemType} item sold.","{ItemType}アイテムが売れるごとに、<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>。","{ItemType}アイテムを
+1つ売るごとに
+<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>を得る。",YES
+ST_TarotCards,TheHermitDescription,"<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/> sell value for each card sold.","<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>各カードの販売額。","カードを1枚売る
+ごとに、売却額
+<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>。",YES
+ST_TarotCards,DragonReversedDescription,"<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>.
+Reverse this card.","<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>.
+このカードを逆にする。","<Money>+{Money}</><img id=""Money"" height=""50"" width=""desired""/>を得る。
+このカードを
+反転する。",YES
+ST_TarotCards,EyeDescription,"<Multiplier>0.5x</> fill bonus.
+<Amount>+1</> stack to each item.","<Multiplier>0.5倍</>充填ボーナス。
+<Amount>各アイテムに+1</>スタック。","充填ボーナス
+<Multiplier>0.5倍</>。
+各アイテムに
+スタック<Amount>+1</>。",YES
+ST_TarotCards,EyeReverseDescription,"<Multiplier>0x</> fill bonus. 
+Trigger each Tarot Card to the left of this one.","<Multiplier>0x</>倍ボーナス。
+このカードより左側にあるタロットカードを発動させる。","充填ボーナス<Multiplier>0倍</>。
+このカードより
+左にあるすべての
+タロットカードを
+発動する。",YES
+ST_TarotCards,WheelOfFortuneDescription,"<Multiplier>2x</> fill bonus.
+<Percent>{Percent}%</> chance to reverse this card.","<Multiplier>2倍</>の充填ボーナス。
+<Percent>{Percent}%</>の確率でこのカードを裏返す。","充填ボーナス<Multiplier>2倍</>。
+<Percent>{Percent}%</>の確率でこの
+カードを反転する。",YES
+ST_TarotCards,CurrentMutiplierFormat,<Multiplier>{Multiplier}x</>,<Multiplier>{Multiplier}x</>,<Multiplier>{Multiplier}倍</>,YES
+ST_TarotCards,TheChariotReversedDescription,<Multiplier>{Multiplier}x</> fill bonus if there are only unique item types.,<Multiplier>{Multiplier}x</> ユニークなアイテム・タイプしかない場合、ボーナスを与える。,"すべてのアイテムの
+タイプが異なる
+場合、充填ボーナス
+<Multiplier>{Multiplier}倍</>。",YES
+ST_TarotCards,ValueTypeMultiplierFormat,<Multiplier>{Value}x fill bonus</>,<Multiplier>{Value}x充填ボーナス</>,<Multiplier>充填ボーナス{Value}倍</>,YES
+ST_TarotCards,CurrentFillPercentFormat,<Percent>+{Percent}%</>,<Percent>+{Percent}%</>,<Percent>+{Percent}%</>,NO
+ST_TarotCards,SpectreReversedDescription,"<Percent>+{Percent}%</> fill bonus for each empty Tarot & Spell slot.
+<Score>+{Score}</> score for each empty Tarot & Spell slot.
+Reverse this card.","タロット＆スペルの空きスロット1つにつき、<Percent>+{Percent}%</>のボーナスを与える。
+空いているタロット＆スペルスロット1つにつき、<Score>+{Score}</>のスコア。
+このカードを裏返す。","空の
+タロット＆スペルスロット
+1つにつき、
+充填ボーナス
+<Percent>+{Percent}%</>。
+空の
+タロット＆スペルスロット
+1つにつき、スコア
+<Score>+{Score}</>。
+このカードを
+反転する。",YES
+ST_TarotCards,SpectreDescription,"<Percent>+{Percent}%</> fill bonus for each empty Tarot slot.
+<Score>+{Score}</> score for filled Tarot slot.","空のタロットスロット1つにつき、<Percent>+{Percent}%</>のボーナスが適用されます。
+埋められたタロットスロット1つにつき、<Score>+{Score}</>スコアが加算されます。","空の
+タロットスロット
+1つにつき、
+充填ボーナス
+<Percent>+{Percent}%</>。
+埋まっている
+タロットスロット
+1つにつき、スコア
+<Score>+{Score}</>。",YES
+ST_TarotCards,TheWorldDescription,<Percent>+{Percent}%</> fill bonus for each item if the amount of items sold are even.,<Percent>+{Percent}%</> 売り上げが偶数の場合、各アイテムに充填ボーナスが入ります。,"売却した
+アイテム数が
+偶数の場合、
+アイテム1つに
+つき充填ボーナス
+<Percent>+{Percent}%</>。",YES
+ST_TarotCards,TheHighPriestessDescription,<Percent>+{Percent}%</> fill bonus for each item sold.,<Percent>+{Percent}%</>の充填ボーナスは、各アイテムの販売に対して発生します。,"売却したアイテム
+1つにつき、
+充填ボーナス
+<Percent>+{Percent}%</>。",YES
+ST_TarotCards,TheHighPriestessReversedDescription,<Percent>+{Percent}%</> fill bonus if sold box is full.,<Percent>+{Percent}%</>は、売られたボックスが満杯の場合のボーナスです。,"売却したボックスが
+満杯の場合、
+充填ボーナス
+<Percent>+{Percent}%</>。",YES
+ST_TarotCards,TheMagicianDescription,<Percent>+{Percent}%</> fill bonus.,<Percent>+{Percent}%</>充填ボーナス。,"充填ボーナス
+<Percent>+{Percent}%</>。",YES
+ST_TarotCards,ValueTypePercentFormat,<Percent>+{Value}% fill bonus</>,<Percent>+{Value}% 充填ボーナス</>,<Percent>充填ボーナス+{Value}%</>,YES
+ST_TarotCards,ChangelingDescription,<Percent>{Percent}%</> chance to trigger the card to the left.,<Percent>{Percent}%</>の確率で左のカードが誘発します。,"<Percent>{Percent}%</>の確率で
+左隣のカードを
+発動する。",YES
+ST_TarotCards,ChangelingReversedDescription,<Percent>{Percent}%</> chance to trigger the card to the right and to the left. Reverse this card.,<Percent>{Percent}%</>の確率で、右と左のカードが発動させる。このカードを裏返す。,"<Percent>{Percent}%</>の確率で
+左右のカードを
+発動する。この
+カードを反転する。",YES
+ST_TarotCards,CurrentScoreFormat,<Score>+{Score}</>,<Score>+{Score}</>,<Score>+{Score}</>,NO
+ST_TarotCards,LeviathanDescription,<Score>+{Score}</> score.,<Score>+{Score}</>スコア。,スコア<Score>+{Score}</>。,YES
+ST_TarotCards,LeviathanReversedDescription,<Score>+{Score}</> score. Reverse this card.,<Score>+{Score}</>のスコア。このカードをリバースする。,"スコア<Score>+{Score}</>。
+このカードを
+反転する。",YES
+ST_TarotCards,ValueTypeScoreFormat,<Score>+{Value} score</>,<Score>+{Value}スコア</>,<Score>スコア+{Value}</>,YES
+ST_TarotCards,TheSunDescription,Add <Amount>{Amount}</> stack(s) to all items on the first customer.,<Amount>{Amount}</>スタックを最初の顧客のすべてのアイテムに追加します。,"1人目の客に対し、
+全アイテムに
+スタック<Amount>{Amount}</>を
+追加する。",YES
+ST_TarotCards,TheEmperorReversedDescription,"Add <Multiplier>{Multiplier}x</> of your current <img id=""Money"" height=""50"" width=""desired""/> as value to all items.","現在の<img id=""Money"" height=""50"" width=""desired""/>の<Multiplier>{Multiplier}x</>をすべてのアイテムに値として追加する。","現在の所持<img id=""Money"" height=""50"" width=""desired""/>の
+<Multiplier>{Multiplier}倍</>を価値と
+して全アイテムに
+追加する。",YES
+ST_TarotCards,TheTowerReversedDescription,Add <Percent>{Percent}%</> of the fill bonus as value to the biggest item.,充填ボーナスの<Percent>{Percent}%</>を値として最大のアイテムに加える。,"充填ボーナスの
+<Percent>{Percent}%</>を価値として
+最大のアイテムに
+追加する。",YES
+ST_TarotCards,LungsReversedDescription,Add a random effect to <Amount>1</> random sold item.,ランダム効果を<Amount>1個</>ランダムに販売されたアイテムに追加します。,"売却したアイテム
+<Amount>1</>つにランダムな
+効果を付与する。",YES
+ST_TarotCards,SkinDescription,Add a random value between <Amount>+0</> and <Amount>+200</> to each item.,各アイテムに<Amount>+0</>から<Amount>+200</>の間のランダムな値を追加する。,"各アイテムの価値に
+<Amount>+0</>〜<Amount>+200</>の
+ランダムな値を
+追加する。",YES
+ST_TarotCards,StomachReverseDescription,"Add an ""Egg"" item to the inventory, with a base value of this cards current score.
+Destroy this card.","インベントリに「卵」アイテムを追加し、基本値をこのカードの現在のスコアとする。
+このカードを破壊する。","このカードの
+現在スコアを
+基本価値とする
+「卵」アイテムを
+インベントリに
+追加する。
+このカードを
+破壊する。",YES
+ST_TarotCards,LiverDescription,"Add the current value to each item.
+Increase by <Amount>+1</> for each <img id=""Money"" height=""50"" width=""desired""/> spent.","消費した各<img id=""Money"" height=""50"" width=""desired""/>につき、<Amount>+1</>増加します。","現在の値を
+各アイテムの価値に
+追加する。
+<img id=""Money"" height=""50"" width=""desired""/>を1消費する
+ごとに<Amount>+1</>増加する。",YES
+ST_TarotCards,BrainDescription,Average the score and the fill bonus.,スコアとフィルボーナスを平均する。,"スコアと
+充填ボーナスを
+平均化する。",YES
+ST_TarotCards,BehemothName,Behemoth,ベヒーモス,ベヒーモス,NO
+ST_TarotCards,BrainName,Brain,脳,脳,NO
+ST_TarotCards,ChangelingName,Changeling,取り替え子,チェンジリング,YES
+ST_TarotCards,SpectreLockedDescription,Complete <Amount>2</> weeks without any Tarot Cards.,タロットカードを使わずに<Amount>2</>週間を完遂する。,"タロットカードを
+1枚も持たずに<Amount>2</>
+週間をクリアする。",YES
+ST_TarotCards,TheSunLockedDescription,Complete a moon event after only <Amount>1</> Customer.,<Amount>1</>顧客のみで、月のイベントを完了する。,"客<Amount>1</>人だけで
+ムーンイベントを
+クリアする。",YES
+ST_TarotCards,DeathName,Death,死,死神,YES
+ST_TarotCards,TemperanceReversedDescription,Decrease by <Multiplier>0.2x</> for each day passed.,1日経過するごとに<Multiplier>0.2倍</>減少する。,"1日経過するごとに
+<Multiplier>0.2倍</>減少する。",YES
+ST_TarotCards,BehemothLockedDescription,Destroy <Amount>4</> items in <Amount>1</> day.,<Amount>4個</>のアイテムを<Amount>1</>日で破壊する。,"<Amount>1</>日でアイテムを
+<Amount>4</>つ破壊する。",YES
+ST_TarotCards,BehemothReversedDescription,"Destroy each sold item.
+Increase by <Multiplier>{Multiplier}x</> for each destroyed item.
+Reverse this card.","販売されたアイテムを破壊する。
+破壊されたアイテム1つにつき、<Multiplier>{Multiplier}x</>増加する。
+このカードを裏返す。","売却した
+全アイテムを
+破壊する。
+破壊したアイテム
+1つにつき<Multiplier>{Multiplier}倍</>
+増加する。
+このカードを
+反転する。",YES
+ST_TarotCards,DowngradePopupTitle,Downgrade!,ダウングレードだ！,ダウングレード！,YES
+ST_TarotCards,DragonName,Dragon,ドラゴン,ドラゴン,NO
+ST_TarotCards,EyeName,Eye,目,目,NO
+ST_TarotCards,TheHermitLockedDescription,Finish a moon event after selling <Amount>1</> item to the last customer.,最後の顧客に<Amount>1</>アイテムを販売した後、月のイベントを終了します。,"最後の客に
+アイテムを<Amount>1</>
+つだけ売って
+ムーンイベントを
+クリアする。",YES
+ST_TarotCards,TumorReverseDescription,Gain <Amount>1</> random Spell Card.,<Amount>1</> ランダムな呪文カードを1枚獲得する。,"ランダムな
+スペルカードを<Amount>1</>
+枚獲得する。",YES
+ST_TarotCards,LungsLockedDescription,Have <Amount>10</> items with the same effect in the supply.,供給品に、同じ効果を持つ<Amount>10個</>ある。,"ストックに
+同じ効果を持つ
+アイテムを<Amount>10</>
+個所持する。",YES
+ST_TarotCards,TheHierophantLockedDescription,Have <Amount>10</> or more items of the same type in the supply.,同じ種類のアイテムが<Amount>10</>個以上ある。,"ストックに同じ
+タイプのアイテムを
+<Amount>10</>個以上所持する。",YES
+ST_TarotCards,TheDevilLockedDescription,Have <Amount>3</> Minor Arcanas at rank <Amount>6</> at the same time.,<Amount>3</>の小アルカナを同時に<Amount>6</>のランクにする。,"ランク<Amount>6</>の
+小アルカナを同時に
+<Amount>3</>枚所持する。",YES
+ST_TarotCards,DragonLockedDescription,Have <Amount>4</> Greed Contracts at the same time.,<Amount>4</> Greed Contractsを同時に持つ。,"強欲の契約を同時に
+<Amount>4</>つ所持する。",YES
+ST_TarotCards,TheEmperorLockedDescription,"Have more than <Money>999</><img id=""Money"" height=""50"" width=""desired""/>.","<Money>999</><img id=""Money"" height=""50"" width=""desired""/>以上を持っている。","<Money>999</><img id=""Money"" height=""50"" width=""desired""/>より多く
+所持する。",YES
+ST_TarotCards,HeartName,Heart,心,心臓,YES
+ST_TarotCards,HellhoundName,Hellhound,地獄の番犬,ヘルハウンド,YES
+ST_TarotCards,BrainLockedDescription,IV XX VI IX.,IV XX VI IX.,IV XX VI IX.,NO
+ST_TarotCards,HeartDescription,"If an item triggered a modifier:
+Double the stacks on that item.","アイテムが修整を誘発した場合：
+そのアイテムのスタックを2倍にする。","アイテムが補正を
+発動した場合：
+そのアイテムの
+スタックを
+2倍にする。",YES
+ST_TarotCards,TheHangedManReversedDescription,"If an item triggered a negative modifier:
+Destroy that item and add <Multiplier>{Multiplier}x</> its value as percent to the fill bonus.","あるアイテムがマイナス修正を誘発させた場合：
+そのアイテムを破壊し、<Multiplier>{Multiplier}x</>その値をパーセントとして充填ボーナスに加える。","アイテムが
+マイナス補正を
+発動した場合：
+そのアイテムを
+破壊し、価値の
+<Multiplier>{Multiplier}倍</>を
+パーセントとして
+充填ボーナスに
+加える。",YES
+ST_TarotCards,DeathReversedDescription,"If only <Amount>1</> item is sold:
+Destroy that item and multiply the fill bonus by <Multiplier>{Multiplier}x</>.","<Amount>1つ</>のアイテムしか売れなかった場合：
+そのアイテムを破壊し、充填ボーナスに<Multiplier>{Multiplier}x</>を乗じる。","売却したアイテムが
+<Amount>1</>つだけの場合：
+そのアイテムを
+破壊し、
+充填ボーナスを
+<Multiplier>{Multiplier}倍</>にする。",YES
+ST_TarotCards,TumorDescription,"If only <Amount>1</> item is sold: 
+Add a copy of it to the supply.","<Amount>1</>アイテムだけが売れた場合：
+そのコピーを在庫に追加する。","売却したアイテムが
+<Amount>1</>つだけの場合：
+そのコピーを
+ストックに
+追加する。",YES
+ST_TarotCards,TheHangedManDescription,"If there are no stacks on an item:
+<Amount>+{Amount}</> stack(s) to that item.","アイテムにスタックがない場合：
+<Amount>+{Amount}</> スタックを追加します。","アイテムに
+スタックがない
+場合：
+そのアイテムに
+スタック<Amount>+{Amount}</>。",YES
+ST_TarotCards,TheDevilReversedDescription,"If there is an ongoing moon event:
+<Percent>+{Percent}%</> fill bonus.","進行中の月イベントがある場合：
+<Percent>+{Percent}%</>の充填ボーナス。","ムーンイベント発生中の
+場合：
+充填ボーナス
+<Percent>+{Percent}%</>。",YES
+ST_TarotCards,ImpName,Imp,いたずら好きな悪霊,インプ,YES
+ST_TarotCards,SkinReverseDescription,Increase by <Multiplier>1x</> for each empty Tarot slot.,タロットスロットが1つ空くごとに<Multiplier>1倍</>増加する。,"空の
+タロットスロット
+1つにつき<Multiplier>1倍</>
+増加する。",YES
+ST_TarotCards,TheMoonReversedDecription,Increase by <Multiplier>{Multiplier}x</> for each customer passed.,各顧客が通過するごとに<Multiplier>{Multiplier}x</>増加する。,客を1人終えるごとに<Multiplier>{Multiplier}倍</>増加する。,YES
+ST_TarotCards,TheEmpressReversedDescription,Increase by <Multiplier>{Multiplier}x</> for each item with an alteration in your total supply.,総供給量に変化があるアイテムごとに、<Multiplier>{Multiplier}x</>増加する。,"ストック全体にある
+変質付きアイテム
+1つにつき<Multiplier>{Multiplier}倍</>
+増加する。",YES
+ST_TarotCards,TheEmpressDescription,Increase by <Multiplier>{Multiplier}x</> for each item with an effect in your total supply.,あなたの補給総量に含まれる効果を持つアイテム1つにつき、<Multiplier>{Multiplier}x</>増加する。,"ストック全体にある
+効果付きアイテム
+1つにつき<Multiplier>{Multiplier}倍</>
+増加する。",YES
+ST_TarotCards,BehemothDescription,Increase by <Multiplier>{Multiplier}x</> when an item is destroyed.,アイテム破壊時に<Multiplier>{Multiplier}x</>増加する。,"アイテムが
+破壊されるたび
+<Multiplier>{Multiplier}倍</>増加する。",YES
+ST_TarotCards,TheStarDescription,Increase by <Percent>+{Percent}%</> for each contract signed.,契約1件につき<Percent>+{Percent}%</>増加する。,"結んだ
+契約1つにつき
+<Percent>+{Percent}%</>増加する。",YES
+ST_TarotCards,JudgementDescription,Increase by <Percent>+{Percent}%</> for each item in your total supply.,各アイテムの合計供給量を<Percent>+{Percent}%</>増加させる。,"ストック全体にある
+アイテム1つにつき
+<Percent>+{Percent}%</>増加する。",YES
+ST_TarotCards,ImpDescription,Increase by <Percent>+{Percent}%</> for each modifier triggered.,<Percent>+{Percent}%</>ずつ増加する。,"補正が発動するたび
+<Percent>+{Percent}%</>増加する。",YES
+ST_TarotCards,JudgementReversedDescription,Increase by <Percent>+{Percent}%</> for each remaining restock.,残りの再入荷ごとに<Percent>+{Percent}%</>増加する。,"残りの補充回数
+1回につき<Percent>+{Percent}%</>
+増加する。",YES
+ST_TarotCards,JusticeDescription,Increase by <Percent>+{Percent}%</> for each slot affected by an item effect.,アイテムの効果を受けたスロット1つにつき、<Percent>+{Percent}%</>増加する。,"アイテム効果を
+受けたスロット
+1つにつき<Percent>+{Percent}%</>
+増加する。",YES
+ST_TarotCards,TheStarReversedDescription,Increase by <Percent>+{Percent}%</> for each unique contract signed.,ユニークな契約が締結されるごとに<Percent>+{Percent}%</>増加する。,"結んだ異なる種類の
+契約1つにつき
+<Percent>+{Percent}%</>増加する。",YES
+ST_TarotCards,TheFoolDescription,Increase by <Percent>+{Percent}%</> for each {ItemType} item(s) sold.,{ItemType}のアイテムが売れるごとに<Percent>+{Percent}%</>増加します。,"{ItemType}アイテムを
+1つ売るごとに
+<Percent>+{Percent}%</>増加する。",YES
+ST_TarotCards,JusticeReversedDescription,Increase by <Percent>{Percent}%</> for each Tarot Card that gets reversed.,反転したタロットカード1枚につき、<Percent>+{Percent}%</>増加する。,"タロットカードが
+反転するたび<Percent>{Percent}%</>
+増加する。",YES
+ST_TarotCards,TemperanceDescription,Increase by <Percent>{Percent}%</> for each day passed.,1日経過するごとに<Percent>{Percent}%</>ずつ増加する。,"1日経過するごとに
+<Percent>{Percent}%</>増加する。",YES
+ST_TarotCards,TheHierophantDescription,Increase by <Score>+{Amount}</> for each rank of the Minor Arcanas.,小アルカナの各ランクごとに<Score>+{Amount}</>増加する。,"小アルカナの
+ランク1につき<Score>+{Amount}</>
+増加する。",YES
+ST_TarotCards,TheEmperorDescription,"Increase by <Score>+{Score}</> for each <Money></><img id=""Money"" height=""50"" width=""desired""/> of all Tarot Cards total sell value.","すべてのタロットカードの合計売却額につき、<Money></><img id=""Money"" height=""50"" width=""desired""/>ごとに<Score>+{Score}</>増加する。","全タロットカードの
+合計売却額<Money></><img id=""Money"" height=""50"" width=""desired""/>
+1につき<Score>+{Score}</>
+増加する。",YES
+ST_TarotCards,DragonDescription,"Increase by <Score>+{Score}</> for each <img id=""Money"" height=""50"" width=""desired""/> owned.","<img id=""Money"" height=""50"" width=""desired""/>を所有するごとに<Score>+{Score}</>ずつ増加する。","所持<img id=""Money"" height=""50"" width=""desired""/>1につき
+<Score>+{Score}</>増加する。",YES
+ST_TarotCards,BrainReversedDescription,Increase by <Score>+{Score}</> for each customer sold to.,販売した顧客ごとに<Score>+{Score}</>増加する。,"客に売却するたび
+<Score>+{Score}</>増加する。",YES
+ST_TarotCards,OuroborusDescription,Increase by <Score>+{Score}</> when a card gets reversed.,カードが裏返されたとき、<Score>+{Score}</>だけ増加する。,"カードが
+反転するたび
+<Score>+{Score}</>増加する。",YES
+ST_TarotCards,OuroborusReversedDescription,"Increase by <Score>+{Score}</> when a card gets reversed.
+Reverse all cards.","カードが裏返ると<Score>+{Score}</>増加する。
+すべてのカードを裏返す。","カードが
+反転するたび
+<Score>+{Score}</>増加する。
+すべてのカードを
+反転する。",YES
+ST_TarotCards,StomachDescription,"Increase score by the value of <Amount>1</> random item.
+Destroy that item.","<Amount>1</> ランダムアイテムの値だけスコアを増やす。
+そのアイテムを破壊する。","ランダムな
+アイテム<Amount>1</>つの
+価値分、スコアを
+増加させる。
+そのアイテムを
+破壊する。",YES
+ST_TarotCards,StomachLockedDescription,Incubate an item worth <Amount>800</> or more.,<Amount>800</>以上のアイテムを孵化させる。,"価値<Amount>800</>以上の
+アイテムを
+孵化させる。",YES
+ST_TarotCards,JudgementName,Judgement,判定,審判,YES
+ST_TarotCards,JusticeName,Justice,正義,正義,NO
+ST_TarotCards,LeviathanName,Leviathan,レヴィアタン,レヴィアタン,NO
+ST_TarotCards,LiverName,Liver,肝臓,肝臓,NO
+ST_TarotCards,TheFoolLockedDescription,Lose on the first day.,初日に負ける。,初日に敗北する。,YES
+ST_TarotCards,LungsName,Lungs,肺,肺,NO
+ST_TarotCards,TheSunReversedDescription,Multiply fill bonus by <Multiplier>{Multiplier}x</> on the last customer.,充填ボーナスに<Multiplier>{Multiplier}x</>を掛ける。,"最後の客に対し、
+充填ボーナスを
+<Multiplier>{Multiplier}倍</>にする。",YES
+ST_TarotCards,TheMoonDescription,Multiply fill bonus randomly by <Multiplier>1x</> to <Multiplier>{Multiplier}x</>.,充填ボーナスをランダムに<Multiplier>1倍</>から<Multiplier>{Multiplier}倍</>まで乗算する。,"充填ボーナスを
+<Multiplier>1倍</>〜<Multiplier>{Multiplier}倍</>の
+間でランダムに
+乗算する。",YES
+ST_TarotCards,WheelOfFortuneReversedDescription,"No effect.
+<Percent>{Percent}%</> chance to reverse this card.","効果なし。
+<Percent>{Percent}%</>の確率でこのカードをリバースする。","効果なし。
+<Percent>{Percent}%</>の確率でこの
+カードを反転する。",YES
+ST_TarotCards,OuroborusName,Ouroborus,ウロボラス,ウロボロス,YES
+ST_TarotCards,DeathLockedDescription,Overcome Divine Wrath.,神の怒りに打ち勝つ。,"神の怒りを乗り
+越える。",YES
+ST_TarotCards,OuroborusLockedDescription,Reroll the shop <Amount>5</> times in <Amount>1</> day.,ショップを<Amount>1</>日の間に<Amount>5</>回やり直す。,"<Amount>1</>日でショップを<Amount>5</>
+回リロールする。",YES
+ST_TarotCards,ResetsEveryDayDecorator,Resets every day,毎日リセット,毎日リセット,NO
+ST_TarotCards,JudgementLockedDescription,Restock <Amount>30</> times in <Amount>1</> run.,<Amount>1</>回の実行で<Amount>30</>回再入荷。,"<Amount>1</>ランで<Amount>30</>
+回補充する。",YES
+ST_TarotCards,ReversedTitle,Reversed,裏返された,逆位置,YES
+ST_TarotCards,ReversedPopupTitle,Reversed!,裏返された！,反転！,YES
+ST_TarotCards,HellhoundLockedDescription,Sell a box with <Amount>3</> items on day <Amount>3</> of week <Amount>3</>.,週の<Amount>3</>日<Amount>3</>に<Amount>3</>のアイテムが入ったボックスを売る。,"第<Amount>3</>週の<Amount>3</>日目に、
+アイテム<Amount>3</>つ入りの
+ボックスを売る。",YES
+ST_TarotCards,TheHangedManLockedDescription,Sell a box worth <Amount>0</> score.,<Amount>0</>得点分のボックスを売る。,"スコア<Amount>0</>の
+ボックスを売る。",YES
+ST_TarotCards,TheWorldLockedDescription,"Sell a full box of
+<Amount>1</>-slot items.","<Amount>1</> スロットアイテムを
+1ボックス分販売する。","<Amount>1</>スロットの
+アイテムで
+満杯にした
+ボックスを売る。",YES
+ST_TarotCards,TheStarLockedDescription,Sign <Amount>5</> unique Contracts in <Amount>1</> run.,<Amount>1</>ランで <Amount>5</>ユニークな契約を締結する。,"<Amount>1</>ランで異なる
+契約を<Amount>5</>つ結ぶ。",YES
+ST_TarotCards,SkinName,Skin,皮膚,皮膚,NO
+ST_TarotCards,SpectreName,Spectre,化け物,スペクター,YES
+ST_TarotCards,LiverLockedDescription,"Spend <Money>1000</><img id=""Money"" height=""50"" width=""desired""/> during <Amount>1</> run.","実行回数 <Amount>1</> 回につき、<Money>1000</><img id=""Money"" height=""50"" width=""desired""/> を消費する。","<Amount>1</>ランで<Money>1000</><img id=""Money"" height=""50"" width=""desired""/>を
+消費する。",YES
+ST_TarotCards,StomachName,Stomach,胃,胃,NO
+ST_TarotCards,StrengthName,Strength,強さ,力,YES
+ST_TarotCards,TheEmpressLockedDescription,Switch an item's effect <Amount>5</> times.,アイテムの効果を<Amount>5</>回切り替える。,"アイテムの効果を<Amount>5</>
+回切り替える。",YES
+ST_TarotCards,TemperanceName,Temperance,節制,節制,NO
+ST_TarotCards,TheChariotName,The Chariot,戦車,戦車,NO
+ST_TarotCards,TheDevilName,The Devil,悪魔,悪魔,NO
+ST_TarotCards,TheEmperorName,The Emperor,皇帝,皇帝,NO
+ST_TarotCards,TheEmpressName,The Empress,女帝,女帝,NO
+ST_TarotCards,TheFoolName,The Fool,愚者,愚者,NO
+ST_TarotCards,TheHangedManName,The Hanged Man,吊るされた男,吊るされた男,NO
+ST_TarotCards,TheHermitName,The Hermit,隠者,隠者,NO
+ST_TarotCards,TheHierophantName,The Hierophant,教皇,教皇,NO
+ST_TarotCards,TheHighPriestessName,The High Priestess,女教皇,女教皇,NO
+ST_TarotCards,TheLoversName,The Lovers,恋人,恋人,NO
+ST_TarotCards,TheMagicianName,The Magician,魔術師,魔術師,NO
+ST_TarotCards,TheMoonName,The Moon,月,月,NO
+ST_TarotCards,TheStarName,The Star,星,星,NO
+ST_TarotCards,TheSunName,The Sun,太陽,太陽,NO
+ST_TarotCards,TheTowerName,The Tower,塔,塔,NO
+ST_TarotCards,TheWorldName,The World,世界,世界,NO
+ST_TarotCards,ImpLockedDescription,Trigger <Amount>5</> modifiers in <Amount>1</> box.,<Amount>5</>個の変更子を<Amount>1</>個のボックスで発動する。,"<Amount>1</>つのボックスで
+補正を<Amount>5</>
+回発動する。",YES
+ST_TarotCards,TumorName,Tumor,腫瘍,腫瘍,NO
+ST_TarotCards,ImpReversedDescription,"Turn all modifiers to positive wildcard.
+Increase by <Percent>+{Percent}%</> for each modifier triggered.
+Reverse this card.","すべての変更子を正のワイルドカードにする。
+修整が誘発するたび、<Percent>+{Percent}%</>増加する。
+このカードを裏返す。","すべての
+補正をプラスの
+ワイルド補正に
+変える。
+補正が発動するたび
+<Percent>+{Percent}%</>増加する。
+このカードを
+反転する。",YES
+ST_TarotCards,ChangeTypeEveryDayDecorator,"Type<img id=""Reroll""/>every day","毎日<img id=""Reroll""/>を入力する。","タイプ毎日<img id=""Reroll""/>",YES
+ST_TarotCards,HeartLockedDescription,Unlock all Trades.,すべてのトレードをアンロックする。,"すべてのトレードを
+解放する。",YES
+ST_TarotCards,UpgradePopupTitle,Upgraded!,アップグレード済み！,アップグレード！,YES
+ST_TarotCards,UprightTitle,Upright,正位置,正位置,NO
+ST_TarotCards,TumorLockedDescription,Use <Amount>6</> spell cards in <Amount>1</> day.,<Amount>1</>日で<Amount>6</>枚のスペルカードを使用する。,"<Amount>1</>日で
+スペルカードを<Amount>6</>
+枚使用する。",YES
+ST_TarotCards,WheelOfFortuneName,Wheel of Fortune,運命の輪,運命の輪,NO
+ST_TarotCards,HellhoundDescription,"When selling exactly <Amount>3</> items:
+<Amount>+{Amount}</> stack(s) to each item.","<Amount>ちょうど3</>のアイテムを売る場合：
+<Amount>+{Amount}</>スタックを各アイテムに追加します。","ちょうど<Amount>3</>つの
+アイテムを売却した
+とき：
+各アイテムに
+スタック<Amount>+{Amount}</>。",YES
+ST_TarotCards,WheelOfFortuneLockedDescription,Win a double jackpot in the Roulette Wheel.,ルーレットでダブルジャックポットを当てよう。,"ルーレットで
+ダブルジャックポットを
+当てる。",YES
+ST_TarotCards,ChangelingLockedDescription,Win a run while only having <Amount>3</> Tarot Cards at most.,タロットカードを、最大でも<Amount>3枚</>しか持っていない状態で1回勝利する。,"タロットカードを
+最大<Amount>3</>枚までしか
+持たずにランを
+クリアする。",YES
+ST_TarotCards,EyeLockedDescription,Win a run while only selling to <Amount>1</> Customer per day.,1日あたり<Amount>1人</>の顧客にのみ販売しないのに、売り上げを達成する。,"1日につき客<Amount>1</>
+人にだけ売却して
+ランをクリアする。",YES
+ST_TarotCards,TheMoonLockedDescription,Win a run with all boxes filled.,すべてのボックスが埋まっている状態で優勝する。,"すべてのボックスを
+埋めた状態でランを
+クリアする。",YES
+ST_TarotCards,AdditionalInfoTemplate,{OppositeRotation} effect: {Description},{OppositeRotation}効果：{Description},{OppositeRotation}効果：{Description},NO
+ST_TarotCoatings,GoldenDescription,"<Money>+1</><img id=""Money"" height=""50"" width=""desired""/> when this card triggers.","<Money>+1</><img id=""Money"" height=""50"" width=""desired""/>このカードが発動したとき。","このカードが
+発動したとき、<Money>+1</>
+<img id=""Money"" height=""50"" width=""desired""/>を得る。",YES
+ST_TarotCoatings,BewitchedDescription,<Percent>+50%</> fill bonus for each card to the left of this one.,このカードの左隣のカード1枚につき<Percent>+50%</>の充填ボーナスを追加する。,"このカードより
+左にあるカード
+1枚につき、
+充填ボーナス
+<Percent>+50%</>。",YES
+ST_TarotCoatings,CursedDescription,<Percent>50%</> chance to reverse the card to the right after the receipt breakdown.,レシートの明細表示後、<Percent>50%</>の確率でカードを右に裏返す。,"レシート精算後、
+<Percent>50%</>の確率で
+右隣のカードを
+逆位置にする。",YES
+ST_TarotCoatings,MalformedDescription,Add a random score between <Score>+0</> and <Score>+500</>.,<Score>+0</>から<Score>+500</>の間のランダムなスコアを追加する。,"<Score>+0</>〜<Score>+500</>の
+ランダムなスコアを
+加算する。",YES
+ST_TarotCoatings,ArcaneName,Arcane,一部の人にしか理解できない,秘術,YES
+ST_TarotCoatings,BewitchedName,Bewitched,とりこになる,魅惑,YES
+ST_TarotCoatings,BloodyName,Bloody,血まみれ,鮮血,YES
+ST_TarotCoatings,CursedName,Cursed,呪われている,呪い,YES
+ST_TarotCoatings,GhastlyName,Ghastly,不気味,霊体,YES
+ST_TarotCoatings,GoldenName,Golden,ゴールデン,黄金,YES
+ST_TarotCoatings,JewelledName,Jewelled,宝石で飾られている,宝飾,YES
+ST_TarotCoatings,MalformedName,Malformed,不正な形式,異形,YES
+ST_TarotCoatings,JewelledDescription,Multiply fill bonus by <Multiplier>1.5x</>.,充填ボーナスに<Multiplier>1.5</>倍を乗じる。,"充填ボーナスを
+<Multiplier>1.5x</>にする。",YES
+ST_TarotCoatings,GhastlyDescription,"Ongoing:
+<Amount>+1</> Tarot slot.","継続中：
+<Amount>+1</>タロットスロット。","常時効果：
+タロットスロット
+<Amount>+1</>。",YES
+ST_TarotCoatings,ArcaneDescription,"Ongoing:
+Decrease debt by <Percent>15%</>.","継続中：
+<Percent>15%</>負債を減らす。","常時効果：
+負債が<Percent>15%</>
+減少する。",YES
+ST_TarotCoatings,BloodyDescription,"Triggers this card <Amount>1</> additional time(s).
+Ongoing:
+Debt is increased by <Percent>15%</>.","このカードを<Amount>1</>回追加で誘発させる。
+継続する：
+借金が<Percent>15%</>増加する。","このカードを追加で
+<Amount>1</>回発動させる。
+常時効果：
+負債が<Percent>15%</>
+増加する。",YES
+ST_Trades,TradeAquariusName,Aquarius,水瓶座,水瓶座,NO
+ST_Trades,TradeAriesName,Aries,牡羊座,牡羊座,NO
+ST_Trades,TradeCancerName,Cancer,蟹座,蟹座,NO
+ST_Trades,TradeCapricornName,Capricorn,山羊座,山羊座,NO
+ST_Trades,TradeAriesLockedDescription,Destroy all but your signature item.,看板商品以外はすべて破棄する。,"看板商品以外の
+アイテムをすべて
+破壊する。",YES
+ST_Trades,TradeGeminiName,Gemini,双子座,双子座,NO
+ST_Trades,TradePiscesLockedDescription,Have more than <Amount>5</> stacks on an item.,アイテムに<Amount>5個</>以上のスタックを持っている。,"1つのアイテムで
+<Amount>5</>を超える
+スタックを持つ。",YES
+ST_Trades,TradeSagitariusLockedDescription,Have more than <Amount>6</> tarot cards at the same time.,同時に<Amount>6枚</>以上のタロットカードを持っている。,"同時に<Amount>6</>枚を超える
+タロットカードを
+所持する。",YES
+ST_Trades,TradeLeoName,Leo,獅子座,獅子座,NO
+ST_Trades,TradeLibraName,Libra,天秤座,天秤座,NO
+ST_Trades,TradePiscesName,Pisces,魚座,魚座,NO
+ST_Trades,TradeVirgoLockedDescription,Reach week <Amount>8</>.,<Amount>8週</>に到達する。,第<Amount>8</>週に到達する。,YES
+ST_Trades,TradeAquariusLockedDescription,Restock your inventory <Amount>500</> times.,在庫を<Amount>500</>回補充する。,"インベントリを<Amount>500</>
+回補充する。",YES
+ST_Trades,TradeGeminiLockedDescription,Reverse <Amount>50</> tarot cards.,<Amount>50</>タロットカードを裏返す。,"タロットカードを
+<Amount>50</>枚逆位置にする。",YES
+ST_Trades,TradeSagittariusName,Sagittarius,射手座,射手座,NO
+ST_Trades,TradeScorpioName,Scorpio,蠍座,蠍座,NO
+ST_Trades,SelectTradeButton,Select Trade,トレードの選択,トレードを選択,YES
+ST_Trades,TradeScorpioLockedDescription,Sell a full box of <Eldritch>Anomalous</> items.,<Eldritch>異常</>アイテムをボックスごと売る。,"<Eldritch>異常</>アイテムだけで
+ボックスを埋めて
+売却する。",YES
+ST_Trades,TradeTaurusName,Taurus,牡牛座,牡牛座,NO
+ST_Trades,TradeCapricornLockedDescription,Trigger <Amount>4</> or more modifiers with <Amount>1</> item.,<Amount>1</>のアイテムで<Amount>4</>以上の変更子を発動する。,"<Amount>1</>個のアイテムで
+<Amount>4</>個以上の
+スロット補正を
+発動する。",YES
+ST_Trades,TradeVirgoName,Virgo,乙女座,乙女座,NO
+ST_Trades,TradeLeoLockedDescription,Win <Amount>2</> times in a row.,<Amount>2</>回連続で勝ち取る。,"<Amount>2</>回連続で
+勝利する。",YES
+ST_Trades,TradeTaurusLockedDescription,"Win <img id=""Money"" height=""50"" width=""desired""/> from Gambler's Fallacy <Amount>4</> times in a row.","ギャンブラーの間違った考えにより、<Amount>4回</>連続で <img id=""Money"" height=""50"" width=""desired""/> を勝ち取る。","「ギャンブラーの
+誤謬」で<Amount>4</>回連続で
+<img id=""Money"" height=""50"" width=""desired""/>を勝ち取る。",YES
+ST_Trades,TradeCancerLockedDescription,Win a run while only selling <Junk>Junk</> items.,<Junk>ジャンク</>アイテムだけを販売しながら、ランに勝つ。,"<Junk>ジャンク</>
+アイテムのみを
+売却してランに
+勝利する。",YES
+ST_Tutorial,GreetingDialogue1,"Ah, the new cashier! I have been awaiting you.",ああ、新しいレジ係か！待ってたぞ。,"おお、新入りのレジ係か！
+ 待ちかねていたぞ。",YES
+ST_Tutorial,WeekDialogue3,And at the end of the week we have the lovely moon events.,そして週の終わりには、素敵な月ごとのイベントがあるよ。,"そして週の終わりには、実に
+愉快なムーンイベントが
+待っているぞ。",YES
+ST_Tutorial,InventoryDialogue3,And now place the item in the customers inventory...,そしたら、その商品を顧客の在庫に入れよう。,"では、そのアイテムを客の
+インベントリに置いてみろ……",YES
+ST_Tutorial,SpellDialogue5,And then press an item.,そしてアイテムを押してね。,それから、アイテムを選ぶのだ。,YES
+ST_Tutorial,InventoryDialogue5,"And when you feel done, use this button to seal the deal.",契約が完了したら、このボタンを押して契約を結ぶんだ。,"気が済んだら、このボタンで
+取引を成立させるのだ。",YES
+ST_Tutorial,EffectDialogue3,Any item placed in these slots will be boosted based on how many slots it covers.,これらのスロットに置かれたアイテムは、スロットの数に応じてブーストされます。,"これらのスロットに置かれた
+アイテムは、覆ったスロットの
+数に応じて強化されるぞ。",YES
+ST_Tutorial,ReverseDialogue1,As a last gift I'll give you a Reverse Spell card.,最後のプレゼントとして、裏返しスペルカードをあげよう。,"最後の贈り物として、リバースの
+スペルカードを授けよう。",YES
+ST_Tutorial,WeekDialogue2,"As you can see, the quota increases each day.",ご覧の通り、ノルマは毎日増えてくんだ。,"見ての通り、ノルマは日ごとに
+増えていく。",YES
+ST_Tutorial,QueueDialogue,But don't worry. You still have customers willing to pay.,でも心配はいらない。お前にはまだ喜んでお金を払う顧客がいるな。,"だが案ずるな。金を払ってくれる
+客はまだ残っているぞ。",YES
+ST_Tutorial,ContractDialogue3,"Contracts allows for permanent passive changes, but never for free...",契約によって永久的に受け取る変更は可能ですが、無償では不可能です…,"契約は永続的なパッシブ効果を
+もたらすが、タダというわけには
+いかん……",YES
+ST_Tutorial,BuyingDialogue1,"Each morning you can spend your <img id=""Money"" height=""50"" width=""desired""/>.","毎朝、<img id=""Money"" height=""50"" width=""desired""/>を費やしましょう。","毎朝、稼いだ<img id=""Money"" height=""50"" width=""desired""/>を使うことが
+できるぞ。",YES
+ST_Tutorial,TutorialEndDialogue2,Go forth and make a fortune!,出かけて大金を稼げ！,さあ、行って大金を稼いでこい！,YES
+ST_Tutorial,InventoryDialogue1,Grab one of your items from the store's inventory.,店の在庫から商品を1つ手に入れる。,"店のインベントリからアイテムを
+1つ掴んでみろ。",YES
+ST_Tutorial,SpellDialogue1,"I'll give you another card, on the house.",もう1枚、カードをサービスするよ。,"もう1枚、タダでカードを
+くれてやろう。",YES
+ST_Tutorial,RestockDialogue1,"If the items in your inventory aren't to your liking, you may restock them.",在庫にあるアイテムが好みに合わなければ、補充することもできるぞ。,"インベントリのアイテムが
+気に入らなければ、補充するが
+いい。",YES
+ST_Tutorial,QuotaDialogue2,"If you can't meet my needs, I will have to dispose of you.",私の要求に応えられないのであれば、お前を処分せざるを得ない。,"私の要求に応えられなければ、
+お前を処分するほかないな。",YES
+ST_Tutorial,SupplyDialogue1,If you ever want to check which items are in your supply you can press the info button.,どのアイテムが補給品に入っているか確認したい場合は、情報ボタンを押してね。,"ストックにどんなアイテムが
+入っているか確認したければ、
+情報ボタンを押せばいい。",YES
+ST_Tutorial,InventoryDialogue6,If you ever want to sell an empty box you can hold down the button.,空のボックスを売りたいときは、ボタンを押し続けてね。,"空のボックスを売りたいときは、
+そのボタンを長押しするのだ。",YES
+ST_Tutorial,MinorArcanaDialogue1,"If you feel like you're not scoring enough, try increasing the rank of your Minor Arcanas.",得点が足りないと感じたら、小アルカナのランクを上げてみましょう。,"スコアが足りないと感じたら、
+小アルカナのランクを
+上げてみるがいい。",YES
+ST_Tutorial,FillBonusDialogue2,If you fill it completely you'll receive a bonus.,すべて記入すればボーナスがもらえるよ。,"すべて埋め尽くせば、ボーナスが
+手に入るぞ。",YES
+ST_Tutorial,AddiotionalInfoDialogue1,"If you need a reminder of what something does, you can hold {InfoKey} when hovering it.",この動作が何を意味しているのかを思い出す必要がある場合は、{InfoKey}を押しながらカーソルを合わせるとよい。,"何の効果か忘れたときは、
+カーソルを合わせて{InfoKey}を
+長押しすれば確認できる。",YES
+ST_Tutorial,AdditionalInfoDialogue1Mobile,"If you need a reminder of what something does, you can press the ""More Info"" button when something is selected.",特定の機能について確認したい場合は、その項目を選択した状態で「詳細情報」ボタンを押してください。,"何の効果か忘れたときは、対象を
+選んだ状態で「詳細情報」
+ボタンを押せば確認できる。",YES
+ST_Tutorial,ContractDialogue1,"If you're not interested in spending your <img id=""Money"" height=""50"" width=""desired""/> however, there's always a deal that could be made.","もし<img id=""Money"" height=""50"" width=""desired""/>を費やすことに興味がなくても、常に取引の余地はあります。","だが<img id=""Money"" height=""50"" width=""desired""/>を使いたくないなら、
+別の取引を結ぶ手もあるぞ。",YES
+ST_Tutorial,SellingAdviceDialogue3,Just remember to listen to their needs.,ただ、彼らのニーズに耳を傾けることを忘れないで。,"客の要望に耳を傾けるのを
+忘れるなよ。",YES
+ST_Tutorial,TutorialEndDialogue3,Just remember your payments...,ただ、支払いを忘れないようにね...,"くれぐれも、支払いは
+忘れるなよ……",YES
+ST_Tutorial,SellingAdviceDialogue5,Keep this in mind... and maybe you'll last a couple weeks.,これを肝に銘じておけば...もしかしたら2週間は持つかもしれないね。,"これを肝に銘じておけば……2、
+3週間は持つかもしれんな。",YES
+ST_Tutorial,WeekDialogueEnd,Let's continue.,続けよう。,先へ進もう。,YES
+ST_Tutorial,TarotDialogueEnd,Let's move on.,先に進もう。,次へ行くぞ。,YES
+ST_Tutorial,EffectDialogue2,Notice the highlighted slots.,ハイライトされたスロットに注目。,"光っているスロットに
+気づいたか。",YES
+ST_Tutorial,QuotaDialogue1,Oh. It's not enough to meet the quota...,おっと。ノルマを達成するには足りないよ...,"おや、ノルマには
+届かなかったようだな……",YES
+ST_Tutorial,EffectDialogue1,Put the <Charged>Charged</> item in the customers inventory.,<Charged> チャージされた</>アイテムを顧客の在庫に入れる。,"<Charged>チャージ</>状態のアイテムを客の
+インベントリに置いてみろ。",YES
+ST_Tutorial,SpellDialogue6,Some Spell Cards can even destroy items. Good for getting rid of useless clutter.,呪文カードの中には、アイテムを破壊できるものもある。無駄な散らかり物を取り除くのにオススメだよ。,"スペルカードの中にはアイテムを
+破壊できるものもある。不要な
+ガラクタを処分するのに
+うってつけだな。",YES
+ST_Tutorial,SpellDialogue2,Spell Cards have the power to alter the world around you.,スペルカードには、あなたの周りの世界を変える力があるよ。,"スペルカードは、お前の
+周囲の世界を書き換える力を
+持っている。",YES
+ST_Tutorial,GiveTarotCardDialogue1,Take this Tarot Card. These can help you extract more... profit from your customers.,このタロットカードを受け取れ。このカードは顧客からより多くの...利益を引き出すのに役立つだろう。,"このタロットカードを受け取れ。
+客からさらなる……利益を
+搾り取るのに役立つだろう。",YES
+ST_Tutorial,TarotDialogue1,"Tarot Cards trigger various effects when selling, starting with the leftmost card.",タロットカードの販売時には、左端のカードから順に様々な効果が発動するよ。,"タロットカードは販売時に左端の
+カードから順に様々な効果を
+発動するぞ。",YES
+ST_Tutorial,TarotDialogue2,Temperance increases the fill bonus based on how many days have passed.,節制は経過日数に応じて充填ボーナスを増加させるよ。,"「節制」は経過した日数に応じて
+充填ボーナスを増やすのだ。",YES
+ST_Tutorial,TutorialEndDialogue1,That should be all you need to know.,それだけで十分だろう。,"知っておくべきことはこれで
+以上だ。",YES
+ST_Tutorial,FillBonusDialogue1,The fill bonus counter will increase based on how full the customers inventory is.,満タンボーナスカウンターは、顧客の在庫がどれだけ満タンになっているかに応じて増加します。,"充填ボーナスのカウンターは、
+客のインベントリがどれだけ
+埋まっているかに応じて
+上昇する。",YES
+ST_Tutorial,MinorArcanaDialogue2,The magic increases when you sell items of a certain type.,特定の種類のアイテムを売ると魔力が増すよ。,"特定のタイプのアイテムを売る
+ことで、魔力が高まっていくぞ。",YES
+ST_Tutorial,ContractDialogue4,The price varies so consider your choices carefully.,値段は様々なので、よく考えて選んでください。,"代償は様々だ。よく考えて
+選ぶがいい。",YES
+ST_Tutorial,GreetingDialogue2,There is a customer waiting to buy something.,何かを買おうとしている客が待ってる。,"さっそく何か買いたがっている
+客が待っているぞ。",YES
+ST_Tutorial,SellingAdviceDialogue4,These modifiers can change the value of an item. But only if the types match.,これらの変更子はアイテムの値を変えることができるよ。ただし、型が一致している場合に限るよ。,"これらのスロット補正は
+アイテムの価値を変える。
+ただし、タイプが一致した場合に
+限るがな。",YES
+ST_Tutorial,WeekDialogue1,This is a nifty paper that shows you how far you've come.,これは、自分がどこまで達成してるのかを示す気の利いた資料だよ。,"お前がどこまで進んだかが一目で
+わかる、気の利いた表だ。",YES
+ST_Tutorial,MoneyBreakdownDialogue1,This is how much of the shop's earnings I'll let you keep. Do better and I'll allow you more.,店の収益のうち、これくらいはお前に持たせてやるよ。もっと成果を出せば、評価もその分上げてやる。,"店の売上のうち、お前に
+くれてやる取り分だ。もっと
+働けば、分け前も増や
+してやろう。",YES
+ST_Tutorial,SpellDialogue3,This one gives an item the <Charged>Charge</> effect.,これはアイテムに<Charged>チャージ</>効果を与えるよ。,"これはアイテムに<Charged>チャージ</>効果を
+与えるカードだ。",YES
+ST_Tutorial,SpellDialogue4,"To use this Spell Card, first press the card...",このスペルカードを使うには、まずカードを押してね。,"このスペルカードを使うには、
+まずカードを選ぶのだ……",YES
+ST_Tutorial,ReverseDialogue2,"Use it on a Tarot Card, and it will change it's powers.",タロットカードに使えば、そのカードが持つ力が変わるよ。,"タロットカードに使えば、その
+力を変えることができるぞ。",YES
+ST_Tutorial,InventoryDialogue2Mobile,Use the buttons to rotate the grabbed item.,ボタンを使って、選択したアイテムを回転させてください。,"ボタンを使って、掴んだ
+アイテムを回転させろ。",YES
+ST_Tutorial,InventoryDialogue2,Use {RotateImage} to rotate the grabbed item.,{RotateImage}を使って、掴んだアイテムを回転させよう。,"{RotateImage}を使って、掴んだ
+アイテムを回転させろ。",YES
+ST_Tutorial,RestockDialogue2,You can only hold a certain amount of slots. Less item slots in your inventory means less to restock.,在庫に入れられるスロット数は決まってるよ。在庫にあるアイテムのスロットが少なければ少ないほど、補充できる量も少なくなる。,"持てるスロット数には
+限りがある。インベントリの
+スロット数が少ないほど、
+補充できる量も減るぞ。",YES

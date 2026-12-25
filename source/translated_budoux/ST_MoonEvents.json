@@ -1,0 +1,77 @@
+[
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "BloodMoonName",
+    "ja_new": "ブラッドムーン"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "BlueMoonName",
+    "ja_new": "ブルームーン"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "MammoonaName",
+    "ja_new": "神の怒り"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "EclipseMoonName",
+    "ja_new": "エクリプスムーン"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "HarvestMoonName",
+    "ja_new": "ハーベストムーン"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "EclipseMoonDescription",
+    "ja_new": "すべての\nスロット補正の\n種類を隠す。"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "BlueMoonDescription",
+    "ja_new": "客1人に\nつき補充できる\n回数が1回のみに\nなる。"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "MissingMoonDescription",
+    "ja_new": "その日の間、\nランダムな\nタロットカード<Amount>1</>\n枚が無効になる。"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "ScorchMoonDescription",
+    "ja_new": "その日の間、\nランダムな\nアイテム効果<Amount>1</>つが\n無効になる。"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "BloodMoonDescription",
+    "ja_new": "その日の負債が\n<Multiplier>1.75x</>になる。"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "ScorchMoonActiveDescription",
+    "ja_new": "その日の間、\n{ItemEffect}効果が\n無効になる。"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "MissingMoonName",
+    "ja_new": "ミッシングムーン"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "HarvestMoonDescription",
+    "ja_new": "その日の間、\n小アルカナ<Amount>1</>\nつのランクを\nリセットする。"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "HarvestMoonActiveDescription",
+    "ja_new": "その日の間、\n{ItemType}の\n小アルカナの\nランクを\nリセットする。"
+  },
+  {
+    "namespace": "ST_MoonEvents",
+    "key": "ScorchMoonName",
+    "ja_new": "スコーチムーン"
+  }
+]

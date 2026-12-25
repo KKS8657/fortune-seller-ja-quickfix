@@ -1,0 +1,82 @@
+[
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "GoldenDescription",
+    "ja_new": "このカードが発動したとき、<Money>+1</><img id=\"Money\" height=\"50\" width=\"desired\"/>を得る。"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "BewitchedDescription",
+    "ja_new": "このカードより左にあるカード1枚につき、充填ボーナス<Percent>+50%</>。"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "CursedDescription",
+    "ja_new": "レシート精算後、<Percent>50%</>の確率で右隣のカードを逆位置にする。"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "MalformedDescription",
+    "ja_new": "<Score>+0</>〜<Score>+500</>のランダムなスコアを加算する。"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "ArcaneName",
+    "ja_new": "秘術"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "BewitchedName",
+    "ja_new": "魅惑"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "BloodyName",
+    "ja_new": "鮮血"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "CursedName",
+    "ja_new": "呪い"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "GhastlyName",
+    "ja_new": "霊体"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "GoldenName",
+    "ja_new": "黄金"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "JewelledName",
+    "ja_new": "宝飾"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "MalformedName",
+    "ja_new": "異形"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "JewelledDescription",
+    "ja_new": "充填ボーナスを<Multiplier>1.5x</>にする。"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "GhastlyDescription",
+    "ja_new": "常時効果：\nタロットスロット<Amount>+1</>。"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "ArcaneDescription",
+    "ja_new": "常時効果：\n負債が<Percent>15%</>減少する。"
+  },
+  {
+    "namespace": "ST_TarotCoatings",
+    "key": "BloodyDescription",
+    "ja_new": "このカードを追加で<Amount>1</>回発動させる。\n常時効果：\n負債が<Percent>15%</>増加する。"
+  }
+]

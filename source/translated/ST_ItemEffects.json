@@ -1,0 +1,32 @@
+[
+  {
+    "namespace": "ST_ItemEffects",
+    "key": "FireDescription",
+    "ja_new": "このアイテムの上下にあるすべてのスロットを<Multiplier>{Value}倍</>に強化する。"
+  },
+  {
+    "namespace": "ST_ItemEffects",
+    "key": "ChargedDescription",
+    "ja_new": "このアイテムの周囲にあるすべてのスロットを<Multiplier>{Value}倍</>に強化する。"
+  },
+  {
+    "namespace": "ST_ItemEffects",
+    "key": "WaveDescription",
+    "ja_new": "このアイテムの左右にあるすべてのスロットを<Multiplier>{Value}倍</>に強化する。"
+  },
+  {
+    "namespace": "ST_ItemEffects",
+    "key": "ChargedName",
+    "ja_new": "チャージ"
+  },
+  {
+    "namespace": "ST_ItemEffects",
+    "key": "FireName",
+    "ja_new": "フレイム"
+  },
+  {
+    "namespace": "ST_ItemEffects",
+    "key": "WaveName",
+    "ja_new": "ウェーブ"
+  }
+]

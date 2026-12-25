@@ -1,0 +1,797 @@
+[
+  {
+    "namespace": "ST_TarotCards",
+    "key": "StrengthReversedDescription",
+    "ja_new": "スロット数<Amount>{Amount}</>以下の各アイテムにスタック<Amount>+1</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "LungsDescription",
+    "ja_new": "効果を持つ各アイテムにスタック<Amount>+2</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "LiverReverseDescription",
+    "ja_new": "各<Junk>ジャンク</>アイテムにスタック<Amount>+3</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "CurrentAmountFormat",
+    "ja_new": "<Amount>+{Amount}</>"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheLoversDescription",
+    "ja_new": "補正を発動した各アイテムにスタック<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "StrengthDescription",
+    "ja_new": "スロット数<Amount>4</>以上の各アイテムにスタック<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "HellhoundReversedDescription",
+    "ja_new": "各アイテムにスタック<Amount>+{Amount}</>。\nこのカードを反転する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheDevilDescription",
+    "ja_new": "最大のアイテムにスタック<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHierophantReversedDescription",
+    "ja_new": "各<Junk>ジャンク</>アイテムの価値<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheMagicianReversedDescription",
+    "ja_new": "使用したスペルカード1枚につき、各アイテムの価値<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHermitReversedDescription",
+    "ja_new": "隣接する空きスロット1つにつき、各アイテムの価値<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheChariotDescription.",
+    "ja_new": "同じタイプのアイテム1つにつき、各アイテムの価値<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheWorldReversedDescription",
+    "ja_new": "売却したアイテム数が奇数の場合、各アイテムの価値<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheLoversReversedDescription",
+    "ja_new": "補正を発動しなかった各アイテムの価値<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "DeathDescription",
+    "ja_new": "効果を持たない各アイテムの価値<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheTowerDescription",
+    "ja_new": "各アイテムの価値<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ValueTypeValueFormat",
+    "ja_new": "<Amount>価値+{Value}</>"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "HeartReversedDescription",
+    "ja_new": "最もランクの低い小アルカナのランク1につき、<Money>+1</><img id=\"Money\" height=\"50\" width=\"desired\"/>を得る。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "CurrentMoneyFormat",
+    "ja_new": "<Money>+{Money}</><img id=\"Money\" height=\"50\" width=\"desired\"/>"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheFoolReversedDescription",
+    "ja_new": "{ItemType}アイテムを1つ売るごとに<Money>+{Money}</><img id=\"Money\" height=\"50\" width=\"desired\"/>を得る。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHermitDescription",
+    "ja_new": "カードを1枚売るごとに、売却額<Money>+{Money}</><img id=\"Money\" height=\"50\" width=\"desired\"/>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "DragonReversedDescription",
+    "ja_new": "<Money>+{Money}</><img id=\"Money\" height=\"50\" width=\"desired\"/>を得る。\nこのカードを反転する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "EyeDescription",
+    "ja_new": "充填ボーナス<Multiplier>0.5倍</>。\n各アイテムにスタック<Amount>+1</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "EyeReverseDescription",
+    "ja_new": "充填ボーナス<Multiplier>0倍</>。\nこのカードより左にあるすべてのタロットカードを発動する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "WheelOfFortuneDescription",
+    "ja_new": "充填ボーナス<Multiplier>2倍</>。\n<Percent>{Percent}%</>の確率でこのカードを反転する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "CurrentMutiplierFormat",
+    "ja_new": "<Multiplier>{Multiplier}倍</>"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheChariotReversedDescription",
+    "ja_new": "すべてのアイテムのタイプが異なる場合、充填ボーナス<Multiplier>{Multiplier}倍</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ValueTypeMultiplierFormat",
+    "ja_new": "<Multiplier>充填ボーナス{Value}倍</>"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "CurrentFillPercentFormat",
+    "ja_new": "<Percent>+{Percent}%</>"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "SpectreReversedDescription",
+    "ja_new": "空のタロット＆スペルスロット1つにつき、充填ボーナス<Percent>+{Percent}%</>。\n空のタロット＆スペルスロット1つにつき、スコア<Score>+{Score}</>。\nこのカードを反転する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "SpectreDescription",
+    "ja_new": "空のタロットスロット1つにつき、充填ボーナス<Percent>+{Percent}%</>。\n埋まっているタロットスロット1つにつき、スコア<Score>+{Score}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheWorldDescription",
+    "ja_new": "売却したアイテム数が偶数の場合、アイテム1つにつき充填ボーナス<Percent>+{Percent}%</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHighPriestessDescription",
+    "ja_new": "売却したアイテム1つにつき、充填ボーナス<Percent>+{Percent}%</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHighPriestessReversedDescription",
+    "ja_new": "売却したボックスが満杯の場合、充填ボーナス<Percent>+{Percent}%</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheMagicianDescription",
+    "ja_new": "充填ボーナス<Percent>+{Percent}%</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ValueTypePercentFormat",
+    "ja_new": "<Percent>充填ボーナス+{Value}%</>"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ChangelingDescription",
+    "ja_new": "<Percent>{Percent}%</>の確率で左隣のカードを発動する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ChangelingReversedDescription",
+    "ja_new": "<Percent>{Percent}%</>の確率で左右のカードを発動する。このカードを反転する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "CurrentScoreFormat",
+    "ja_new": "<Score>+{Score}</>"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "LeviathanDescription",
+    "ja_new": "スコア<Score>+{Score}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "LeviathanReversedDescription",
+    "ja_new": "スコア<Score>+{Score}</>。このカードを反転する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ValueTypeScoreFormat",
+    "ja_new": "<Score>スコア+{Value}</>"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheSunDescription",
+    "ja_new": "1人目の客に対し、全アイテムにスタック<Amount>{Amount}</>を追加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheEmperorReversedDescription",
+    "ja_new": "現在の所持<img id=\"Money\" height=\"50\" width=\"desired\"/>の<Multiplier>{Multiplier}倍</>を価値として全アイテムに追加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheTowerReversedDescription",
+    "ja_new": "充填ボーナスの<Percent>{Percent}%</>を価値として最大のアイテムに追加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "LungsReversedDescription",
+    "ja_new": "売却したアイテム<Amount>1</>つにランダムな効果を付与する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "SkinDescription",
+    "ja_new": "各アイテムの価値に<Amount>+0</>〜<Amount>+200</>のランダムな値を追加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "StomachReverseDescription",
+    "ja_new": "このカードの現在スコアを基本価値とする「卵」アイテムをインベントリに追加する。\nこのカードを破壊する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "LiverDescription",
+    "ja_new": "現在の値を各アイテムの価値に追加する。\n<img id=\"Money\" height=\"50\" width=\"desired\"/>を1消費するごとに<Amount>+1</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "BrainDescription",
+    "ja_new": "スコアと充填ボーナスを平均化する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "BehemothName",
+    "ja_new": "ベヒーモス"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "BrainName",
+    "ja_new": "脳"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ChangelingName",
+    "ja_new": "チェンジリング"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "SpectreLockedDescription",
+    "ja_new": "タロットカードを1枚も持たずに<Amount>2</>週間をクリアする。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheSunLockedDescription",
+    "ja_new": "客<Amount>1</>人だけでムーンイベントをクリアする。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "DeathName",
+    "ja_new": "死神"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TemperanceReversedDescription",
+    "ja_new": "1日経過するごとに<Multiplier>0.2倍</>減少する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "BehemothLockedDescription",
+    "ja_new": "<Amount>1</>日でアイテムを<Amount>4</>つ破壊する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "BehemothReversedDescription",
+    "ja_new": "売却した全アイテムを破壊する。\n破壊したアイテム1つにつき<Multiplier>{Multiplier}倍</>増加する。\nこのカードを反転する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "DowngradePopupTitle",
+    "ja_new": "ダウングレード！"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "DragonName",
+    "ja_new": "ドラゴン"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "EyeName",
+    "ja_new": "目"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHermitLockedDescription",
+    "ja_new": "最後の客にアイテムを<Amount>1</>つだけ売ってムーンイベントをクリアする。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TumorReverseDescription",
+    "ja_new": "ランダムなスペルカードを<Amount>1</>枚獲得する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "LungsLockedDescription",
+    "ja_new": "ストックに同じ効果を持つアイテムを<Amount>10</>個所持する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHierophantLockedDescription",
+    "ja_new": "ストックに同じタイプのアイテムを<Amount>10</>個以上所持する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheDevilLockedDescription",
+    "ja_new": "ランク<Amount>6</>の小アルカナを同時に<Amount>3</>枚所持する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "DragonLockedDescription",
+    "ja_new": "強欲の契約を同時に<Amount>4</>つ所持する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheEmperorLockedDescription",
+    "ja_new": "<Money>999</><img id=\"Money\" height=\"50\" width=\"desired\"/>より多く所持する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "HeartName",
+    "ja_new": "心臓"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "HellhoundName",
+    "ja_new": "ヘルハウンド"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "BrainLockedDescription",
+    "ja_new": "IV XX VI IX."
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "HeartDescription",
+    "ja_new": "アイテムが補正を発動した場合：\nそのアイテムのスタックを2倍にする。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHangedManReversedDescription",
+    "ja_new": "アイテムがマイナス補正を発動した場合：\nそのアイテムを破壊し、価値の<Multiplier>{Multiplier}倍</>をパーセントとして充填ボーナスに加える。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "DeathReversedDescription",
+    "ja_new": "売却したアイテムが<Amount>1</>つだけの場合：\nそのアイテムを破壊し、充填ボーナスを<Multiplier>{Multiplier}倍</>にする。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TumorDescription",
+    "ja_new": "売却したアイテムが<Amount>1</>つだけの場合：\nそのコピーをストックに追加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHangedManDescription",
+    "ja_new": "アイテムにスタックがない場合：\nそのアイテムにスタック<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheDevilReversedDescription",
+    "ja_new": "ムーンイベント発生中の場合：\n充填ボーナス<Percent>+{Percent}%</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ImpName",
+    "ja_new": "インプ"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "SkinReverseDescription",
+    "ja_new": "空のタロットスロット1つにつき<Multiplier>1倍</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheMoonReversedDecription",
+    "ja_new": "客を1人終えるごとに<Multiplier>{Multiplier}倍</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheEmpressReversedDescription",
+    "ja_new": "ストック全体にある変質付きアイテム1つにつき<Multiplier>{Multiplier}倍</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheEmpressDescription",
+    "ja_new": "ストック全体にある効果付きアイテム1つにつき<Multiplier>{Multiplier}倍</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "BehemothDescription",
+    "ja_new": "アイテムが破壊されるたび<Multiplier>{Multiplier}倍</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheStarDescription",
+    "ja_new": "結んだ契約1つにつき<Percent>+{Percent}%</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "JudgementDescription",
+    "ja_new": "ストック全体にあるアイテム1つにつき<Percent>+{Percent}%</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ImpDescription",
+    "ja_new": "補正が発動するたび<Percent>+{Percent}%</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "JudgementReversedDescription",
+    "ja_new": "残りの補充回数1回につき<Percent>+{Percent}%</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "JusticeDescription",
+    "ja_new": "アイテム効果を受けたスロット1つにつき<Percent>+{Percent}%</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheStarReversedDescription",
+    "ja_new": "結んだ異なる種類の契約1つにつき<Percent>+{Percent}%</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheFoolDescription",
+    "ja_new": "{ItemType}アイテムを1つ売るごとに<Percent>+{Percent}%</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "JusticeReversedDescription",
+    "ja_new": "タロットカードが反転するたび<Percent>{Percent}%</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TemperanceDescription",
+    "ja_new": "1日経過するごとに<Percent>{Percent}%</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHierophantDescription",
+    "ja_new": "小アルカナのランク1につき<Score>+{Amount}</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheEmperorDescription",
+    "ja_new": "全タロットカードの合計売却額<Money></><img id=\"Money\" height=\"50\" width=\"desired\"/>1につき<Score>+{Score}</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "DragonDescription",
+    "ja_new": "所持<img id=\"Money\" height=\"50\" width=\"desired\"/>1につき<Score>+{Score}</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "BrainReversedDescription",
+    "ja_new": "客に売却するたび<Score>+{Score}</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "OuroborusDescription",
+    "ja_new": "カードが反転するたび<Score>+{Score}</>増加する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "OuroborusReversedDescription",
+    "ja_new": "カードが反転するたび<Score>+{Score}</>増加する。\nすべてのカードを反転する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "StomachDescription",
+    "ja_new": "ランダムなアイテム<Amount>1</>つの価値分、スコアを増加させる。\nそのアイテムを破壊する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "StomachLockedDescription",
+    "ja_new": "価値<Amount>800</>以上のアイテムを孵化させる。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "JudgementName",
+    "ja_new": "審判"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "JusticeName",
+    "ja_new": "正義"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "LeviathanName",
+    "ja_new": "レヴィアタン"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "LiverName",
+    "ja_new": "肝臓"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheFoolLockedDescription",
+    "ja_new": "初日に敗北する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "LungsName",
+    "ja_new": "肺"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheSunReversedDescription",
+    "ja_new": "最後の客に対し、充填ボーナスを<Multiplier>{Multiplier}倍</>にする。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheMoonDescription",
+    "ja_new": "充填ボーナスを<Multiplier>1倍</>〜<Multiplier>{Multiplier}倍</>の間でランダムに乗算する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "WheelOfFortuneReversedDescription",
+    "ja_new": "効果なし。\n<Percent>{Percent}%</>の確率でこのカードを反転する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "OuroborusName",
+    "ja_new": "ウロボロス"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "DeathLockedDescription",
+    "ja_new": "神の怒りを乗り越える。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "OuroborusLockedDescription",
+    "ja_new": "<Amount>1</>日でショップを<Amount>5</>回リロールする。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ResetsEveryDayDecorator",
+    "ja_new": "毎日リセット"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "JudgementLockedDescription",
+    "ja_new": "<Amount>1</>ランで<Amount>30</>回補充する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ReversedTitle",
+    "ja_new": "逆位置"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ReversedPopupTitle",
+    "ja_new": "反転！"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "HellhoundLockedDescription",
+    "ja_new": "第<Amount>3</>週の<Amount>3</>日目に、アイテム<Amount>3</>つ入りのボックスを売る。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHangedManLockedDescription",
+    "ja_new": "スコア<Amount>0</>のボックスを売る。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheWorldLockedDescription",
+    "ja_new": "<Amount>1</>スロットのアイテムで\n満杯にしたボックスを売る。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheStarLockedDescription",
+    "ja_new": "<Amount>1</>ランで異なる契約を<Amount>5</>つ結ぶ。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "SkinName",
+    "ja_new": "皮膚"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "SpectreName",
+    "ja_new": "スペクター"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "LiverLockedDescription",
+    "ja_new": "<Amount>1</>ランで<Money>1000</><img id=\"Money\" height=\"50\" width=\"desired\"/>を消費する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "StomachName",
+    "ja_new": "胃"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "StrengthName",
+    "ja_new": "力"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheEmpressLockedDescription",
+    "ja_new": "アイテムの効果を<Amount>5</>回切り替える。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TemperanceName",
+    "ja_new": "節制"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheChariotName",
+    "ja_new": "戦車"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheDevilName",
+    "ja_new": "悪魔"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheEmperorName",
+    "ja_new": "皇帝"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheEmpressName",
+    "ja_new": "女帝"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheFoolName",
+    "ja_new": "愚者"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHangedManName",
+    "ja_new": "吊るされた男"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHermitName",
+    "ja_new": "隠者"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHierophantName",
+    "ja_new": "教皇"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheHighPriestessName",
+    "ja_new": "女教皇"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheLoversName",
+    "ja_new": "恋人"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheMagicianName",
+    "ja_new": "魔術師"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheMoonName",
+    "ja_new": "月"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheStarName",
+    "ja_new": "星"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheSunName",
+    "ja_new": "太陽"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheTowerName",
+    "ja_new": "塔"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheWorldName",
+    "ja_new": "世界"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ImpLockedDescription",
+    "ja_new": "<Amount>1</>つのボックスで補正を<Amount>5</>回発動する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TumorName",
+    "ja_new": "腫瘍"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ImpReversedDescription",
+    "ja_new": "すべての補正をプラスのワイルド補正に変える。\n補正が発動するたび<Percent>+{Percent}%</>増加する。\nこのカードを反転する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ChangeTypeEveryDayDecorator",
+    "ja_new": "タイプ毎日<img id=\"Reroll\"/>"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "HeartLockedDescription",
+    "ja_new": "すべてのトレードを解放する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "UpgradePopupTitle",
+    "ja_new": "アップグレード！"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "UprightTitle",
+    "ja_new": "正位置"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TumorLockedDescription",
+    "ja_new": "<Amount>1</>日でスペルカードを<Amount>6</>枚使用する。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "WheelOfFortuneName",
+    "ja_new": "運命の輪"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "HellhoundDescription",
+    "ja_new": "ちょうど<Amount>3</>つのアイテムを売却したとき：\n各アイテムにスタック<Amount>+{Amount}</>。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "WheelOfFortuneLockedDescription",
+    "ja_new": "ルーレットでダブルジャックポットを当てる。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "ChangelingLockedDescription",
+    "ja_new": "タロットカードを最大<Amount>3</>枚までしか持たずにランをクリアする。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "EyeLockedDescription",
+    "ja_new": "1日につき客<Amount>1</>人にだけ売却してランをクリアする。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "TheMoonLockedDescription",
+    "ja_new": "すべてのボックスを埋めた状態でランをクリアする。"
+  },
+  {
+    "namespace": "ST_TarotCards",
+    "key": "AdditionalInfoTemplate",
+    "ja_new": "{OppositeRotation}効果：{Description}"
+  }
+]

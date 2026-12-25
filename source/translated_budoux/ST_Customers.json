@@ -1,0 +1,297 @@
+[
+  {
+    "namespace": "ST_Customers",
+    "key": "Generic3Dialouge1",
+    "ja_new": "……"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DominatrixDialouge2",
+    "ja_new": "あら、首輪もつけていない\nペットなの？ ご主人様は\nご存じかしら？"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "SeerDialouge1",
+    "ja_new": "こんにちは、おちびちゃん。\n今夜は何かきらびやかな品は\nあるかしら？"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "MammonaWinDialogue",
+    "ja_new": "ああ……なんだ、この\n感覚は……？ これが、満足だと\nいうのか？"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "MammonaPrefightDialogue2",
+    "ja_new": "だが、お前が運んでくる\n金貨など、お前の肉体への飢えを\n煽るだけだ。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "ButcherName",
+    "ja_new": "肉屋"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "CollectorName",
+    "ja_new": "収集家"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "MammonaDialouge1",
+    "ja_new": "さあ、他の者どもと共に、我が\n底なしの欲望の淵へ堕ちるが\nいい。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DaughterName",
+    "ja_new": "娘"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DevoteeName",
+    "ja_new": "信者"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DoctorName",
+    "ja_new": "医師"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DominatrixName",
+    "ja_new": "ドミナトリックス"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "EntrepreneurDialouge1",
+    "ja_new": "待たせるなよ、10分後に会議が\nあるんだ。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "HunterDialouge2",
+    "ja_new": "手間取らせるな。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "MammonaLoseDialouge2",
+    "ja_new": "案ずるな、お前の\n身体はじっくりと\n味わってやろう……"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "MammonaPrefightDialogue1",
+    "ja_new": "もう十分だ。飽きたぞ。ここまで\nよく生き延びたものだが……"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "EntrepreneurName",
+    "ja_new": "起業家"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "Generic3Dialouge2",
+    "ja_new": "あの、すみません……"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "GardenerDialouge2",
+    "ja_new": "臭くて……すまない。外で……\n穴を……掘っ、てたんだ。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "Generic1Dialouge2",
+    "ja_new": "やあ、こんにちは。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "GardenerName",
+    "ja_new": "庭師"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "ButcherDialouge1",
+    "ja_new": "新鮮な肉をよこせ、ちっぽけな\n肉片め。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DaughterDialouge1",
+    "ja_new": "こんにちは！ お母さんのお薬を\nもらいに来たの！"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DoctorDialouge1",
+    "ja_new": "ごきげんよう！ 我々の研究に\n協力してもらいたいのだがね。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "GardenerDialouge1",
+    "ja_new": "こ……こんにちは……水を……\n少し、もらえ……るかな？"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "HunterDialouge1",
+    "ja_new": "いつものを出しな。今夜は\n狩りがある。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "Generic1Dialouge1",
+    "ja_new": "こんにちは。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "MammonaDialouge2",
+    "ja_new": "よくも足掻くものだ！ 強欲の\n悪魔を満たすことなどできは\nせん！"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "HunterName",
+    "ja_new": "ハンター"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DominatrixDialouge1",
+    "ja_new": "さっさとしてちょうだい。鋭い\n何かを……欲しがっている\nお客様が待っているの。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "CollectorDialouge2",
+    "ja_new": "今日はお宝が欲しくて\nたまらないの！ 失望させないで\nちょうだいね……"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "CollectorDialouge1",
+    "ja_new": "いい品があるなら、\n金ならいくらでも払うわよ。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "PunkDialogue2",
+    "ja_new": "外でダチが何人か\n待ってんだ。あいつらを\nガッカリさせたくねぇよな？"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DoctorDialouge2",
+    "ja_new": "何か……刺激的なものが\n欲しいな……今夜は我々の身体が\nうずくのだ。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "Generic2Dialouge1",
+    "ja_new": "腹が減ったよ……何か食べる\nものはあるかい？"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "SeerDialouge2",
+    "ja_new": "ちょっとしたお買い物には最高の\n日和ね、そう思わない？"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "MammonaName",
+    "ja_new": "マモナ"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "MammonaDialouge3",
+    "ja_new": "もっとだ……もっとよこせ！"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "ButcherDialouge2",
+    "ja_new": "今日は肉切り包丁が\nうずいてやがる。満たしてやれ。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DaughterDialouge2",
+    "ja_new": "お薬をもらったら、おやつを\n買ってもいいってお母さんが\n言ってたの！"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "PunkName",
+    "ja_new": "パンク"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "SeerName",
+    "ja_new": "占い師"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "MammonaRewardDialogue",
+    "ja_new": "報酬を選べ。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "Generic2Dialouge2",
+    "ja_new": "いい匂いだなぁ。\nひと口もらってもいいかい？"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "TheBlackName",
+    "ja_new": "黒きもの"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "GenericName1",
+    "ja_new": "ある男"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "GenericName2",
+    "ja_new": "ある人物"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "TheRedName",
+    "ja_new": "赤きもの"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "TheWhiteName",
+    "ja_new": "白きもの"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "GenericName3",
+    "ja_new": "ある女"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "TheYellowName",
+    "ja_new": "黄なるもの"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DevoteeDialouge1",
+    "ja_new": "主の祝福は燦然と輝いています。\n今宵、主を迎え入れませんか？"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "WitchDialouge2",
+    "ja_new": "月が……飢えている……"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "DevoteeDialouge2",
+    "ja_new": "富を抱く者は焼かれる\n定めなのです。さあ、\nあなたの重荷を軽くして\n差し上げましょう。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "MammonaLoseDialogue",
+    "ja_new": "こんなはした金では\n到底足りん……お前の肉体で\n償ってもらうとしようか。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "PunkDialogue1",
+    "ja_new": "よぉ。いい\nモン探してんだけどさ。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "WitchName",
+    "ja_new": "魔女"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "EntrepreneurDialouge2",
+    "ja_new": "俺のコインに投資したほうが\nいいぞ。金に困ってる顔を\nしてるからな。"
+  },
+  {
+    "namespace": "ST_Customers",
+    "key": "WitchDialouge1",
+    "ja_new": "お前……よこせ……私が必要な\nものを。"
+  }
+]

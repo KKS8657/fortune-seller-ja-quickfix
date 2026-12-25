@@ -1,0 +1,377 @@
+[
+  {
+    "namespace": "ST_Codex",
+    "key": "AutoTranslationCodexButton",
+    "ja_new": "自動翻訳"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "BuyingPhaseCodexTitle",
+    "ja_new": "購入フェーズ"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "CompendiumCodexTitle",
+    "ja_new": "図鑑"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ContractsCodexTitle",
+    "ja_new": "契約"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ContractsCodexDescription",
+    "ja_new": "契約は直接操作できないパッシブ効果です。購入フェーズで締結できますが、お金を支払う代わりに何らかのデバフを代償として受け取ることになります。\n\u200b\n同時に所持できる契約は<Amount>5</>種類までですが、すでに所持している契約をもう一度締結すると、同じ効果がさらに1つ追加されます。\n\u200b\n何らかの方法で契約が消滅した場合、そのパッシブ効果は失われますが、支払った代償は永続的に残ります。返金はありません。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "CustomersCodexTitle",
+    "ja_new": "客"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "DebtCodexTitle",
+    "ja_new": "負債"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "DebtCodexDescription",
+    "ja_new": "負債とは、1日をクリアするために稼ぐ必要があるスコアの目標値です。\n負債は毎日増加し、その日の負債を返済する前に客がいなくなると敗北となります。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "TarotAndSpellBoxesCodexDescription",
+    "ja_new": "購入フェーズでは、タロットボックスとスペルボックスを購入できます。最初は1枚のカードが公開されており、お金を支払うことでさらに最大<Amount>2</>枚のカードを公開して選択肢を増やすことができます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "CustomersCodexDescription",
+    "ja_new": "毎日、決まった人数の客にアイテムを販売します。特定のアイテムタイプを好む客もいれば、特に好みのない客もいます。\n\n客の好みによって、その客のインベントリにどのスロット補正が出現するかが決まります。好みのない客の場合、スロット補正はランダムになります。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemTypesCodexDescription",
+    "ja_new": "すべてのアイテムは以下のいずれかのタイプを持っています：\n- <Junk>ジャンク</>\n- <Heirloom>家宝</>\n- <Antique>骨董品</>\n- <Organic>有機物</>\n- <Alchemy>錬金術</>\n- <Eldritch>異常</>\n\n<Junk>ジャンク</>アイテムは価値が非常に低いものの、サイズがとても小さいため、ボックスの隙間を埋めるのに役立ちます。\n\n<Eldritch>異常</>アイテムは価値が非常に高い反面、サイズもとても大きいです。また、ワイルドカードのように他のすべてのアイテムタイプとして扱われます。\n\n<Heirloom>家宝</>、<Antique>骨董品</>、<Organic>有機物</>、<Alchemy>錬金術</>のアイテムはすべて同じように機能します。\nこれらを販売すると、それぞれに対応する小アルカナの進行度が増加します。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "SignatureItemCodexDescription",
+    "ja_new": "各トレードには固有の看板商品が<Amount>1</>つあります。看板商品は特別な効果を持っており、他のアイテムとは異なる挙動をします。\n\n看板商品は破壊できず、常に最低<Amount>1</>つは残ります。\n\n看板商品にはアイテム変質を付与できず、アイテム効果のみ付与できます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "WeeksCodexDescription",
+    "ja_new": "1週間は<Amount>5</>日間で構成されており、4週目をクリアするとゲームに勝利します。その後はエンドレスモードで続けることもできます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "EndlessModeCodexTitle",
+    "ja_new": "エンドレスモード"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "FillBonusCodexTitle",
+    "ja_new": "充填ボーナス"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "InventoryCodexTitle",
+    "ja_new": "インベントリ"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemAlterationsCodexTitle",
+    "ja_new": "アイテム変質"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemEffectsCodexTitle",
+    "ja_new": "アイテム効果"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemSizeCodexTitle",
+    "ja_new": "アイテムサイズ"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemSupplyCodexTitle",
+    "ja_new": "ストック"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemTypesCodexTitle",
+    "ja_new": "アイテムタイプ"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemValueCodexTitle",
+    "ja_new": "アイテム価値"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemsCodexTitle",
+    "ja_new": "アイテム"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemsCodexDescription",
+    "ja_new": "アイテムは、毎日の負債を返済するために客へ販売する品物です。客に販売したアイテムは、再びストックに戻ります。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemAlterationsCodexDescription",
+    "ja_new": "アイテムには、そのアイテム自体に様々な影響を与える「アイテム変質」が付与されることがあります。\n変質は永続的であり、一度付与されると変更できません。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemEffectsCodexDescription",
+    "ja_new": "アイテムには、周囲のアイテムとの相互作用に影響を与える「アイテム効果」が付与されることがあります。\n\nアイテム効果は以下の3種類です：\n- <Charged>チャージ</>\n- <Fire>フレイム</>\n- <Wave>ウェーブ</>\n\nある効果が別のアイテムの半分だけを覆っている場合、そのアイテムの価値の半分だけが強化されます。効果の恩恵を最大限に得るには、アイテム全体を覆う必要があります。\n\n同じアイテムに複数の効果が重なった場合、それぞれの効果が乗算されます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "StacksCodexDescription",
+    "ja_new": "アイテムにはスタックが付与されることがあります。スタックは、そのアイテムが何回スコアを獲得するか、またタロットカードの効果を何回発動させるかを決定します。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemSizeCodexDescription",
+    "ja_new": "アイテムには様々なサイズがあり、占有するスロット数によって決まります。\n通常、大きいアイテムほど価値も高くなります。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "LeaderboardCodexTitle",
+    "ja_new": "ランキング"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "MammonaCodexTitle",
+    "ja_new": "マモナ"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "MinorArcanasCodexTitle",
+    "ja_new": "小アルカナ"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "MoneyCodexTitle",
+    "ja_new": "お金"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "MoneyCodexDescription",
+    "ja_new": "お金は、ショップでの買い物やルーレットを回すなど、価格が設定されたあらゆるものに使います。\n\u200b\n1日の終わりには、以下のコインを受け取れます：\n- 労働の報酬として<Amount>5</>コイン\n- 残っている客1人につき<Amount>2</>コイン\n- 完全に埋めたインベントリを1つ販売するごとに<Amount>1</>コイン\n\nこれ以外にも、お金を稼ぐ方法はたくさんあります。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "MoonEventsCodexTitle",
+    "ja_new": "ムーンイベント"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "MoonEventsCodexDescription",
+    "ja_new": "毎週最終日には必ずムーンイベントが発生します。ムーンイベントはゲームプレイに様々な変化をもたらします。ムーンイベント中の販売フェーズを乗り切ると報酬フェーズへ進み、無料の報酬を1つ選ぶことができます。\n\u200b\nすべてのムーンイベントはその日の負債を<Multiplier>1.25x</>にしますが、さらにそれぞれ固有のギミックを持っています。\n\nムーンイベントの種類は以下の通りです：\n- ブラッドムーン - 代わりに負債が<Multiplier>1.75x</>になります。\n- エクリプスムーン - すべてのスロット補正のタイプが隠されます。\n- ブルームーン - 客1人につき補充を1回しか行えません。\n- スコーチムーン - 客ごとにランダムなアイテム効果<Amount>1</>つが無効になります。\n- ミッシングムーン - 客ごとにランダムなタロットカード<Amount>1</>枚が無効になります。\n- ハーベストムーン - 客ごとに小アルカナ<Amount>1</>つのランクがリセットされます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "RestockCodexTitle",
+    "ja_new": "補充"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "RewardPhaseCodexTitle",
+    "ja_new": "報酬フェーズ"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "RouletteWheelCodexTitle",
+    "ja_new": "ルーレット"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ScoreCodexTitle",
+    "ja_new": "スコア"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ScoringCalculationTitle",
+    "ja_new": "スコア計算"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "SellingPhaseCodexTitle",
+    "ja_new": "販売フェーズ"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "SignatureItemCodexTitle",
+    "ja_new": "看板商品"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "SlotModifiersCodexTitle",
+    "ja_new": "スロット補正"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "SlotModifiersCodexDescription",
+    "ja_new": "スロット補正は、客のインベントリに出現する特殊なスロットです。そこに置かれたアイテムの価値を上げたり下げたりします。\n\nスロット補正は、置かれたアイテムのタイプが補正のタイプと一致したときにのみ発動します。\n<Eldritch>異常</>アイテムは、どのタイプのスロット補正でも発動させます。\n\n一部の補正はワイルド補正となっており、<Junk>ジャンク</>を含むすべてのアイテムタイプで発動します。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "SpellCardsCodexTitle",
+    "ja_new": "スペルカード"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "SpellCardsCodexDescription",
+    "ja_new": "スペルカードは、プレイヤーが使用または発動する消耗型のカードです。多種多様な効果を持っています。\n\n同じスペルカードを複数枚所持できますが、同時に持てるのは<Amount>4</>枚までです。\n上限に達している場合、新しいカードを手に入れるには所持中のカードを使うか売る必要があります。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "StacksCodexTitle",
+    "ja_new": "スタック"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "TarotCardsCodexTitle",
+    "ja_new": "タロットカード"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "TarotCoatingsCodexTitle",
+    "ja_new": "タロットコーティング"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "TarotAndSpellBoxesCodexTitle",
+    "ja_new": "タロットボックスとスペルボックス"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "TarotCardsCodexDescription",
+    "ja_new": "タロットカードは、販売処理中に自動的に発動するパッシブカードです。\n左から右の順に発動しますが、カードの並び順を入れ替えることでカード同士の相互作用を変えることができます。\n\n各タロットカードにはレアリティがあり、価格が決まります。強力なカードほどレアリティが高くなります。\n\nレアリティは以下の通りです：\n- <Common>コモン</>\n- <Uncommon>アンコモン</>\n- <Rare>レア</>\n- <Legendary>レジェンダリー</>\n\n同じタロットカードは1枚しか所持できませんが、すでに所持しているカードの2枚目を見つけると、そのカードのアップグレード版になります。\n\nタロットカードは最大<Amount>6</>枚まで所持できますが、所持上限を増減させる方法もあります。\n\nタロットカードのもう1つの特徴は、逆位置にして効果を変えられる点です。ただし、逆位置のタロットカードも正位置と同じカードとして扱われるため、正位置と逆位置を1枚ずつ同時に所持することはできません。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "TarotCoatingsCodexDescription",
+    "ja_new": "タロットコーティングは、タロットカードに施せる効果です。そのカード自身の働きだけでなく、周囲のカードにも影響を与えます。\n非常に強力な効果を持つため、入手するのは容易ではありません。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "BuyingPhaseCodexDescription",
+    "ja_new": "購入フェーズでは、新しいカードやアイテムを購入して負債返済の準備を整えます。\n毎日、無料アイテムが1つ用意されています。\n\u200b\nショップの商品を買い尽くしたり、品揃えに満足できない場合はいつでもリロールできます。ただし、契約はリロールされません。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "CompendiumCodexDescription",
+    "ja_new": "図鑑はメインメニューから開くことができます。\nここでは、アンロック済み・未アンロックを問わず、ゲーム内のすべてのコンテンツを確認できます。\n鍵アイコンが付いた項目にカーソルを合わせると、アンロック条件を確認できます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "FillBonusCodexDescription",
+    "ja_new": "充填ボーナスは、販売フェーズ中に画面左側へパーセンテージで表示されます。客のインベントリにアイテムが1つもないときは<Percent>0%</>、完全に埋め尽くすと<Percent>100%</>になります。\n\u200b\nタロットカードなどの様々な効果によって、充填ボーナスを<Percent>100%</>よりもはるかに高くすることができます。\n\u200b\nスコア計算時、スコアは充填ボーナスの割合に応じて増加します。充填ボーナスが<Percent>0%</>ならスコアは変わらず、<Percent>100%</>なら2倍、<Percent>200%</>なら3倍になります。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemSupplyCodexDescription",
+    "ja_new": "ストックには、あなたが所持しているすべてのアイテムが保管されています。インベントリを補充するときは、ここからアイテムが取り出されます。\n販売フェーズ以外のときは、画面右側でいつでもストックを確認できます。手動でこのメニューを開くには、左上のカレンダーボタンを押してください。\n\nストックの下部には、残っているアイテム数が表示されます。ストックがすべて尽きるか新しい日を迎えると、ストックは更新され、すべてのアイテムが再び利用可能になります。\n不透明に表示されているアイテムを見れば、現在ストックにあるアイテムが一目でわかります。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "LeaderboardCodexDescription",
+    "ja_new": "ランキングでは、あなたが販売した最高スコアのボックスが世界全体およびフレンド内で何位かを確認できます。このメニューはメインメニュー、またはランに勝利した際に開くことができます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "RouletteWheelCodexDescription",
+    "ja_new": "ルーレットは各週の3日目をクリアすると出現します。ルーレットを回して豪華な景品を手に入れましょう。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ScoreCodexDescription",
+    "ja_new": "スコアは負債を減らすための数値です。販売ボタンを押すとスコア計算が始まり、計算が終わるとレシートに「合計」が表示され、負債がどれだけ減ったかを確認できます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ScoringCalculationDescription",
+    "ja_new": "スコア計算は、販売から得られる最終スコアを決定するための多段階プロセスです。\n\u200b\n処理は最初から最後へ以下の順序で行われます：\n- 契約の効果が適用されます（販売に関係する効果の場合）。\n- 各アイテムの価値が表示されます。\n- すべてのタロットカードが左から右の順に効果を発動します。\n- 条件を満たしたスロット補正が発動します。\n- アイテム効果が発動します。\n- すべてのアイテムの価値が合算され、スコアに加算されます。\n- スコアに充填ボーナスの倍率が掛かります。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "SellingPhaseCodexDescription",
+    "ja_new": "販売フェーズでは、負債を返済するために客へアイテムを販売します。\n\u200b\n何らかの理由でアイテムを1つも売りたくない場合は、販売ボタンを長押しすることで空のボックスを売ることができます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "TradesCodexDescription",
+    "ja_new": "トレードは、各ランの開始時にプレイヤーが選択できる「クラス」です。ラン開始時のアイテムやカードはトレードによって決まります。各トレードには、他のアイテムにはない特別な効果を持つ固有の看板商品があります。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "ItemValueCodexDescription",
+    "ja_new": "アイテムにカーソルを合わせると確認できます。そのアイテムを販売したときに負債がどれだけ減るかを決定します。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "MammonaCodexDescription",
+    "ja_new": "このゲームのボスであり、第<Amount>4</>週の最終日に遭遇します。見事打ち倒せばゲームの勝利となります。\n\u200b\nしかし容易ではありません。この日は特別なムーンイベント「神の怒り」が発生します。このムーンイベントは、ブラッドムーンを除く他のすべてのムーンイベントの効果を併せ持っています。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "NoCodexTranslationWarning",
+    "ja_new": "このページはまもなく翻訳されます！"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "TradesCodexTitle",
+    "ja_new": "トレード"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "UnlockingNewContentCodexTitle",
+    "ja_new": "新コンテンツのアンロック"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "WeeksCodexTitle",
+    "ja_new": "週"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "EndlessModeCodexDescription",
+    "ja_new": "ランに勝利すると、エンドレスモードでゲームを続ける選択肢が現れます。そのランの残りではマモナは出現しなくなります。\n無限に増え続ける負債に抗いながら、どこまで生き残れるか挑戦できます。\n\u200b\nランキングの上位を狙いたいとき、準備に時間のかかる新要素をアンロックしたいとき、あるいは単にどこまで進めるか試したいときにぴったりのモードです。\n\u200b\nエンドレスモードで敗北しても、連勝記録はリセットされません。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "UnlockingNewContentCodexDescription",
+    "ja_new": "様々な条件を達成することで新しいコンテンツをアンロックできます。アンロック可能な要素にはそれぞれ固有の条件があり、図鑑で確認できます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "RestockCodexDescription",
+    "ja_new": "補充ボタンを使うと、現在のインベントリのアイテムを「捨てて」、ストックから新しいアイテムを取り出すことができます。\n\n補充する際は以下の点に注意してください：\n- 入れ替わるのは自分のインベントリにあるアイテムだけです（客のインベントリにあるアイテムはそのまま残ります）。\n- 「捨てた」アイテムは消滅せず、次にストックが更新されたときに再び出現します。\n- インベントリの最大スロット数を超えてしまうアイテムはスキップされます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "RewardPhaseCodexDescription",
+    "ja_new": "ムーンイベントを突破すると報酬フェーズに入ります。<Amount>3</>つの無料報酬から<Amount>1</>つを選ぶことができます。\n報酬が気に入らない場合は、少額の手数料でリロールすることも可能です。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "MinorArcanasCodexDescription",
+    "ja_new": "小アルカナは画面右上に表示されます。それぞれが<Amount>4</>種類の「通常」アイテムタイプに対応しています。\n対応するタイプのアイテムを販売することで、各小アルカナのランクを上げることができます。\n\n対応関係は以下の通りです：\n- ペンタクル -> <Heirloom>家宝</>\n- カップ -> <Alchemy>錬金術</>\n- ソード -> <Antique>骨董品</>\n- ワンド -> <Organic>有機物</>\n\n小アルカナのランクが高いほど、対応するタイプのアイテムの価値が高くなります。\n\u200b\n<Junk>ジャンク</>アイテムは小アルカナの影響を受けず進行度も増やしませんが、<Eldritch>異常</>アイテムは最もランクの高い小アルカナの影響を受け、すべての小アルカナの進行度を増やします。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "InventoryCodexDescriptionMobile",
+    "ja_new": "インベントリは画面の右側にあり、客に販売できるアイテムが入っています。\n補充されるたびに、ストックからランダムにアイテムが選ばれます。\n\n下部に表示されている数字は、アイテムの個数ではなく、インベントリに収容できるスロット数を表しています。\nそのため、スロットの合計が上限に収まる範囲であれば、小さなアイテムをたくさん入れることも、大きなアイテムを少数入れることもできます。"
+  },
+  {
+    "namespace": "ST_Codex",
+    "key": "InventoryCodexDescription",
+    "ja_new": "インベントリは画面の右側にあり、客に販売できるアイテムが入っています。\n補充されるたびに、ストックからランダムにアイテムが選ばれます。\n\nインベントリ間でアイテムを素早く移動するには、{InputKey}を押しながらアイテムを選択してください。\n\n下部に表示されている数字は、アイテムの個数ではなく、インベントリに収容できるスロット数を表しています。\nそのため、スロットの合計が上限に収まる範囲であれば、小さなアイテムをたくさん入れることも、大きなアイテムを少数入れることもできます。"
+  }
+]
